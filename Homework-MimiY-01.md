@@ -22,16 +22,6 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
-   - In what situations do you initialize a variable as you are declaring it, i.e., let circleX = 0; function setup() {?
-   - How to see my curser's real-time coordinates on my canvas?
-   - What are the mechanics of curveVertex()?
-   - How can I round up only one corner of a rect() or a different shape?
-   - Can I make an ellipse-looking shape with sharp edges?
-   - What are some shortcuts for getting a specific color? 
-   - How to set a time duration for the animation using “var” and “let”?
-   - How to animate the background color to make it switch between preset color schemes?
-   - How to make an ellipse or any other shapes askew? (not just horizontal or vertical)
-
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
