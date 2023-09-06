@@ -1,10 +1,11 @@
-| Shiffman Wednesday Section | |
-| :--- | ----------- |
-| Meeting Time   | Wed 12:30pm - 3:00pm EST |
-| Location   | ???? |
-| Contact | [daniel.shiffman@nyu.edu](mailto:daniel.shiffman@nyu.edu) |
-| Office Hours  | (check email for calendar link) |
-| Additional Help | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) | 
+
+| Shiffman Section Info | &nbsp; |
+|---|---|
+| Meeting Time       | Wed 12:30pm - 3:00pm EST                                      |
+| Location           | 410                                                           |
+| Contact            | [daniel.shiffman@nyu.edu](mailto:daniel.shiffman@nyu.edu)     |
+| Office Hours       | (check email for calendar link)                               |
+| Additional Help    | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
 ## Week 1: Introduction
 * Resources from class...
@@ -20,9 +21,9 @@
    - Write a blog post about how you anticipate computation applying to *your* interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2023-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor? If possible, please post your link by 9am next Wednesday morning!
 
 * Watch and/or Read:
-   - (before assignment) [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
-   - (after assignment) [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
-   -  Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+   - (before assignment) [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro) (~1h 15m)
+   - (after assignment) [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY) (~30m) 
+   -  Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it online](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
 
 * Ask!
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions)
