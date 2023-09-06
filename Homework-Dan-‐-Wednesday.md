@@ -1,0 +1,32 @@
+| Shiffman Wednesday Section | |
+| :--- | ----------- |
+| Meeting Time   | Wed 12:30pm - 3:00pm EST |
+| Location   | ???? |
+| Contact | [daniel.shiffman@nyu.edu](mailto:daniel.shiffman@nyu.edu) |
+| Office Hours  | (check email for calendar link) |
+| Additional Help | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) | 
+
+## Week 1: Introduction
+* Resources from class...
+
+* Remember!
+   - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Create a [a p5.js web editor account](http://editor.p5js.org).
+   - Email me if you prefer a different address than your nyu email for class announcements
+
+* Code!
+   - [Complete this worksheet](https://docs.google.com/document/d/18U24g7iv10PO5dktOKytzdWoCqmjaC8UjOR2VgwZFI0/edit?usp=sharing). This will be the basis for next class's discussion. You must be logged in with your NYU account to access the worksheet.
+   - Create a "self" portrait using 2D primitive shapes. Play with symmetry in your portrait. Shapes include – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`.  Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's an example: [Zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+   - Write a blog post about how you anticipate computation applying to *your* interests. This could be a subject you've studied, a job you've worked, a personal hobby, or a cause you care about.  What projects do you imagine making this term?  What projects do you love? (You can review and contribute to the [ICM Inspiration Wiki page](https://github.com/ITPNYU/ICM-2023-Code/wiki/Inspiration)). In the same post (or a new one), document the process of creating your sketch. What pitfalls did you run into? What could you not figure out how to do? How was the experience of using the web editor? If possible, please post your link by 9am next Wednesday morning!
+
+* Watch and/or Read:
+   - (before assignment) [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)
+   - (after assignment) [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)(~30m) 
+   -  Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material. Log into the NYU network [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728).
+
+* Ask!
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions)
+   - Name (optional) -- Question: Why is it that this is like this and that is like that?
+
+### Add Your Homework
+   - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
