@@ -28,8 +28,6 @@
 * Ask!
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
-   - Dan -- am I talking too much?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
-   - Dan -- [My Zoog Alien](https://thecodingtrain.com/)
