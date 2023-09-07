@@ -21,7 +21,9 @@ specific resident drop in hours in **room 426 on fridays 2pm-4pm**
 
 # Week 1
 **resources from class**:   
-[class 1 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/01_intro.md)
+[class 1 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/01_intro.md)   
+[class 1 slides](https://drive.google.com/file/d/1y85J7eA7OmlZQIM7Ju1-5kDSWNNKdMMo/view?usp=sharing)   
+[class 1 demo](https://editor.p5js.org/samheckle/sketches/24Va8ly8Q)   
 
 **do**:
 1. log into [a p5.js web editor account](http://editor.p5js.org/).
