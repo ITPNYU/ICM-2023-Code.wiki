@@ -31,4 +31,4 @@
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
-   - Fay Cai -- [self-portrait-ZOOG] (https://editor.p5js.org/Faycx/sketches/R1O0cgjY4)
+   - Fay Cai -- [self-portrait-ZOOG] (https://editor.p5js.org/Faycx/full/R1O0cgjY4)
