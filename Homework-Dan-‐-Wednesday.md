@@ -29,7 +29,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - LovelyA72 -- Can we use p5.js in a normal webpage alongside with normal Javascript codes? Or even use normal Javascript code inside p5.js?
-   - I was browsing many p5-based images, and I noticed many images have these backgrounds, How has this bg been generated in p5? Example: https://twitter.com/tinbane/status/1636758127633891330?s=46
+   - I was browsing many p5-based images, and I noticed many images have these dot-dash backgrounds(or filter), How has this bg been generated in p5? Example: https://twitter.com/tinbane/status/1636758127633891330?s=46
 
 
 
