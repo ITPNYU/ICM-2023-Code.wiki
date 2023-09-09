@@ -24,7 +24,7 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - Josh -- How do I...
    - Sahal -- In what situations might you use the curve function instead of the bezier function? Is one easier to use than the other?
-   - Y - How can we interpret the four points on the curve, and is there a tool, such as a ruler, that can assist in accurately measuring the pixel values for both the x and y axes?
+   - How can we interpret the four points on the curve, and is there a tool, such as a ruler, that can assist in accurately measuring the pixel values for both the x and y axes?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
