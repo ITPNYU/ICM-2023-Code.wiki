@@ -30,6 +30,6 @@
    - Josh Sun -- [Title of my blog post](http://sjdjsdjsd.com), [My face is so beautiful](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- This was so much fun. 
    - Sahal Ali -- [ICM Week 1](https://s-ahal.notion.site/ICM-Week-1-e0abe491e60349109b96c792cb6c6fd0?pvs=4), [I grow](https://editor.p5js.org/s-ahal/sketches/zBQQdweDh) 
    - Zoey Ferguson - [blog post coming], [Scary self portrait](https://editor.p5js.org/ZoeyFerguson0/sketches/7bjzt6F9x)
-   - Yidan Hu -- [ICM Week 1 Post](https://github.com/YIDANHUJ/yidan/wiki/Intro-to-Comp-Media-ITPG%E2%80%90GT-2233-1(4)-Weekly-Assignment), [I look like a circle](https://editor.p5js.org/YidanH1999/sketches/WmEz55ul6) 
+   - Yidan Hu -- [ICM Week 1 Post](https://github.com/YIDANHUJ/yidan/wiki/Intro-to-Comp-Media-ITPG%E2%80%90GT-2233-1(4)-Weekly-Assignment), [I look like a Circle/Pirate](https://editor.p5js.org/YidanH1999/sketches/WmEz55ul6) 
 
 
