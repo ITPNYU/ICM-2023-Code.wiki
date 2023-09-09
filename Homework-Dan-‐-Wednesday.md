@@ -29,6 +29,9 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2022-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - LovelyA72 -- Can we use p5.js in a normal webpage alongside with normal Javascript codes? Or even use normal Javascript code inside p5.js?
+   - I was browsing many p5-based images, and I noticed many images have these backgrounds, how has this bg been generated in p5?![](https://twitter.com/tinbane/status/1636758127633891330?s=46)
+
+
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
