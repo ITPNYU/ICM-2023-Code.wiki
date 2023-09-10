@@ -20,11 +20,21 @@ specific resident drop in hours in **room 426 on fridays 2pm-4pm**
 ---
 
 # Week 1
+
 **resources from class**:   
 [class 1 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/01_intro.md)   
 [class 1 slides](https://drive.google.com/file/d/1y85J7eA7OmlZQIM7Ju1-5kDSWNNKdMMo/view?usp=sharing)   
-[class 1 demo](https://editor.p5js.org/samheckle/sketches/24Va8ly8Q)   
-
+[class 1 demo](https://editor.p5js.org/samheckle/sketches/24Va8ly8Q)  
+ 
+---
+links we talked about   
+[unit circle for arcs](https://www.mathsisfun.com/geometry/images/circle-unit-radians.svg)   
+[javascript documentation from mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)   
+[javascript tutorial from w3 schools](https://www.w3schools.com/js/default.asp)   
+[list of color keywords](https://www.w3.org/wiki/CSS/Properties/color/keywords)   
+[fathom -- ben fry data vis company](https://fathom.info/projects/)   
+ 
+---
 **do**:
 1. log into [a p5.js web editor account](http://editor.p5js.org/).
 2. create a external blog (wordpress, notion, google doc, etc).
