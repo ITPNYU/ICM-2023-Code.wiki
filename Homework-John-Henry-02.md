@@ -108,11 +108,16 @@ All assignments are **due the night before class**
   - (Optional)
     [Coding Train Videos 2.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/6-createGraphics)
 
-- (Optional) WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375) About Scratch programming environment and mention of my Lingo programming language.
+- (Optional) WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375)
+
+  - UNRULY APPROACHES TO EMPOWERMENT, PLAY, AND PROGRAMMING
+  - genesis of Scratch programming environment and mention of my Lingo programming language.
 
   - time: ~40min
 
-- [Introduction Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/01_intro.md)
-- [Animation: Variables Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/02_animation.md)
+- (Optional) additional remix sketches
+
+  - [Introduction Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/01_intro.md)
+  - [Animation: Variables Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/02_animation.md)
 
 ---
