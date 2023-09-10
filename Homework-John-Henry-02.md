@@ -98,15 +98,14 @@ All assignments are **due the night before class**
 
 - WATCH (AFTER EXERCISES):
 
-  - [Coding Train Videos 2.1](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)
-  - [Coding Train Videos 2.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/2-define-variables)
-  - [Coding Train Videos 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/3-incrementation)
-  - [Coding Train Videos 2.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/4-random)
-  - [Coding Train Videos 2.5](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/5-map)
-    - about variables, `random()`, and `map()`
+  - [Coding Train Videos 2.1 mouseX-mouseY](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)
+  - [Coding Train Videos 2.2 define-variables](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/2-define-variables)
+  - [Coding Train Videos 2.3 incrementation](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/3-incrementation)
+  - [Coding Train Videos 2.4 random](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/4-random)
+  - [Coding Train Videos 2.5 map](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/5-map)
     - time: ~1hr
   - (Optional)
-    [Coding Train Videos 2.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/6-createGraphics)
+    [Coding Train Videos 2.6 createGraphics](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/6-createGraphics)
 
 - (Optional) WATCH • [Eyeo 2019 - Amon Millner](https://vimeo.com/355843375)
 
