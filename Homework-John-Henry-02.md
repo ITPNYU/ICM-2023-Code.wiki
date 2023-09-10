@@ -3,12 +3,21 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 ## Contents
 
 - [Week 1 • Sept 11 • Introduction and Drawing in p5.js](#week-1--sept-11--introduction-and-drawing-in-p5js)
+Week 2 • Sept 18 • Animation with Variables
+Week 3 • Sept 25 • Interaction with Conditionals
+Week 4 • Oct 2 • Repetition with Loops
+Week 5 • Oct 10 • Organization with Functions
+Week 6 • Oct 16 • More Repetition with Classes
+Week 7 • Oct 23 • The DOM: HTML and CSS
+<!--
 - [Week 2 • Sept 18 • Animation with Variables](#week-2--sept-18--animation-with-variables)
 - [Week 3 • Sept 25 • Interaction with Conditionals](#week-3--sept-25--interaction-with-conditionals)
 - [Week 4 • Oct 2 • Repetition with Loops](#week-4--oct-2--repetition-with-loops)
 - [Week 5 • Oct 10 • Organization with Functions](#week-5--oct-10--organization-with-functions)
 - [Week 6 • Oct 16 • More Repetition with Classes](#week-6--oct-16--more-repetition-with-classes)
 - [Week 7 • Oct 23 • The DOM: HTML and CSS](#week-7--oct-23--the-dom)
+  -->
+  [Weeks 7 - 14 • Media ](https://github.com/ITPNYU/ICM-2023-Media)
 
 ## Contacting John Henry
 
