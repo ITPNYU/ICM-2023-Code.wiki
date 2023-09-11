@@ -60,6 +60,16 @@ All assignments are **due the night before class**
 
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
 
+### Comparing Java | p5js | plain JavaScript
+
+- Layers of Abstraction
+
+[processing Java - storeinput](https://processing.org/examples/storinginput.html)
+
+[p5js JavaScript - storinginput](https://editor.p5js.org/jht9629-nyu/sketches/xM9WSCoMi)
+
+[plain JavaScript - Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Drawing_shapes)
+
 ### Assignment due the night before our next class:
 
 - DO
