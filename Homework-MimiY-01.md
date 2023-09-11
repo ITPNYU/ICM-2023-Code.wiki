@@ -39,6 +39,6 @@
    - Xinyu Zhang -- [WEEK 1](https://github.com/XinyuZhang00/Intro_to_comp_media/wiki/Week-1-Blog-%E2%80%90-A-brand-new-Journey), [Knowledge, the best sleeping pill](https://editor.p5js.org/XinyuZhang00/sketches/RFNR6Xkw1) -- OMG my neck is killing me （T^T）
    - Octavio Figueroa -- [WEEK 1 Blog Post pending](), [Blinking Self Portrait](https://editor.p5js.org/OctavioFM/sketches/FYcKdmsiL) 
    - Tamanna Jain -- [ICM Week 1 Blog](https://www.notion.so/Week-1-3805e9658b8246cd85077cfc2584bf26), [So Pretty](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
- - Shohnigor -- [Week 1 Blog coming soon](url to blog), [I programmed to draw my face](https://editor.p5js.org/Shohnigor/sketches/ZqGxW5iEt) -- it was fun to make 
+ - Shohnigor -- [ICM Week 1 Blog post](https://github.com/ITPNYU/ICM-2023-Code.wiki.git), [I programmed to draw my face](https://editor.p5js.org/Shohnigor/sketches/ZqGxW5iEt) -- it was fun to make 
 
 
