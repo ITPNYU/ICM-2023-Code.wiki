@@ -27,6 +27,7 @@
    - How can we interpret the four points on the curve, and is there a tool, such as a ruler, that can assist in accurately measuring the pixel values for both the x and y axes?
    - Tamanna -- Can we get accurate coordinates of x & y when placing shapes and lines in the canvas, and is it possible to change the ellipsemode or rectmode from centre to corner for different layers or shapes or does it stay the same for all?
    - Shohnigor - I was not able to use triangle and arc it was hard for me to control them and put them where I wanted them to be, could you explain how to use these figures 
+   - Octavio - The image we had to reproduce had a diagonal red rectangle (or line) which seemed to have stroke on one side and no stroke on the other side. I noticed that some of my classmates achieved that same effect just by drawing a red line with stroke, why is that?
 
 
 ### Add Your Homework
