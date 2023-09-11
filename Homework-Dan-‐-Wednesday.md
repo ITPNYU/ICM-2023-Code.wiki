@@ -8,7 +8,17 @@
 | Additional Help    | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
 ## Week 1: Introduction
-* Resources from class...
+
+* In class links and resources:
+  * [p5 demonstrating console.log and setup](https://editor.p5js.org/icm2023-shiffman/sketches/d1HzRwLUt)
+  * [Macromedia Director](https://en.wikipedia.org/wiki/Adobe_Director) and [John Henry Thompson](https://en.wikipedia.org/wiki/John_Thompson_(inventor))
+  * [ml5.js](https://learn.ml5js.org/)
+  * [Logo](https://en.wikipedia.org/wiki/Logo), [Design by Numbers](https://dribbble.com/shots/2015250-Design-By-Numbers-1999), [10PRINT](https://10print.org/)
+  * [Processing](https://processing.org/), [2004 Syllabus](https://shiffman.github.io/Procedural-Painting/week1/)
+  * [Processing Foundation](https://processingfoundation.org/)
+  * [Lauren McCarthy](https://lauren-mccarthy.com/), [Creative Producer at UCLA Social Software](https://medium.com/@laurenleemccarthy/seeking-creative-producer-for-ucla-social-software-c810ed3734af)
+  * [p5.js showcase](https://showcase.p5js.org/), [Coding Train Showcase](https://thecodingtrain.com/showcase)
+  * [Storm King](https://stormking.org/), [MASS Moca, Sol Lewitt Wall Drawings](https://massmoca.org/sol-lewitt/)
 
 * Remember!
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
@@ -30,9 +40,6 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - LovelyA72 -- Can we use p5.js in a normal webpage alongside with normal Javascript codes? Or even use normal Javascript code inside p5.js?
    - I was browsing many p5-based images, and I noticed many images have these dot-dash backgrounds(or filter), How has this bg been generated in p5? Example: https://twitter.com/tinbane/status/1636758127633891330?s=46
-
-
-
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
