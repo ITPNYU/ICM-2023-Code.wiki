@@ -26,6 +26,7 @@
    - Sahal -- In what situations might you use the curve function instead of the bezier function? Is one easier to use than the other?
    - How can we interpret the four points on the curve, and is there a tool, such as a ruler, that can assist in accurately measuring the pixel values for both the x and y axes?
    - Tamanna -- Can we get accurate coordinates of x & y when placing shapes and lines in the canvas, and is it possible to change the ellipsemode or rectmode from centre to corner for different layers or shapes or does it stay the same for all?
+   - Shohnigor - I was not able to use triangle and arc it was hard for me to control them and put them where I wanted them to be, could you explain how to use these figures 
 
 
 ### Add Your Homework
@@ -37,3 +38,4 @@
    - Xinyu Zhang -- [WEEK 1](https://github.com/XinyuZhang00/Intro_to_comp_media/wiki/Week-1-Blog-%E2%80%90-A-brand-new-Journey), [Knowledge, the best sleeping pill](https://editor.p5js.org/XinyuZhang00/sketches/RFNR6Xkw1) -- OMG my neck is killing me （T^T）
    - Octavio Figueroa -- [WEEK 1 Blog Post pending](), [Blinking Self Portrait](https://editor.p5js.org/OctavioFM/sketches/FYcKdmsiL) 
    - Tamanna Jain -- [ICM Week 1 Blog](https://www.notion.so/Week-1-3805e9658b8246cd85077cfc2584bf26), [So Pretty](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
+ - Shohnigor -- [Week 1 Blog coming soon](url to blog), [I programmed to draw my face](https://editor.p5js.org/Shohnigor/sketches/ZqGxW5iEt) -- it was fun to make 
