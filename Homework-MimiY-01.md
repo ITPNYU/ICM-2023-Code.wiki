@@ -25,6 +25,7 @@
    - Josh -- How do I...
    - Sahal -- In what situations might you use the curve function instead of the bezier function? Is one easier to use than the other?
    - How can we interpret the four points on the curve, and is there a tool, such as a ruler, that can assist in accurately measuring the pixel values for both the x and y axes?
+   - Tamanna -- Can we get accurate coordinates of x & y when placing shapes and lines in the canvas, and is it possible to change the ellipsemode or rectmode from centre to corner for different layers or shapes or does it stay the same for all?
 
 
 ### Add Your Homework
