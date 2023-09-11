@@ -68,8 +68,6 @@ All assignments are **due the night before class**
   This could be a website/blog, Notion page, or even a Google document.
   If you’re not sure what to use, please reach out to me for help.
 
-- READ • [Learning to Learn (to program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/) by Paul Curzon
-
 - WATCH (BEFORE EXERCISES):
 
   - [Coding Train videos 1.1 intro](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)
@@ -81,6 +79,8 @@ All assignments are **due the night before class**
     - time: ~1hr 20min
 
 - (OPTIONAL) if you prefer to READ:
+
+  - [Learning to Learn (to program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/) by Paul Curzon
 
   - [First steps - by Allison Parrish](http://creative-coding.decontextualize.com/first-steps/)
   - Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material.
