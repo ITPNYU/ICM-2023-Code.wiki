@@ -12,7 +12,7 @@
 
 - [About Our Course](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#about-our-course)
 - [Week 1 • Sept 5 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-1--sept-5--introduction-and-drawing-in-p5js)
-- Week 2 • Sept 12 • Animation with Variables
+- [Week 2 • Sept 12 • Animation with Variables](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-2--sept-12--animation-with-variables)
 - Week 3 • Sept 19 • Interaction with Conditionals
 - Week 4 • Sept 26 • Repetition with Loops
 - Week 5 • Oct 3 • Organization with Functions
@@ -109,3 +109,44 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
   - Submit your documentation on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 - WATCH (AFTER EXERCISES) • [Coding Train Videos 2.1-2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about variables, `random()`, and `map()` ~1hr
+
+## Week 2 • Sept 12 • Animation with Variables
+
+### In class
+
+- Share our homework
+- Logging values to the Console
+- Introduction to variables
+- `setup()` vs `draw()`
+- Animating shapes
+- Variable scope
+- p5's system variables
+
+### Examples
+
+- [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/02_animation.md)
+- [console.log with variables](https://editor.p5js.org/enickles/sketches/LRa-6dLhk)
+- [animated shape](https://editor.p5js.org/enickles/sketches/oolaQjWRm)
+- [variable scope](https://editor.p5js.org/enickles/sketches/i6edaupwy)
+- [style settings in `draw()`](https://editor.p5js.org/enickles/sketches/AgOO3O-9o)
+- [responsive rect](https://editor.p5js.org/enickles/sketches/L-miFBJeK)
+- [responsive rect automatic](https://editor.p5js.org/enickles/sketches/IO3BqMvT5) (with `windowWidth()`,`windowHeight()`, and `windowResized()`)
+- Drawing arcs and curves
+  - [p5 Learn: Arcs and Curves](https://p5js.org/learn/curves.html)
+  - [How to Draw Arcs in p5.js](https://www.youtube.com/watch?v=IWLpIJMVRtg)
+  - Allison Parrish's [`quadraticVertex()`](https://editor.p5js.org/allison.parrish/sketches/HysPl9FT7) and [`bezier()`](https://editor.p5js.org/allison.parrish/sketches/H1QQ3Nt67) demos
+  - Programming Design Systems [curve animations](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l) (scroll down)
+- Rotating and drawing custom shapes
+  - [Coding Train Videos 9.1-9.3](https://www.youtube.com/watch?v=o9sgjuh-CBM) and [9.22](https://www.youtube.com/watch?v=76fiD5DvzeQ)
+- [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) | [Data Selfie by Hang Do Thi Duc and Regina Flores](https://dataselfie.it/#/about) | [Stranger Visions by Heather Dewey-Hagborg](https://deweyhagborg.com/projects/stranger-visions) | [Weird Faces by Matthias Dörfelt](https://www.mokafolio.de/works/Weird-Faces) | [parametric expression by Mike Pelletier](https://mikepelletier.net/Parametric-Expression) | [Emoji Script by Travess Smalley](https://www.folia.app/works/2/) | [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) | [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
+
+### Assignment due the night before our next class
+
+- WATCH (OPTIONAL) • [Coding Train Videos 16.1-16.2](https://www.youtube.com/watch?v=q8SHaDQdul0) about keywords let, var, and const ~20 min
+- PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/1_GCFCcZDDUh4ZuWaX2crIUnTYh3sMXVb1vtbTzD-X5Q/edit)
+- CREATE • OPPOSITES
+  - Choose a pair of words with opposite meanings, such as “order” and “chaos,” “ascend” and “descend,” “empty” and “full.” Create one sketch to represent the pair of your choice.
+  - Consider illustrating the opposite meanings through composition of elements, selection of colors, or any time-based change or movement.
+  - Think about what you can do to make your audience sense or think of the two words without having to spell them out.
+  - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+- WATCH • [Coding Train Videos 3.1-3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about conditional statements ~1hr
