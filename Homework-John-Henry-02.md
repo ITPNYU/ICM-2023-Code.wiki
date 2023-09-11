@@ -62,11 +62,13 @@ All assignments are **due the night before class**
 
 ### Assignment due the night before our next class:
 
-- DO - Create a [p5 web editor](https://editor.p5js.org/) account.
+- DO
 
-- Have a place online to document your creative assignments.
-  This could be a website/blog, Notion page, or even a Google document.
-  If you’re not sure what to use, please reach out to me for help.
+  - Create a [p5 web editor](https://editor.p5js.org/) account.
+
+  - Have a place online to document your creative assignments.
+    This could be a website/blog, Notion page, or even a Google document.
+    If you’re not sure what to use, please reach out to me for help.
 
 - WATCH (BEFORE EXERCISES):
 
@@ -91,6 +93,7 @@ All assignments are **due the night before class**
 
 - CREATE • SELF-PORTRAIT
 
+  - Create a "self" portrait using 2D primitive shapes.
   - Think about what a self-portrait means to you. Is it a depiction of what you look like? A bridge between your private and public regard? Or a collection of your lived experiences?
   - Consult the [p5 Reference](https://p5js.org/reference/). Add comments to your code to describe the different parts.
 
