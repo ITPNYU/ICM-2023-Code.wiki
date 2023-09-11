@@ -6,7 +6,7 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 - Week 2 • Sept 18 • Animation with Variables
 - Week 3 • Sept 25 • Interaction with Conditionals
 - Week 4 • Oct 2 • Repetition with Loops
-- Week 5 • Oct 10 • Organization with Functions
+- Week 5 • Oct 10 • Organization with Functions (Tuesday)
 - Week 6 • Oct 16 • More Repetition with Classes
 - Week 7 • Oct 23 • The DOM: HTML and CSS
 <!--
