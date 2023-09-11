@@ -8,9 +8,7 @@ I truly like it when art has a significance and a purpose. It's creative for an
 
 My experience with p5,js was extremely positive; I was able to better comprehend it after watching the videos, and I believe my self portrait is excellent; I tried hard.It was a new experience for me because I had always used digital brushes or pens to draw on the computer, but this experience was exciting because if you make a mistake, you cannot delete it; instead, you must figure out what numbers or symbols to put into brackets. The process of creating my own picture was unique because I had to consider which figures would best represent my face's future.
 
- I almost didn't have any troubles using the p5, js after watching videos, but I had when using triangule and arch. I wanted them to be in the correct spot in the canvas, but I couldn't figure out what I should do.
-
-But, in truth, it was satisfying to be able to create my own portrait using primitive figures and shapes yet still looking like myself in the image; it provided me a sense of fulfillment.
+ I almost didn't have any troubles using the p5, js after watching videos, but I had when using triangule and arch. I wanted them to be in the correct spot in the canvas, but I couldn't figure out what I should do.But, in truth, it was satisfying to be able to create my own portrait using primitive figures and shapes yet still looking like myself in the image; it provided me a sense of fulfillment.
 
 ..
 ![photo_2023-09-11_16-46-42](https://github.com/ITPNYU/ICM-2023-Code/assets/144567647/b78f5bef-003e-41c4-8352-902fe724dc05)
