@@ -25,13 +25,20 @@
    - Josh -- How do I...
    - Sahal -- In what situations might you use the curve function instead of the bezier function? Is one easier to use than the other?
    - How can we interpret the four points on the curve, and is there a tool, such as a ruler, that can assist in accurately measuring the pixel values for both the x and y axes?
+   - Tamanna -- Can we get accurate coordinates of x & y when placing shapes and lines in the canvas, and is it possible to change the ellipsemode or rectmode from centre to corner for different layers or shapes or does it stay the same for all?
+   - Shohnigor - I was not able to use triangle and arc it was hard for me to control them and put them where I wanted them to be, could you explain how to use these figures 
+   - Octavio - The image we had to reproduce had a diagonal red rectangle (or line) which seemed to have stroke on one side and no stroke on the other side. I noticed that some of my classmates achieved that same effect just by drawing a red line with stroke, why is that?
 
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
-   - Josh Sun -- [Title of my blog post](http://sjdjsdjsd.com), [My face is so beautiful](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- This was so much fun. 
+   - Josh Sun -- [ICM Week 1 coming](https://josh-sun.com/itp-blog#/icm-coding/), [My face is so beautiful](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- so apparently mimi drew this mine incoming Im going to be a peach. 
    - Sahal Ali -- [ICM Week 1](https://s-ahal.notion.site/ICM-Week-1-e0abe491e60349109b96c792cb6c6fd0?pvs=4), [I grow](https://editor.p5js.org/s-ahal/sketches/zBQQdweDh) 
    - Zoey Ferguson - [blog post coming], [Scary self portrait](https://editor.p5js.org/ZoeyFerguson0/sketches/7bjzt6F9x)
    - Yidan Hu -- [ICM Week 1 Post](https://github.com/YIDANHUJ/yidan/wiki/Intro-to-Comp-Media-ITPG%E2%80%90GT-2233-1(4)-Weekly-Assignment), [I look like a Circle/Pirate](https://editor.p5js.org/YidanH1999/sketches/WmEz55ul6) 
    - Xinyu Zhang -- [WEEK 1](https://github.com/XinyuZhang00/Intro_to_comp_media/wiki/Week-1-Blog-%E2%80%90-A-brand-new-Journey), [Knowledge, the best sleeping pill](https://editor.p5js.org/XinyuZhang00/sketches/RFNR6Xkw1) -- OMG my neck is killing me （T^T）
    - Octavio Figueroa -- [WEEK 1 Blog Post pending](), [Blinking Self Portrait](https://editor.p5js.org/OctavioFM/sketches/FYcKdmsiL) 
+   - Tamanna Jain -- [ICM Week 1 Blog](https://www.notion.so/Week-1-3805e9658b8246cd85077cfc2584bf26), [So Pretty](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
+ - Shohnigor -- [Week 1 Blog coming soon](url to blog), [I programmed to draw my face](https://editor.p5js.org/Shohnigor/sketches/ZqGxW5iEt) -- it was fun to make 
+
+
