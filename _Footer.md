@@ -11,6 +11,8 @@ My experience with p5,js was extremely positive; I was able to better comprehend
  I almost didn't have any troubles using the p5, js after watching videos, but I had when using triangule and arch. I wanted them to be in the correct spot in the canvas, but I couldn't figure out what I should do.
 
 But, in truth, it was satisfying to be able to create my own portrait using primitive figures and shapes yet still looking like myself in the image; it provided me a sense of fulfillment.
+
+..
 ![photo_2023-09-11_16-46-42](https://github.com/ITPNYU/ICM-2023-Code/assets/144567647/b78f5bef-003e-41c4-8352-902fe724dc05)
 ![photo_2023-09-11_16-46-20](https://github.com/ITPNYU/ICM-2023-Code/assets/144567647/f977a48b-df0a-4f4b-9a18-77bcdb26fdd4)
 
