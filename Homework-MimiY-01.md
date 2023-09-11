@@ -35,7 +35,7 @@
    - Josh Sun -- [ICM Week 1 coming](https://josh-sun.com/itp-blog#/icm-coding/), [My face is so beautiful](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- so apparently mimi drew this mine incoming Im going to be a peach. 
    - Sahal Ali -- [ICM Week 1](https://s-ahal.notion.site/ICM-Week-1-e0abe491e60349109b96c792cb6c6fd0?pvs=4), [I grow](https://editor.p5js.org/s-ahal/sketches/zBQQdweDh) 
    - Zoey Ferguson - [blog post coming], [Scary self portrait](https://editor.p5js.org/ZoeyFerguson0/sketches/7bjzt6F9x)
-   - Yidan Hu -- [ICM Week 1 Post](https://github.com/YIDANHUJ/yidan/wiki/Intro-to-Comp-Media-ITPG%E2%80%90GT-2233-1(4)-Weekly-Assignment), [I look like a Circle https://editor.p5js.org/YidanH1999/sketches/WmEz55ul6
+   - Yidan Hu -- [ICM Week 1 Post](https://github.com/YIDANHUJ/yidan/wiki/Intro-to-Comp-Media-ITPG%E2%80%90GT-2233-1(4)-Weekly-Assignment), [I look like a Circle](https://editor.p5js.org/YidanH1999/sketches/WmEz55ul6)
    - Xinyu Zhang -- [WEEK 1](https://github.com/XinyuZhang00/Intro_to_comp_media/wiki/Week-1-Blog-%E2%80%90-A-brand-new-Journey), [Knowledge, the best sleeping pill](https://editor.p5js.org/XinyuZhang00/sketches/RFNR6Xkw1) -- OMG my neck is killing me （T^T）
    - Octavio Figueroa -- [WEEK 1 Blog Post pending](), [Blinking Self Portrait](https://editor.p5js.org/OctavioFM/sketches/FYcKdmsiL) 
    - Tamanna Jain -- [ICM Week 1 Blog](https://www.notion.so/Week-1-3805e9658b8246cd85077cfc2584bf26), [So Pretty](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
