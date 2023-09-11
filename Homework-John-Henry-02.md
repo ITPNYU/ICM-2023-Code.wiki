@@ -56,7 +56,7 @@ All assignments are **due the night before class**
 - [javascript tutorial from w3 schools](https://www.w3schools.com/js/default.asp)
 - [list of color keywords](https://www.w3.org/wiki/CSS/Properties/color/keywords)
 
-### Context Example
+### Components of a Web Page
 
 - HTML, CSS, JavaScript / p5.js [Website Demos](https://ellennickles.github.io/demos/) | [Code](https://github.com/ellennickles/demos)
 
@@ -85,6 +85,7 @@ All assignments are **due the night before class**
   - [Learning to Learn (to program)](https://teachinglondoncomputing.org/learning-to-learn-to-program/) by Paul Curzon
 
   - [First steps - by Allison Parrish](http://creative-coding.decontextualize.com/first-steps/)
+
   - Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW) cover the same material.
     Log into the NYU network
     [to read it for free](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728)
