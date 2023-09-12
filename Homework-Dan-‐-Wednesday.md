@@ -43,4 +43,4 @@
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
-   - baiyuanbyx -- [blog post](url to blog), [myportrait](https://editor.p5js.org/baiyuanbyx/sketches/r34fEylsH)
+   - baiyuanbyx -- [Intro to Comp Media: Week 01](https://baiyuanxingblog.wordpress.com/2023/09/07/intro-to-comp-media/), [myportrait](https://editor.p5js.org/baiyuanbyx/sketches/r34fEylsH)
