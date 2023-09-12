@@ -45,5 +45,4 @@
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - baiyuanbyx -- [Intro to Comp Media: Week 01](https://baiyuanxingblog.wordpress.com/2023/09/07/intro-to-comp-media/), [myportrait](https://editor.p5js.org/baiyuanbyx/sketches/r34fEylsH)
-   - AstroBoi - (https://www.astroleeart.com/blog/categories/icm) <--- a link to my blog, (https://editor.p5js.org/AstroBoi/sketches/dQYgjzhaB) <--- A link to my P5 doodle.
-
+   - AstroBoi - [My Blog](https://www.astroleeart.com/blog/categories/icm) & [My Doodle](https://editor.p5js.org/AstroBoi/sketches/dQYgjzhaB)
