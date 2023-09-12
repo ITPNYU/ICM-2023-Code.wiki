@@ -40,7 +40,10 @@
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - LovelyA72 -- Can we use p5.js in a normal webpage alongside with normal Javascript codes? Or even use normal Javascript code inside p5.js?
    - I was browsing many p5-based images, and I noticed many images have these dot-dash backgrounds(or filter), How has this bg been generated in p5? Example: https://twitter.com/tinbane/status/1636758127633891330?s=46
+   - AstroBoi - Hii :)) So is p5.js a library that is specifically restricted to visual work? Let's say, is it possible to automate things with p5?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - baiyuanbyx -- [Intro to Comp Media: Week 01](https://baiyuanxingblog.wordpress.com/2023/09/07/intro-to-comp-media/), [myportrait](https://editor.p5js.org/baiyuanbyx/sketches/r34fEylsH)
+   - AstroBoi - [https://www.astroleeart.com/blog/categories/icm] <--- a link to my blog, [https://editor.p5js.org/AstroBoi/sketches/dQYgjzhaB] <--- A link to my P5 doodle.
+
