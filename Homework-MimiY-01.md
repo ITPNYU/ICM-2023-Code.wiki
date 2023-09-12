@@ -40,5 +40,6 @@
    - Octavio Figueroa -- [WEEK 1 ICM Blog Post](https://wp.nyu.edu/tischschoolofthearts-octaviosicm/week-1/), [Blinking Self Portrait](https://editor.p5js.org/OctavioFM/sketches/FYcKdmsiL) 
    - Tamanna Jain -- [ICM Week 1 Blog](https://www.notion.so/Week-1-3805e9658b8246cd85077cfc2584bf26), [So Pretty](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
  - Shohnigor -- [ICM Week 1 Blog post](https://www.notion.so/ICM-blog-post-1-06c758bfbac34b77903b23930741ac60?pvs=4), [I programmed to draw my face](https://editor.p5js.org/Shohnigor/sketches/ZqGxW5iEt) -- it was fun to make 
+ - Chienn Tai -- [ICM week 1 post] (https://www.notion.so/chienntai/ICM-Week-1-blog-post-aca7a50685f1435cadafd44b0198674f?pvs=4) --the first week was so hectic 
 
 
