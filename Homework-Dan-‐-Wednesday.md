@@ -46,3 +46,4 @@
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - baiyuanbyx -- [Intro to Comp Media: Week 01](https://baiyuanxingblog.wordpress.com/2023/09/07/intro-to-comp-media/), [myportrait](https://editor.p5js.org/baiyuanbyx/sketches/r34fEylsH)
    - AstroBoi - [My Blog](https://www.astroleeart.com/blog/categories/icm) & [My Doodle](https://editor.p5js.org/AstroBoi/sketches/dQYgjzhaB)
+   - LovelyA72 - [Anticipations of This Term](https://icm.kmoene.com/p/134712-1219)
