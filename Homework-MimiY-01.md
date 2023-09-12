@@ -22,7 +22,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
-   - Josh -- How do I...
+   - Josh -- For curve/bezier/quad/arc and more complicated functions, I had to measure all the specs in photoshop to use them, it is extremely counterintuitive and I definitely believe there are better ways to do it. So how?
    - Sahal -- In what situations might you use the curve function instead of the bezier function? Is one easier to use than the other?
    - How can we interpret the four points on the curve, and is there a tool, such as a ruler, that can assist in accurately measuring the pixel values for both the x and y axes?
    - Tamanna -- Can we get accurate coordinates of x & y when placing shapes and lines in the canvas, and is it possible to change the ellipsemode or rectmode from centre to corner for different layers or shapes or does it stay the same for all?
