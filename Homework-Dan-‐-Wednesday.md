@@ -49,5 +49,6 @@
    - LovelyA72 - [Anticipations of This Term](https://icm.kmoene.com/p/134712-1219)
    - https://www.longworks.art/icm1
    - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/09/13/week-1/), [Portrait](https://editor.p5js.org/hnc247/sketches/7DIv92x4P)
+   - Matthew -- [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/), [Portrait](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/ATS6nizXe)
 
 
