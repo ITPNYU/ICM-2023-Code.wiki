@@ -23,6 +23,7 @@
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Name (optional) -- Question: Why is it that this is like this and that is like that?
    - Josh -- How do I blah blah.
+   - Panithan (Penny) -- What's the different between the bezier and curve ?, How could I make the bezier and arc to be fill?
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
