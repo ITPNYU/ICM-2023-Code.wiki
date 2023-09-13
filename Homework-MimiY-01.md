@@ -2,6 +2,7 @@
 
 * RESOURCES FROM CLASS:
    * [width-2-height corners](https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
+   * [video about rotation with push() and pop()](https://www.youtube.com/watch?v=o9sgjuh-CBM)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1XzmGOFxByH-D3KZJZ0OmDREOGi7cVXbq/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) Post a url to your answers on the Google Doc.
