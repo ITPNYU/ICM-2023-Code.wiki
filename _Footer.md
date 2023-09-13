@@ -1,1 +1,0 @@
-Fiona Wang --[self portrait](https://editor.p5js.org/fiowshuxuan/sketches/T-k3kvQ3u)
