@@ -43,3 +43,4 @@
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Fay Cai -- ["self-portrait"](https://editor.p5js.org/Faycx/sketches/R1O0cgjY4)
    - Lejing Qiu -- [week1 blog](https://lejingqiu.notion.site/ICM-Week-1-faa51edddd6747d6aaa0f47ebdb0e4d8), [peace](https://editor.p5js.org/lqiuuu/sketches/yw-iiE-5Z)
+   _ Fiona Wang -- [self- portrait](https://editor.p5js.org/fiowshuxuan/sketches/T-k3kvQ3u)
