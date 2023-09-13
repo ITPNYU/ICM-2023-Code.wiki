@@ -40,6 +40,6 @@
    - Octavio Figueroa -- [WEEK 1 ICM Blog Post](https://wp.nyu.edu/tischschoolofthearts-octaviosicm/week-1/), [Blinking Self Portrait](https://editor.p5js.org/OctavioFM/sketches/FYcKdmsiL) 
    - Tamanna Jain -- [ICM Week 1 Blog](https://www.notion.so/Week-1-3805e9658b8246cd85077cfc2584bf26?pvs=4), [So Pretty](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
  - Shohnigor -- [ICM Week 1 Blog post](https://lacy-lung-69c.notion.site/ICM-blog-post-1-06c758bfbac34b77903b23930741ac60?pvs=4), [I programmed to draw my face](https://editor.p5js.org/Shohnigor/sketches/ZqGxW5iEt) -- it was fun to make 
- - Chienn Tai -- [ICM week 1 post](https://www.notion.so/chienntai/ICM-Week-1-blog-post-aca7a50685f1435cadafd44b0198674f?pvs=4), [Self-Portrait: Alien Version](https://editor.p5js.org/chienntai/sketches/M92rdOwZJ) 
+ - Chienn Tai -- [ICM week 1 post](https://www.notion.so/chienntai/ICM-Week-1-blog-post-aca7a50685f1435cadafd44b0198674f?pvs=4), [Self-Portrait: Alien Version](https://editor.p5js.org/chienntai/sketches/M92rdOwZJ) a reflection of my hectic state in NYC
  - Cassidy Chen -- [ICM week 1 post](https://cassidy-itppcompf2023.notion.site/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e&pvs=4), [Self Portrait](https://editor.p5js.org/CassidyC1225/sketches/9d6sPDoFJ)
 
