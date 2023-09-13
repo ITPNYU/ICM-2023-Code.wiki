@@ -29,6 +29,7 @@
    - Shohnigor - I was not able to use triangle and arc it was hard for me to control them and put them where I wanted them to be, could you explain how to use these figures 
    - Octavio - The image we had to reproduce had a diagonal red rectangle (or line) which seemed to have stroke on one side and no stroke on the other side. I noticed that some of my classmates achieved that same effect just by drawing a red line with stroke, why is that?
    - Xinyu - Is there any easy way to fill irregular area? Just like the paint bucket in the computer's drawing function that can quickly fill colors in a closed area?
+  -Chienn - Are we just trying to test our dimensional analysis to draw without a ruler/grid for this stage? 
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
