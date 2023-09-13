@@ -26,3 +26,4 @@
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
+   - Panithan Kasinphila -- [blog post](https://www.taapani.com/itp-computational-media/class-01), [Panithan(Penny)](https://editor.p5js.org/pk2785/sketches/78teNNCYq)
