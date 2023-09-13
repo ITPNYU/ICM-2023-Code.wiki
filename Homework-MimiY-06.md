@@ -26,5 +26,5 @@
 
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
-   - Panithan Kasinphila (Penny) -- [blog post](https://www.taapani.com/itp-computational-media/class-01), [Panithan(Penny)- Self portrait](https://editor.p5js.org/pk2785/sketches/78teNNCYq)
+   - Panithan Kasinphila (Penny) -- [blog post](https://www.taapani.com/itp-computational-media/class-01), Self portrait [Panithan(Penny)](https://editor.p5js.org/pk2785/sketches/78teNNCYq)
    - Qiuyao/Lois -- [blog post](https://qiuyaohelois.notion.site/336754a472a84800817aa25258d289ce?v=00a6aa62bc4c431eb38739a134cc07b4&pvs=4)，
