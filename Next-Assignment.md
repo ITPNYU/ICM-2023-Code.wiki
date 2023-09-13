@@ -3,8 +3,7 @@
 # Week 2
 
 * RESOURCES FROM CLASS:
-   * [Moving to the corners](https://editor.p5js.org/icm4.0/sketches/dze-1JdeL)
-   * [rect() and line()](https://editor.p5js.org/icm4.0/sketches/o5_TuxeE6)
+   * [width-2-height corners](https://editor.p5js.org/icm4.0/sketches/TOTkDN35r)
 
 * TEST YOURSELF: 
 [Worksheet](https://docs.google.com/document/d/1dUgyAUuYdXSIfemiOe-CvYhd8ZqsS1Oz/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) Post a url to your answers on the Google Doc.
