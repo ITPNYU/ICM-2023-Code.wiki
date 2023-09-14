@@ -45,4 +45,5 @@
    - Lejing Qiu -- [week1 blog](https://lejingqiu.notion.site/ICM-Week-1-faa51edddd6747d6aaa0f47ebdb0e4d8), [peace](https://editor.p5js.org/lqiuuu/sketches/yw-iiE-5Z)
    - Fiona Wang -- [blog](https://fionawshuxuan.notion.site/Weekly-blog-1-4b333c3b0e5c447487de67e67cc7ce44?pvs=4)[self portrait](https://editor.p5js.org/fiowshuxuan/sketches/T-k3kvQ3u)
    - Sofia Shen [Loki](https://editor.p5js.org/buymecheesecake/full/s9wPP0a7t), [blog](https://buymecheesecake.notion.site/Computational-Media-851b3449d8c54a1fa678d3517f2e6d2a?pvs=4)
+  - Michal Shoshan [blog] (https://www.notion.so/michalshoshan/ITP-d8b22138fc8b455eb43b9893588327b4), [self portrait] (https://www.notion.so/michalshoshan/Week-01-self-portrait-6c464e72073045cfb9aff943d11c9913)
   
