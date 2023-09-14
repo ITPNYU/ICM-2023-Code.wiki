@@ -44,4 +44,5 @@
    - Fay Cai -- ["self-portrait"](https://editor.p5js.org/Faycx/sketches/R1O0cgjY4)
    - Lejing Qiu -- [week1 blog](https://lejingqiu.notion.site/ICM-Week-1-faa51edddd6747d6aaa0f47ebdb0e4d8), [peace](https://editor.p5js.org/lqiuuu/sketches/yw-iiE-5Z)
    - Fiona Wang -- [blog](https://fionawshuxuan.notion.site/Weekly-blog-1-4b333c3b0e5c447487de67e67cc7ce44?pvs=4)[self portrait](https://editor.p5js.org/fiowshuxuan/sketches/T-k3kvQ3u)
+   - Sofia Shen [Loki] https://editor.p5js.org/buymecheesecake/full/s9wPP0a7t
   
