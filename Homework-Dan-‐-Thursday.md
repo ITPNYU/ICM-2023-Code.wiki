@@ -49,3 +49,4 @@
   - Linna Zhou [Self-Portrait](https://editor.p5js.org/linnazhou/sketches/dsROsiqHz),[Blog](https://wordpress.com/post/itpblog8.wordpress.com/48)
   - Iris Wu [Self Portrait](https://editor.p5js.org/bw2635/sketches/nomqvPeUm), [blog](https://bw0914.notion.site/Week-1-Introduction-and-drawing-cca102e1147b436a8029384a86d6e517?pvs=4)
   - Georgia Chen [Self-Portrait](https://editor.p5js.org/georgiachen/sketches/O93hSVg11), [blog](https://georgiachen.notion.site/Week1-24ebcf808ec74655b83ca40baef9b0ed?pvs=4)
+- Wallis Millar-Blanchaer [Self-Portrait](<iframe src="https://editor.p5js.org/wcm9947/full/UnpRhrElF"></iframe>), [blog](https://www.notion.so/wallismb/Intro-to-Computational-Media-b0ec40aeaa2c4034a123aba95745281c?pvs=4)
