@@ -38,7 +38,7 @@ links we talked about
 **do**:
 1. log into [a p5.js web editor account](http://editor.p5js.org/).
 2. create a external blog (wordpress, notion, google doc, etc).
-3. [complete this worksheet](https://docs.google.com/document/d/1SrQWMnmqeM06pD9QyEaUxLSSmFDFMdXT/edit#heading=h.gjdgxs). 
+3. [complete this worksheet](https://docs.google.com/document/d/1q9OpueWLsBTHc68KShxsCy64B0l-enxeoNWY7V6Rz60/edit?copiedFromTrash#heading=h.gjdgxs). 
 4. Create a "self" portrait using 2D primitive shapes. Play with symmetry in your portrait. Shapes include – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function.
 5. Write a blog post, due 24 hours before the next class.    
      a. how computation applies to your interests -- could be a subject you've studied, a job you've worked, a personal hobby, cause you care about   
