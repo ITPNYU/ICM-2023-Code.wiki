@@ -49,3 +49,40 @@ links we talked about
 (optional) **watch**:
 1. before HW: [Videos 1.1 - 1.6](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/1-intro/1-intro)(~1h 15m)   
 2. watch after HW: [Videos 2.1 - 2.3](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/2-variables/1-mouseX-mouseY)   (~30m)   
+
+---
+
+# Week 2
+
+**resources from class**:   
+[class 2 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/02_animation.md)   
+[class 2 slides](https://drive.google.com/file/d/1l1132zI92jv6KC1xTGjU4MQNbo2xrx4x/view?usp=sharing)   
+[class 2 demo - variables](https://editor.p5js.org/samheckle/sketches/PP2EQdES5)  
+[class 2 demo - window resize](https://editor.p5js.org/samheckle/sketches/jisNmu0Y4)  
+[class 2 demo - push, pop, transform, rotate](https://editor.p5js.org/samheckle/sketches/9pEEFcg3Q)  
+ 
+---
+links we talked about   
+[unit circle for arcs](https://www.mathsisfun.com/geometry/images/circle-unit-radians.svg)   
+[operators in javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators#assignment_operators)   
+ 
+---
+**do**:
+1. Create a sketch using the following prompt:
+* [No man is an island.](https://web.cs.dal.ca/~johnston/poetry/island.html)[ There is no such thing as a new idea.](https://www.goodreads.com/quotes/843880-there-is-no-such-thing-as-a-new-idea-it)[ Everything is related to everything else.](https://gisgeography.com/tobler-first-law-of-geography/)[ It’s all relative.](https://www.amnh.org/exhibitions/einstein/time/its-all-relative)
+* The world is defined through relationships and those relationships shape our perspectives. Use variables to build in some relationships between two or more elements in your sketch and think about how the perception of what’s happening is different depending on which element's perspective you take on. Think about:
+   * What’s related to what?
+   * How are they related?
+   * Is it a positive or negative relationship?[ Example sketch.](https://editor.p5js.org/icm4.0/sketches/GmzxUn0VB)
+   * Is it an amplifying or diminishing relationship?[ Example sketch.](https://editor.p5js.org/icm4.0/sketches/1nRJqSAqK)
+* You should definitely take a mathematical approach to answering these questions but you can also take a figurative, metaphorical approach. The elements common to all of your sketches are: position, dimensions, stroke thickness, color values. Can you relate one or more of these elements to:
+   * itself over time (so it changes over time)
+   * a different element in your sketch
+   * frameCount (which frame of animation is now)
+   * mouseX or mouseY or the combined (mouseX, mouseY) mouse position or something else!
+* You can revisit your self-portrait to build relationships (link the eyeballs together!) or create something new.
+2. this [worksheet](https://docs.google.com/document/d/1SrQWMnmqeM06pD9QyEaUxLSSmFDFMdXT/edit#heading=h.gjdgxs)
+
+(optional) **watch**:
+1. before HW:[ Videos 9.1 - 9.3](https://thecodingtrain.com/tracks/transformations-in-p5/transformations/translate-rotate-push-pop)(~1h)
+2. after HW:[ Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) (~30m) 
