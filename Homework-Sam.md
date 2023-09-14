@@ -60,6 +60,7 @@ links we talked about
 [class 2 demo - variables](https://editor.p5js.org/samheckle/sketches/PP2EQdES5)  
 [class 2 demo - window resize](https://editor.p5js.org/samheckle/sketches/jisNmu0Y4)  
 [class 2 demo - push, pop, transform, rotate](https://editor.p5js.org/samheckle/sketches/9pEEFcg3Q)  
+[full coding glossary](https://docs.google.com/presentation/d/1r8xmewrH83IHGBcAxj9kMflAEl5Aw4QxyF2q0CcJanE/edit?usp=sharing)   
  
 ---
 links we talked about   
