@@ -29,7 +29,7 @@
 ### Add Your Homework
    - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
    - Panithan Kasinphila (Penny) -- [blog post](https://www.taapani.com/itp-computational-media/class-01), [ Self portrait Panithan(Penny)](https://editor.p5js.org/pk2785/sketches/78teNNCYq)
-   - Qiuyao/Lois -- [blog post](https://qiuyaohelois.notion.site/336754a472a84800817aa25258d289ce?v=00a6aa62bc4c431eb38739a134cc07b4&pvs=4)
+   - Qiuyao/Lois -- [blog post](https://qiuyaohelois.notion.site/336754a472a84800817aa25258d289ce?v=00a6aa62bc4c431eb38739a134cc07b4&pvs=4), [self portrait](https://editor.p5js.org/qh2207/sketches/Bh6qtPo7p)
    - Xingyue -- [blog](https://elaine-icm.cargo.site/icm), [portrait](https://editor.p5js.org/Elaine59/sketches/txRheeCdX)
    - Proud  -- [blog of potrait](https://mighty-bacon-811.notion.site/f23a3427555543108a224bd1de72919a?v=422c9ed9089248e38de3a6298d5e2233&pvs=4) ,[Portrait code](https://editor.p5js.org/ca2969/sketches/rks156s0D)
    - Diana -- [Week 1](https://giddy-heart-51b.notion.site/Intro-to-Computational-Media-be28e8ccf3874ab0b6cb8a32df8bf90d?pvs=4), [Self Portrait](https://editor.p5js.org/thisistherealdiana/sketches/OOUD-UKJh)
