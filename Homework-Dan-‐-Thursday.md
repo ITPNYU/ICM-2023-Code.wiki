@@ -46,5 +46,5 @@
    - Fiona Wang -- [blog](https://fionawshuxuan.notion.site/Weekly-blog-1-4b333c3b0e5c447487de67e67cc7ce44?pvs=4)[self portrait](https://editor.p5js.org/fiowshuxuan/sketches/T-k3kvQ3u)
    - Sofia Shen [Loki](https://editor.p5js.org/buymecheesecake/full/s9wPP0a7t), [blog](https://buymecheesecake.notion.site/Computational-Media-851b3449d8c54a1fa678d3517f2e6d2a?pvs=4)
   - Michal Shoshan [Blog](https://www.notion.so/michalshoshan/Intro-to-Comp-Media-3bda9c4d9b9e4da7a133c77952df34b1), [self-portrait](https://www.notion.so/michalshoshan/Week-01-self-portrait-6c464e72073045cfb9aff943d11c9913)
-  - Linna Zhou [Self-Portrait](https://editor.p5js.org/linnazhou/sketches/dsROsiqHz)[Blog](https://wordpress.com/post/itpblog8.wordpress.com/48)
+  - Linna Zhou [Self-Portrait](https://editor.p5js.org/linnazhou/sketches/dsROsiqHz),[Blog](https://wordpress.com/post/itpblog8.wordpress.com/48)
   - Iris Wu [Self Portrait](https://editor.p5js.org/bw2635/sketches/nomqvPeUm), [blog](https://bw0914.notion.site/Week-1-Introduction-and-drawing-cca102e1147b436a8029384a86d6e517?pvs=4)
