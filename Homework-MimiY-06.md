@@ -78,3 +78,4 @@
    - Proud  -- [blog of potrait](https://mighty-bacon-811.notion.site/f23a3427555543108a224bd1de72919a?v=422c9ed9089248e38de3a6298d5e2233&pvs=4) ,[Portrait code](https://editor.p5js.org/ca2969/sketches/rks156s0D)
    - Diana -- [Week 1](https://giddy-heart-51b.notion.site/Intro-to-Computational-Media-be28e8ccf3874ab0b6cb8a32df8bf90d?pvs=4), [Self Portrait](https://editor.p5js.org/thisistherealdiana/sketches/OOUD-UKJh)
  - Lucy -- [Blog,password:Lucyitp](https://lucy-kira.webflow.io/classes/icm)
+ - &theNIGHT - [Computational Media & Me](http://ogu.zaz.mybluehost.me/computational-media-me/)
