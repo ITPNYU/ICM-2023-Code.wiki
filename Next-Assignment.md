@@ -24,14 +24,14 @@
    * You can revisit your self-portrait to build relationships (link the eyeballs together!) or create something new.
 
 * WATCH, READ, RUN CODE:
-   * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-   * Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+   * Watch Conditionals [3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
+   * Getting Started with p5: Chapter 5 (Response). | [Chapter 5 Code](https://github.com/lmccart/gswp5.js-code)
    * Go further with Transformations (Optional)
-      * [Video Tutorials 9.1-9.3](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/02_animation.md#tutorials-transformations)
+      * [Transformations Video Tutorials](https://thecodingtrain.com/tracks/transformations-in-p5)
       * Getting Started with p5: Chapters 6 (Transformations) and 8.10-8.15 (More complex motion)
 
 * ASK
-   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2023-Code/wiki/Example-Questions)
 
 
 #### Homework Links
