@@ -68,6 +68,7 @@
    - Proud - How to overwrite the rotation and how to organized the code better?
    - Caakyire: Is it okay to say I have been a little skeptical about the whole thing? I'm still figuring out my way around.
    - Qiuyao: What are the differences between curveVertex(), vertex(), and curve()? How do I choose between them? Does creating curved shapes require a lot of trial and error to get them right? It's taking quite a while. Is there any easier way to make curve accurately?
+   - Melika: I tried for a very long time to learn the bezier, and watched a couple videos on it as well and still don't understand it. I also don't really understand curve or vortex? I learned arc but thats limiting. I'm not happy with the brows on my self portrait. 
 
 
 ### Add Your Homework
