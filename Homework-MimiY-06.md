@@ -80,3 +80,4 @@
    - Diana -- [Week 1](https://giddy-heart-51b.notion.site/Intro-to-Computational-Media-be28e8ccf3874ab0b6cb8a32df8bf90d?pvs=4), [Self Portrait](https://editor.p5js.org/thisistherealdiana/sketches/OOUD-UKJh)
  - Lucy -- [Blog,password:Lucyitp](https://lucy-kira.webflow.io/classes/icm)
  - &theNIGHT - [Computational Media & Me](http://ogu.zaz.mybluehost.me/computational-media-me/)
+- Melika - blog (https://melikaitp.notion.site/Computational-Media-3b2b340e91684fc9ac14d5f981fdbd60?pvs=4), self-portrait (https://editor.p5js.org/mvlikaa/sketches/Jzdz7tK0N)
