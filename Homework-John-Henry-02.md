@@ -163,7 +163,7 @@ All assignments are **due the night before class**
 
 - a few words on notation and meaning
   - constrast syntax and order of operations in scratch.mit.edu
-- [Move Left](https://scratch.mit.edu/projects/730524637)
+- [Move Right](https://scratch.mit.edu/projects/730524637)
 - [Swirly Pen Mouse Select](https://scratch.mit.edu/projects/11659798)
 
 ### Video Examples:
