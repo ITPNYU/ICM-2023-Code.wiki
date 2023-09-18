@@ -224,6 +224,8 @@ Grouping variables into object literals and passing to functions as parameter va
   You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
 
   - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
+  - Copy your sketch link, blog entry link and questions to this document:
+    - [Wk02 Links and Questions](https://docs.google.com/document/d/1cgBm0nl9t3MdfX_tsj7FLlZqe6OGPnS4DZ51akJcX_8/edit)
 
 - WATCH, READ, RUN CODE:
 
