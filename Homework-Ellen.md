@@ -181,6 +181,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - Which choices are easier, harder? Which choices are false choices?
   - What internal or external factors influence the choice? How do others’ choices affect your choices?
   - What choices surprise you with unexpected outcomes?
-  - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||)
+  - Can you combine choices to create hard-to-predict results? (Hint: Use `&&` and `||`)
   - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 - WATCH • [Coding Train Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about loops ~25min
