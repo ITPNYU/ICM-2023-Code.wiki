@@ -162,13 +162,25 @@ All assignments are **due the night before class**
 - [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
 - [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
 
-### Variables
+### Colors and Images
 
-- [circleX modulo](https://editor.p5js.org/jht1493/sketches/JVoQAP3aM) Expressions
-- [circleX follow](https://editor.p5js.org/jht1493/sketches/S6fXsaBIi) Building an algorithm
-- [circleX buttons](https://editor.p5js.org/jht1493/sketches/L55nCCMds) Variables for animation
+- picking rgb colors using Applications/Utilities/Color Meter.app
+- preview of loading images, sliders, for-loops
+- [ICM Week 1 Assignment - Self Portrait by Andre Lira](https://editor.p5js.org/alira08/sketches/hp5QP5-Us)
+  - remix with attribution
+
+### Variables and Expressions
+
+- [circleX modulo](https://editor.p5js.org/jht9629-nyu/sketches/HkG6bo5KG) Expressions
+
+- [circleX buttons](https://editor.p5js.org/jht9629-nyu/sketches/57DXiQJnK) Buttons to change variables
+
+- [circleX follow](https://editor.p5js.org/jht9629-nyu/sketches/qmtBJEwMe) An algorithm to follow the mouse
 
 - [2.2.3 circleX width ui](https://editor.p5js.org/jht9629-nyu/sketches/rXhPgZ1k6)
+- reporting variable values, cooridinates and colors
+- TRY: adding specific colors using Color Meter.app
+
 - remix to demonstrate
   - global variables
   - local variables
@@ -176,6 +188,18 @@ All assignments are **due the night before class**
   - defining your own function
   - object literals
   - parameter variables
+
+### Functions + object literals
+
+Grouping variables into object literals and passing to functions as parameter variables.
+
+- [two circles object literal](https://editor.p5js.org/jht1493/sketches/LpHeTo9Hl)
+
+- [many circles object literal](https://editor.p5js.org/jht9629-nyu/sketches/mupQOIvCw)
+
+### Animation using computation
+
+- [Allison sin animation examples](https://creative-coding.decontextualize.com/changes-over-time/)
 
 ### Assignment due the night before our next class:
 
