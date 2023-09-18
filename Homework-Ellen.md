@@ -177,8 +177,7 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 - PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1tCa-qbKxMPpIdF7UOQ-rMtvYb2JK-vlyNM30FocD290/edit)
 - CREATE • CHOICES
-  - [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) 
-  - Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences.
+  - [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences.
   - Which choices are easier, harder? Which choices are false choices?
   - What internal or external factors influence the choice? How do others’ choices affect your choices?
   - What choices surprise you with unexpected outcomes?
