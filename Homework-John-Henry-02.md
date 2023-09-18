@@ -159,6 +159,7 @@ All assignments are **due the night before class**
   - why are Shapes sometimes green?
 
 - TRY: add create_ui and update_ui to your sketch to report coordinates and colors
+- TIP: use console.log to reveal order in you code and values of variables
 
 ### Video Examples:
 
