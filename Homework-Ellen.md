@@ -177,10 +177,11 @@ A big part of learning at ITP is learning from each other. Share your work and i
 
 - PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1tCa-qbKxMPpIdF7UOQ-rMtvYb2JK-vlyNM30FocD290/edit)
 - CREATE • CHOICES
-  - This week introduced how to write conditional statements to control the flow of our programs. Create a sketch that represents a choice/s that impact/s your life or others on a day-to-day or long-term basis.
-  - Which choices are easy? impossible?
-  - What internal or external factors influence decisions? How do others' choices affect you?
+  - [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) 
+  - Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences.
+  - Which choices are easier, harder? Which choices are false choices?
+  - What internal or external factors influence the choice? How do others’ choices affect your choices?
   - What choices surprise you with unexpected outcomes?
-  - What choices don't you have?
+  - Can you combine choices to create hard-to-predict results? (Hint: Use && and ||)
   - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 - WATCH • [Coding Train Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about loops ~25min
