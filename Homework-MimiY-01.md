@@ -83,5 +83,5 @@
    - Tamanna Jain -- [ICM Week 1 Blog](https://www.notion.so/Week-1-3805e9658b8246cd85077cfc2584bf26?pvs=4), [So Pretty](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
  - Shohnigor -- [ICM Week 1 Blog post](https://lacy-lung-69c.notion.site/ICM-blog-post-1-06c758bfbac34b77903b23930741ac60?pvs=4), [I programmed to draw my face](https://editor.p5js.org/Shohnigor/sketches/ZqGxW5iEt) -- it was fun to make 
  - Chienn Tai -- [ICM week 1 post](https://www.notion.so/chienntai/ICM-Week-1-blog-post-aca7a50685f1435cadafd44b0198674f?pvs=4), [Self-Portrait: Alien Version](https://editor.p5js.org/chienntai/sketches/M92rdOwZJ) a reflection of my hectic state in NYC. Edit: I thought we were doing more of an abstract/contemporary version of self-portrait I didn't expect to see my peers going on ALL IN mode lol now I feel like I have to re-do it.
- - Cassidy Chen -- [ICM week 1 blog](https://www.notion.so/cassidy-itppcompf2023/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e), [Self Portrait](https://editor.p5js.org/CassidyC1225/sketches/1vBlACzcC)
+ - Cassidy Chen -- [ICM week 1 blog](https://cassidy-itppcompf2023.notion.site/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e&pvs=4), [Self Portrait](https://editor.p5js.org/CassidyC1225/sketches/1vBlACzcC)
 
