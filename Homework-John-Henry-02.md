@@ -152,8 +152,10 @@ All assignments are **due the night before class**
 
 ### Review Example:
 
-- [1.2 draw_shapes_ui](https://editor.p5js.org/jht9629-nyu/sketches/AnDswZ6eY) Coordinates and Color.
+- [1.2 draw_shapes_ui](https://editor.p5js.org/jht9629-nyu/sketches/AnDswZ6eY)
 
+  - Order of operations.
+  - Coordinates and Color.
   - why are Shapes sometimes green?
 
 - TRY: add create_ui and update_ui to your sketch to report coordinates and colors
