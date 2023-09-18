@@ -3,14 +3,13 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 ## Contents
 
 - [Week 1 • Sept 11 • Introduction and Drawing in p5.js](#week-1--sept-11--introduction-and-drawing-in-p5js)
-- Week 2 • Sept 18 • Animation with Variables
+- [Week 2 • Sept 18 • Animation with Variables](#week-2--sept-18--animation-with-variables)
 - Week 3 • Sept 25 • Interaction with Conditionals
 - Week 4 • Oct 2 • Repetition with Loops
 - Week 5 • Oct 10 • Organization with Functions (Tuesday)
 - Week 6 • Oct 16 • More Repetition with Classes
 - Week 7 • Oct 23 • The DOM: HTML and CSS
 <!--
-- [Week 2 • Sept 18 • Animation with Variables](#week-2--sept-18--animation-with-variables)
 - [Week 3 • Sept 25 • Interaction with Conditionals](#week-3--sept-25--interaction-with-conditionals)
 - [Week 4 • Oct 2 • Repetition with Loops](#week-4--oct-2--repetition-with-loops)
 - [Week 5 • Oct 10 • Organization with Functions](#week-5--oct-10--organization-with-functions)
@@ -132,5 +131,77 @@ All assignments are **due the night before class**
 
   - [Introduction Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/01_intro.md)
   - [Animation: Variables Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/02_animation.md)
+
+---
+
+## Week 2 • Sept 18 • Animation with Variables
+
+### [Week 2 Slides](https://docs.google.com/presentation/d/1Zo4ByvByVm7JuBtIcRbjPzlPjGiBgUSXQ5xRxVN2Cf4/edit#slide=id.p)
+
+### [Week 2 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/02_animation.md)
+
+<!-- ### [ICM s2 2022 - Homework Form (Responses)]() -->
+
+### In class:
+
+- Homework review and Questions
+- Logging values to the Console
+- Introduction to variables
+- Animating shapes
+- p5's system variables
+
+### Review Example:
+
+- [1.2 draw_shapes_ui](https://editor.p5js.org/jht9629-nyu/sketches/AnDswZ6eY) Coordinates and Color. Why Shapes sometimes green?
+
+- TRY: add create_ui and update_ui to your sketch to report coordinates and colors
+
+### Video Examples:
+
+- [p5js Code! - 2.1 - mouseX,mouseY](https://editor.p5js.org/codingtrain/sketches/IeblvUQrf)
+- [p5js Code! - 2.2 - make your own variable](https://editor.p5js.org/codingtrain/sketches/xPXNdPy17)
+- [p5.js Code! - 2.4 random() - Random Square Design](https://editor.p5js.org/codingtrain/sketches/Sl8ml_Lz8)
+
+### Variables
+
+- [circleX modulo](https://editor.p5js.org/jht1493/sketches/JVoQAP3aM) Expressions
+- [circleX follow](https://editor.p5js.org/jht1493/sketches/S6fXsaBIi) Building an algorithm
+- [circleX buttons](https://editor.p5js.org/jht1493/sketches/L55nCCMds) Variables for animation
+
+- [2.2.3 circleX width ui](https://editor.p5js.org/jht9629-nyu/sketches/rXhPgZ1k6)
+- remix to demonstrate
+  - global variables
+  - local variables
+  - expressions
+  - defining your own function
+  - object literals
+  - parameter variables
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 2 Worksheet](https://docs.google.com/document/d/1xjZXCKto8cSEP6A_-QDNYF0kVMM3n6ti95i-SOJ_umA/edit?usp=sharing)
+- CREATE • Assignment #2
+  Create a sketch that includes (all of these):
+
+  - One element controlled by the mouse.
+  - One element that changes over time, independently of the mouse.
+  - One element that is different every time you run the sketch.
+
+  You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables. See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.
+
+  - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
+
+- WATCH, READ, RUN CODE:
+
+  - [Coding Train Videos 3.1 conditionals](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
+  - [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing) ~1hr
+  - [Coding Train Videos 3.3 else-if-and-or](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/3-else-if-and-or) ~1hr
+  - [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean) ~1hr
+
+    - [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+
+  - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+
+  - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
 
 ---
