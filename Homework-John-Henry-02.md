@@ -161,7 +161,10 @@ All assignments are **due the night before class**
 - TRY: add create_ui and update_ui to your sketch to report coordinates and colors
 - TIP: use console.log to reveal order in you code and values of variables
 
-- [scratch notation]()
+- a few words on notation and meaning
+  - constrast syntax and order of operations in scratch.mit.edu
+- [Move Left](https://scratch.mit.edu/projects/730524637)
+- [Swirly Pen Mouse Select](https://scratch.mit.edu/projects/11659798)
 
 ### Video Examples:
 
