@@ -59,7 +59,7 @@
 
 ### Homework Links
 
-- name -- [post title](url to blog), [sketch title](url to sketch)
+- Long -- Week 2 blog, [Self Portrait](https://editor.p5js.org/zy2907/sketches/9BzZNbfoy), [Bounce Ball 2](https://editor.p5js.org/zy2907/sketches/sR4fqB5Dp), [Chase Ball](https://editor.p5js.org/zy2907/sketches/hsQrU2JhB)
 
 ---
 
