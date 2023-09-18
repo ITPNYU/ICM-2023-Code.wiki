@@ -13,7 +13,7 @@
 - [About Our Course](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#about-our-course)
 - [Week 1 • Sept 5 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-1--sept-5--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 12 • Animation with Variables](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-2--sept-12--animation-with-variables)
-- Week 3 • Sept 19 • Interaction with Conditionals
+- [Week 3 • Sept 19 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-3--sept-19--interaction-with-conditionals)
 - Week 4 • Sept 26 • Repetition with Loops
 - Week 5 • Oct 3 • Organization with Functions
 - Week 6 • Oct 17 • More Repetition with Classes
@@ -152,3 +152,35 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - Think about what you can do to make your audience sense or think of the two words without having to spell them out.
   - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 - WATCH • [Coding Train Videos 3.1-3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about conditional statements ~1hr
+
+## Week 3 • Sept 19 • Interaction with Conditionals
+
+### In class
+
+- Share our homework
+- Relational expressions and conditional statements
+- Boolean variables
+- Combining expressions
+
+### Examples
+
+- [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/03_interaction.md)
+- [opposites: order vs chaos](https://editor.p5js.org/enickles/sketches/PyppS0Pof)
+- [random number generator](https://editor.p5js.org/enickles/sketches/oGuVHss0x)
+- [opposites: order vs chaos with reset](https://editor.p5js.org/enickles/sketches/5UaBbBLQH)
+- [checking multiple conditions, hover columns](https://editor.p5js.org/enickles/sketches/NGIyfWvO8)
+- [Boolean variables with if statements](https://editor.p5js.org/enickles/sketches/cDfF0pBQS)
+- [toggle switch](https://editor.p5js.org/enickles/sketches/boATkwO5a)
+- p5 Reference tutorial: [Interactivity](https://p5js.org/learn/interactivity.html) with the mouse and keyboard
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1tCa-qbKxMPpIdF7UOQ-rMtvYb2JK-vlyNM30FocD290/edit)
+- CREATE • CHOICES
+  - This week introduced how to write conditional statements to control the flow of our programs. Create a sketch that represents a choice/s that impact/s your life or others on a day-to-day or long-term basis.
+  - Which choices are easy? impossible?
+  - What internal or external factors influence decisions? How do others' choices affect you?
+  - What choices surprise you with unexpected outcomes?
+  - What choices don't you have?
+  - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+- WATCH • [Coding Train Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about loops ~25min
