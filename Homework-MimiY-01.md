@@ -39,7 +39,7 @@
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
    * Tamanna Jain -- [Eyes following the Mouse](https://editor.p5js.org/TammyJain1998/sketches/tsFIDsd6p)
    * Sahal Ali -- [Week 2](https://s-ahal.notion.site/Week-2-186fe7f7cce3493dbe935eae9077ac4e?pvs=4), [I'm shy](https://editor.p5js.org/s-ahal/sketches/XAMrONloE)
-   * Octavio Figueroa -- [Week2 Blog] (), [Mexican Spacefleet] (https://editor.p5js.org/OctavioFM/sketches/AZrANBtlY)
+   * Octavio Figueroa -- [Week2 Blog] (), [Mexican Spacefleet](https://editor.p5js.org/OctavioFM/sketches/AZrANBtlY)
 
 ***
 
