@@ -32,6 +32,7 @@
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
    - Sahal -- I had difficulty understanding easing—particularly the expression used to calculate it. Is there a simpler way of explaining it?
+ 
 
 
 #### Homework Links
