@@ -60,6 +60,7 @@
 ### Homework Links
 
 - Long -- Week 2 blog, [Self Portrait](https://editor.p5js.org/zy2907/sketches/9BzZNbfoy), [Bounce Ball 2](https://editor.p5js.org/zy2907/sketches/sR4fqB5Dp), [Chase Ball](https://editor.p5js.org/zy2907/sketches/hsQrU2JhB), [Clock!](https://editor.p5js.org/zy2907/sketches/-GOUBIMxs)
+- Astro Boi -- [sketch](https://editor.p5js.org/sl7882/sketches/eLCtqW3qH)
 
 ---
 
