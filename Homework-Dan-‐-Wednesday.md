@@ -56,10 +56,11 @@
 ### Questions
 
 - Add questions here! [Examples of good questions...](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
+- I really like this series project called [Meridian](https://meridian.mattdesl.com/) created by [Matt DesLauriers](https://mattdesl.com/), I am wondering how these kinds of images are generated. What is the basic logic behind it?
 
 ### Homework Links
 
-- Long -- Week 2 blog, [Self Portrait](https://editor.p5js.org/zy2907/sketches/9BzZNbfoy), [Bounce Ball 2](https://editor.p5js.org/zy2907/sketches/sR4fqB5Dp), [Chase Ball](https://editor.p5js.org/zy2907/sketches/hsQrU2JhB), [Clock!](https://editor.p5js.org/zy2907/sketches/-GOUBIMxs)
+- Long -- [Blog](longworks.art/icm1-1), [Self Portrait](https://editor.p5js.org/zy2907/sketches/9BzZNbfoy), [Bounce Ball 2](https://editor.p5js.org/zy2907/sketches/sR4fqB5Dp), [Chase Ball](https://editor.p5js.org/zy2907/sketches/hsQrU2JhB), [Clock!](https://editor.p5js.org/zy2907/sketches/-GOUBIMxs)
 - Astro Boi -- [sketch](https://editor.p5js.org/sl7882/sketches/eLCtqW3qH)
 - LovelyA72 -- [blog and sketch](https://icm.kmoene.com/p/384526-1919)
 
