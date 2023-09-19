@@ -165,7 +165,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
 ### Examples
 
 - [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/03_interaction.md)
-- [opposites: order vs chaos](https://editor.p5js.org/enickles/sketches/PyppS0Pof)
 - [random number generator](https://editor.p5js.org/enickles/sketches/oGuVHss0x)
 - [opposites: order vs chaos with reset](https://editor.p5js.org/enickles/sketches/5UaBbBLQH)
 - [checking multiple conditions, hover columns](https://editor.p5js.org/enickles/sketches/NGIyfWvO8)
