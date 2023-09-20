@@ -47,7 +47,7 @@
    * Yidan Hu -- [My Mind](https://editor.p5js.org/YidanH1999/sketches/HWas9b3Ys)
    * Shohnigor Ulmasova -- [2 Week Blog Post](https://lacy-lung-69c.notion.site/2-week-blog-393767c90a1b44d2b6e7b943dad0fa29?pvs=4), 
 [friendship](https://editor.p5js.org/Shohnigor/sketches/97QcwdeMn)
-   * Xinyu Zhang -- [week 2 BB](url to blog), [Journey](https://editor.p5js.org/XinyuZhang00/sketches/UHaohqfTs)
+   * Xinyu Zhang -- [week 2 BB](https://www.notion.so/Week-2-Blog-3d9774afd6bc44198393c7be0e65c2ef), [Journey](https://editor.p5js.org/XinyuZhang00/sketches/UHaohqfTs)
    * Josh Sun -- [Blog Week02](https://josh-sun.com/itp-blog#/icm-coding/), [What am I even doing](https://editor.p5js.org/joshwaitwhat/sketches/3ECA2iI1j)
    * Chienn Tai -- [my laptop quits after taking Listening to Machines, I’ll make up the assignment by the end of this week]
 
