@@ -12,9 +12,9 @@
 
 ### Code from class
 
-- [Example about variables, setup and draw](https://editor.p5js.org/icm2023-shiffman/sketches/1f5N8pT7o)
-- [text() in p5.js](https://editor.p5js.org/icm2023-shiffman/sketches/neGTGDC4q)
-- [translate and rotate](https://editor.p5js.org/icm2023-shiffman/sketches/kDgmio0j3)
+- [Example about variables, setup and draw](https://editor.p5js.org/icm/sketches/1f5N8pT7o)
+- [text() in p5.js](https://editor.p5js.org/icm/sketches/neGTGDC4q)
+- [translate and rotate](https://editor.p5js.org/icm/sketches/kDgmio0j3)
 
 ### Other resources from class
 
