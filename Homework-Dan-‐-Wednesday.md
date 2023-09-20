@@ -66,6 +66,7 @@
 - Matthew -- [blog and sketches](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwo)
 - baiyuanbyx -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/X_VieDgVS), [blog](https://baiyuanxingblog.wordpress.com/2023/09/20/intro-to-comp-media-week-02/)
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/09/20/icm-week-02/), [Field Condition](https://editor.p5js.org/hnc247/full/neAgcV_ms)
+- Arya -- sketch - https://editor.p5js.org/aryabansal/full/8Iuy_T_b1 
 
 ---
 
