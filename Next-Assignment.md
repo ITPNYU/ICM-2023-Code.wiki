@@ -3,8 +3,8 @@
 * RESOURCES FROM CLASS:
    * [Move line-rect towards mouse](https://editor.p5js.org/icm4.0/sketches/o5_TuxeE6)
    * [3 columns](https://editor.p5js.org/icm4.0/sketches/Es_YbpwHBs)
-   * [Light Switch](https://editor.p5js.org/icm4.0/sketches/uFNAjp4NG)
-   * [Bouncing Ball](https://editor.p5js.org/icm4.0/sketches/obSg1MFfq)
+   * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
+   * [Bouncing Ball - Works](https://editor.p5js.org/icm4.0/sketches/NSAcBdhia)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1mdMb1zbyxikplB_Aj4Q15KZi4HaDDhMy/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
