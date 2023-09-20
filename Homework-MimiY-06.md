@@ -35,7 +35,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
-   * Lois/Qiuyao -- [https://editor.p5js.org/qh2207/sketches/PyD2XBGK_]
+   * Lois/Qiuyao -- [blog post](https://qiuyaohelois.notion.site/Self-portrait-f117c56119a34fecad56b7db387bb607?pvs=4), [https://editor.p5js.org/qh2207/sketches/PyD2XBGK_]
 
 
 ***
