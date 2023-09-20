@@ -64,8 +64,7 @@
 ### Homework Links
 
 - name -- [post title](url to blog), [sketch title](url to sketch)
-- Fiona -- movingSelfportrait, https://editor.p5js.org/fiowshuxuan/sketches/RXiNHZhFZ
-
+- Fiona -- [movingSelfportrait](https://editor.p5js.org/fiowshuxuan/sketches/RXiNHZhFZ)
 ---
 
 ## Week 1: Introduction
