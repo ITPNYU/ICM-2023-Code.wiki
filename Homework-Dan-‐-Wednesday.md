@@ -64,7 +64,7 @@
 - Astro Boi -- [sketch](https://editor.p5js.org/sl7882/sketches/eLCtqW3qH)
 - LovelyA72 -- [blog and sketch](https://icm.kmoene.com/p/384526-1919)
 - Matthew -- [blog and sketches](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwo)
-- baiyuanbyx -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/X_VieDgVS)[blog](https://baiyuanxingblog.wordpress.com/2023/09/20/intro-to-comp-media-week-02/)
+- baiyuanbyx -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/X_VieDgVS), [blog](https://baiyuanxingblog.wordpress.com/2023/09/20/intro-to-comp-media-week-02/)
 
 ---
 
