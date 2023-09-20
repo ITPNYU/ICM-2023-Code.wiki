@@ -35,6 +35,7 @@
    - Octavio -- Documentation for the keyTyped function recommended adding 'return false;' at the end of the function, why?
    - Chienn -- this is outside of our current content, but will we get a chance to talk a little bit about FFT? 
    - Josh Sun -- When I change variables within push() and pop(), the variables outside of that still get affected. Is there a way for me to reset the variables when they are out of the push & pop space so I don't have to create a bunch of them to use?
+   - Xinyu -- How can we upload photos from our computer to a web-based editor? I've tried using URL uploads, but it seems to fail every time.
 
 
 
