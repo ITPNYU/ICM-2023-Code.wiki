@@ -31,6 +31,7 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Andy - is it possible to add classes or ids to elements, and is it possible to use CSS to change their appearance.
 
 
 #### Homework Links
