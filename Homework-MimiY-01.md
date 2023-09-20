@@ -42,7 +42,7 @@
    * Octavio Figueroa -- [Week2 Blog](https://wp.nyu.edu/tischschoolofthearts-octaviosicm/week-2/), [Mexican Spacefleet](https://editor.p5js.org/OctavioFM/sketches/AZrANBtlY)
    * Cassidy Chen -- [Week2 Blog](https://www.notion.so/cassidy-itppcompf2023/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e), [interference](https://editor.p5js.org/CassidyC1225/sketches/d3hI97xq9)
    * Yidan Hu -- [My Mind](https://editor.p5js.org/YidanH1999/sketches/HWas9b3Ys)
-   * Shohnigor Ulmasova -- [2 Week Blog Post](https://lacy-lung-69c.notion.site/2-week-blog-393767c90a1b44d2b6e7b943dad0fa29?pvs=4) 
+   * Shohnigor Ulmasova -- [2 Week Blog Post](https://lacy-lung-69c.notion.site/2-week-blog-393767c90a1b44d2b6e7b943dad0fa29?pvs=4), 
 [friendship](https://editor.p5js.org/Shohnigor/sketches/97QcwdeMn)
    * Xinyu Zhang -- [week 2 BB](url to blog), [Journey](https://editor.p5js.org/XinyuZhang00/sketches/UHaohqfTs)
    * Chienn Tai -- [my laptop quits after taking Listening to Machines, I’ll make up the assignment by the end of this week]
