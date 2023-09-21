@@ -69,7 +69,7 @@
 - Sofia [Blog](https://buymecheesecake.notion.site/Week-2-90f7b7e1f1934ab98e0925490e349317?pvs=4), [P5 sketch](https://editor.p5js.org/buymecheesecake/sketches/fWSeaOsjl)
 - Lejing -- [week2 blog](https://lejingqiu.notion.site/ICM-Week-2-d2e8331affd2460c82859cec6ddc497a?pvs=4), [star trail?](https://editor.p5js.org/lqiuuu/sketches/l1-k1Ekwo)
 - Michal Shoshan [Blog](https://www.notion.so/michalshoshan/Week-2-Self-portrait-Clock-design-f9414f8d95af4e5bb63c780109640401), [Self-portrait](https://editor.p5js.org/mbs9316/sketches/gFgvoaaO_), [Clock 01](https://editor.p5js.org/mbs9316/full/TP84Jo_6A)
-- Georgia Chen [blog](https://georgiachen.notion.site/Week-2-09-04-ef48150b21e4453e8e0b3a8a41f3da98?pvs=4) , [Moving self-portrait] (https://editor.p5js.org/georgiachen/sketches/_wsY0cAiO)
+- Georgia Chen [blog](https://georgiachen.notion.site/Week-2-09-04-ef48150b21e4453e8e0b3a8a41f3da98?pvs=4) , [Moving self-portrait](https://editor.p5js.org/georgiachen/sketches/_wsY0cAiO)
 
 ## Week 1: Introduction
 
