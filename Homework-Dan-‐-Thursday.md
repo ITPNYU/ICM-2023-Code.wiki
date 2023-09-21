@@ -72,7 +72,7 @@
 - Georgia Chen [blog](https://georgiachen.notion.site/Week-2-09-04-ef48150b21e4453e8e0b3a8a41f3da98?pvs=4),[selfportrait](https://editor.p5js.org/georgiachen/sketches/_wsY0cAiO)
 - Linna Zhou [bouncing ball](https://editor.p5js.org/linnazhou/sketches/a1-IVakwzZ)
 - Iris Wu [animation](https://editor.p5js.org/bw2635/sketches/oVfMMuIAH), [blog](https://bw0914.notion.site/Week-2-Animation-8ea84929adcf4fb9b563b1feb619faf8?pvs=4)
-- Wallis [animation](https://editor.p5js.org/wcm9947/sketches/5ljZYKEEs), [blog] (https://www.notion.so/wallismb/Intro-to-Computational-Media-b0ec40aeaa2c4034a123aba95745281c?pvs=4), clock 
+- Wallis [animation](https://editor.p5js.org/wcm9947/sketches/5ljZYKEEs),[blog](https://www.notion.so/wallismb/Intro-to-Computational-Media-b0ec40aeaa2c4034a123aba95745281c?pvs=4), clock 
 
 ## Week 1: Introduction
 
