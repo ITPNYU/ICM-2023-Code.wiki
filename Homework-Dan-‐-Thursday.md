@@ -71,6 +71,7 @@
 - Michal Shoshan [Blog](https://www.notion.so/michalshoshan/Week-2-Self-portrait-Clock-design-f9414f8d95af4e5bb63c780109640401), [Self-portrait](https://editor.p5js.org/mbs9316/sketches/gFgvoaaO_), [Clock 01](https://editor.p5js.org/mbs9316/full/TP84Jo_6A)
 - Georgia Chen [blog](https://georgiachen.notion.site/Week-2-09-04-ef48150b21e4453e8e0b3a8a41f3da98?pvs=4),[selfportrait](https://editor.p5js.org/georgiachen/sketches/_wsY0cAiO)
 - Linna Zhou [bouncing ball](https://editor.p5js.org/linnazhou/sketches/a1-IVakwzZ)
+- Iris Wu [animation](https://editor.p5js.org/bw2635/sketches/oVfMMuIAH), [blog](https://bw0914.notion.site/Week-2-Animation-8ea84929adcf4fb9b563b1feb619faf8?pvs=4)
 
 ## Week 1: Introduction
 
