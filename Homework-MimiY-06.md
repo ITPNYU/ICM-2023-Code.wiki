@@ -41,7 +41,7 @@
    * Elaine-- Week 2 Blog https://elaine-icm.cargo.site/icm
                           https://editor.p5js.org/Elaine59/sketches/FIrFHEzot
                           https://editor.p5js.org/Elaine59/sketches/cybA-HOmy
-   * Panithan (Penny) -- [Blog Post](https://www.taapani.com/itp-computational-media/class02), -- [Week 2 code](https://editor.p5js.org/pk2785/sketches/TS0alRmGi)
+   * Panithan (Penny) -- [Blog Post](https://www.taapani.com/itp-computational-media/class02), -- [Week 2 code](https://editor.p5js.org/pk2785/sketches/TS0alRmGi), -- [Try rotate](https://editor.p5js.org/pk2785/sketches/yQYKnDSYp)
 * Proud -- [blog of potrait](https://mighty-bacon-811.notion.site/f23a3427555543108a224bd1de72919a?v=422c9ed9089248e38de3a6298d5e2233&pvs=4) ,[Portrait 2 code](https://editor.p5js.org/ca2969/sketches/rks156s0D)
 ***
 
