@@ -43,6 +43,7 @@
                           https://editor.p5js.org/Elaine59/sketches/cybA-HOmy
    * Panithan (Penny) -- [Blog Post](https://www.taapani.com/itp-computational-media/class02) -- , -- [Portrait Week 2](https://editor.p5js.org/pk2785/sketches/TS0alRmGi) -- , -- [Try rotate1](https://editor.p5js.org/pk2785/sketches/yQYKnDSYp) , [rotate 2](https://editor.p5js.org/pk2785/sketches/DmetZ-tc0)
 * Proud -- [blog of potrait](https://mighty-bacon-811.notion.site/f23a3427555543108a224bd1de72919a?v=422c9ed9089248e38de3a6298d5e2233&pvs=4) ,[Portrait 2 code](https://editor.p5js.org/ca2969/sketches/rks156s0D)
+* Andy -- [Week 2 - Elements Relationship](https://editor.p5js.org/and-the-night/sketches/PTt5OPet0)
 
 ***Lucy - [Blog] (https://www.notion.so/lucy-kira/Week-2-a9f41704be8e4961bba0d2548e69201e?pvs=4)
 
