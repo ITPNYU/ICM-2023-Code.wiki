@@ -41,6 +41,7 @@
    * Elaine-- Week 2 Blog https://elaine-icm.cargo.site/icm
                           https://editor.p5js.org/Elaine59/sketches/FIrFHEzot
                           https://editor.p5js.org/Elaine59/sketches/cybA-HOmy
+   * Panithan (Penny) -- [Week 2](https://editor.p5js.org/pk2785/sketches/TS0alRmGi)
 
 ***
 
