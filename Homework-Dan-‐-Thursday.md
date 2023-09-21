@@ -12,12 +12,12 @@
 
 ### Code from class
 
-- [text and variables](https://editor.p5js.org/icm2023-shiffman/sketches/R4bNne5M9)
-- [arc()](https://editor.p5js.org/icm2023-shiffman/sketches/U-SFH1rVa)
-- [translate and rotate](https://editor.p5js.org/icm2023-shiffman/sketches/kDgmio0j3)
-- [width and height variables](https://editor.p5js.org/icm2023-shiffman/sketches/BPuWPT4Ns)
-- [beginShape(), endShape()](https://editor.p5js.org/icm2023-shiffman/sketches/H6Tye8Eps)
-- [setup, draw, variables](https://editor.p5js.org/icm2023-shiffman/sketches/7Xaf7NykN)
+- [text and variables](https://editor.p5js.org/icm/sketches/R4bNne5M9)
+- [arc()](https://editor.p5js.org/icm/sketches/U-SFH1rVa)
+- [translate and rotate](https://editor.p5js.org/icm/sketches/kDgmio0j3)
+- [width and height variables](https://editor.p5js.org/icm/sketches/BPuWPT4Ns)
+- [beginShape(), endShape()](https://editor.p5js.org/icm/sketches/H6Tye8Eps)
+- [setup, draw, variables](https://editor.p5js.org/icm/sketches/7Xaf7NykN)
 
 ### Other resources from class
 
