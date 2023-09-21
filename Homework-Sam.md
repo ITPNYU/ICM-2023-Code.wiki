@@ -87,3 +87,30 @@ links we talked about
 (optional) **watch**:
 1. before HW:[ Videos 9.1 - 9.3](https://thecodingtrain.com/tracks/transformations-in-p5/transformations/translate-rotate-push-pop)(~1h)
 2. after HW:[ Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) (~30m) 
+
+---
+
+# Week 2
+
+**resources from class**:   
+ [class 3 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/03_interaction.md)   
+ 
+---
+links we talked about   
+  
+ 
+---
+**do**:
+1. Create a sketch using the following prompt:
+* [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. Create a sketch that asks people to make difficult choices that have surprising consequences.
+   * Which choices are easier, harder? Which choices are false choices?
+   * What internal or external factors influence the choice? How do others’ choices affect your choices?
+   * What choices surprise you with unexpected outcomes?
+   * Can you combine choices to create hard-to-predict results? (Hint: Use && and ||)
+* Submit on [homework form](https://docs.google.com/forms/d/e/1FAIpQLSc5WZdXYTJJtNgSP6O2XFWU715kqMIx1Ou7zz6k2SfgXy81KQ/viewform?usp=sf_link)   
+2. this [worksheet](https://docs.google.com/document/d/1cwMyA6eie7GkqEQhdzzhx6SaSy6mqvjD/edit#heading=h.gjdgxs)
+
+(optional) **watch**:   
+before homework, these were already assigned last week but if you want further review:
+1. review translate, push, pop:[ Videos 9.1 - 9.3](https://thecodingtrain.com/tracks/transformations-in-p5/transformations/translate-rotate-push-pop)(~1h)
+2. review conditionals:[ Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) (~30m) 
