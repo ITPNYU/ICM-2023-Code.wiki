@@ -5,6 +5,7 @@
    * [3 columns](https://editor.p5js.org/icm4.0/sketches/Es_YbpwHBs)
    * [Bouncing Ball - Doesn't Work](https://editor.p5js.org/icm4.0/sketches/-n5HtqVlL)
    * [Bouncing Ball - Works](https://editor.p5js.org/icm4.0/sketches/NSAcBdhia)
+   * [Elaine's Circles - Simplified](https://editor.p5js.org/icm4.0/sketches/_RIqSKbwq)
 
 * TEST YOURSELF: Complete [Worksheet 3](https://docs.google.com/document/d/1mwxqBxcU8DLqW-M0JyN4i3yFa0BcBCrG/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
