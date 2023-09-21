@@ -36,7 +36,7 @@
 
 #### Homework Links
    * Boaty McBoatface -- [blog post](url to blog), [zoog]
-   * Lois/Qiuyao -- [blog post](https://qiuyaohelois.notion.site/Self-portrait-f117c56119a34fecad56b7db387bb607?pvs=4), [https://editor.p5js.org/qh2207/sketches/YBxPEHCGU]
+   * Lois/Qiuyao -- [blog post](https://qiuyaohelois.notion.site/Self-portrait-f117c56119a34fecad56b7db387bb607?pvs=4), [throat](https://editor.p5js.org/qh2207/sketches/YBxPEHCGU)
    * Diana -- [Week 2](https://giddy-heart-51b.notion.site/Week-2-57799069f17546a390bad417ad467afc?pvs=4), [New Self Portrait](https://editor.p5js.org/thisistherealdiana/sketches/UZstommOi)
    * Elaine-- Week 2 Blog https://elaine-icm.cargo.site/icm
                           https://editor.p5js.org/Elaine59/sketches/FIrFHEzot
