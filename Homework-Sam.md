@@ -94,10 +94,15 @@ links we talked about
 
 **resources from class**:   
  [class 3 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/03_interaction.md)   
- 
+ [class 3 slides](https://drive.google.com/file/d/1uMuhza2jYCiv4hab2fKV0p0hOgOFbZEi/view?usp=sharing)  
+ [demo 1 - push pop review](https://editor.p5js.org/samheckle/sketches/L0mExxHaLB)  
+ [demo 2 - cascading conditionals](https://editor.p5js.org/samheckle/sketches/dsBoFTZ7r)  
+ [demo 3 - if statements in order with rectangle moving around screen](https://editor.p5js.org/samheckle/sketches/ICOgOYrrK)  
+
 ---
 links we talked about   
-  
+  * [no loop](https://p5js.org/reference/#/p5/noLoop)  
+  * [notion notes](https://samheckle.notion.site/samheckle/ICM-Notion-Blog-Notes-64ca302e57af4021840c045bfd750a39)
  
 ---
 **do**:
@@ -108,9 +113,10 @@ links we talked about
    * What choices surprise you with unexpected outcomes?
    * Can you combine choices to create hard-to-predict results? (Hint: Use && and ||)
 * Submit on [homework form](https://docs.google.com/forms/d/e/1FAIpQLSc5WZdXYTJJtNgSP6O2XFWU715kqMIx1Ou7zz6k2SfgXy81KQ/viewform?usp=sf_link)   
-2. this [worksheet](https://docs.google.com/document/d/1cwMyA6eie7GkqEQhdzzhx6SaSy6mqvjD/edit#heading=h.gjdgxs)
+2. this [worksheet](https://docs.google.com/document/d/1cwMyA6eie7GkqEQhdzzhx6SaSy6mqvjD/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
 
 (optional) **watch**:   
 before homework, these were already assigned last week but if you want further review:
 1. review translate, push, pop:[ Videos 9.1 - 9.3](https://thecodingtrain.com/tracks/transformations-in-p5/transformations/translate-rotate-push-pop)(~1h)
 2. review conditionals:[ Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) (~30m) 
+3. primer for loops: [Videos 4.1 & 4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)
