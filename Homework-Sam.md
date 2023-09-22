@@ -90,7 +90,7 @@ links we talked about
 
 ---
 
-# Week 2
+# Week 3
 
 **resources from class**:   
  [class 3 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/03_interaction.md)   
