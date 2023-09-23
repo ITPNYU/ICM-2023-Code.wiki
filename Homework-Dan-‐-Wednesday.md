@@ -26,8 +26,7 @@
 - [The Modulo Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder)
 - [Shunsuke Takawo](https://www.instagram.com/takawo_dailycoding/?hl=en), [Saskia Freeke](https://sasj.nl/portfolio/), [Fidenze](https://tylerxhobbs.com/fidenza)
 - [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) and [dist()]()
-- [Sandspiel](https://maxbittker.com/making-sandspiel) and
-- [Cellular Automata](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
+- [Sandspiel](https://maxbittker.com/making-sandspiel) and [Cellular Automata](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
 - [cursor()](https://p5js.org/reference/#/p5/cursor)
 
 ### Assignment
@@ -47,6 +46,7 @@
 - Add questions here!
 
 ### Homework Links
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 
 ---
 

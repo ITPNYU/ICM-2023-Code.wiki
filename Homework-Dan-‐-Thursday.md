@@ -6,6 +6,50 @@
 | Office Hours          | (check email for calendar link)                                                                                                                                                                                                                                        |
 | Additional Help       | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
+--
+
+## Week 3: Conditionals
+
+### Code from class
+- [worksheet solution with counter](https://editor.p5js.org/icm/sketches/TAEWuWEqq)
+- [distance and circular checking](https://editor.p5js.org/icm/sketches/GvE4vnQSH)
+- [bouncing ball starter code](https://editor.p5js.org/icm/sketches/uP8s_2xPv)
+- [map() and constrain()](https://editor.p5js.org/icm/sketches/uKsHEZiVQ)
+- [map() and arc()](https://editor.p5js.org/icm/sketches/Z9BtEuHx1)
+- [random dots](https://editor.p5js.org/icm/sketches/J13rOC64j)
+- [trails and arcs](https://editor.p5js.org/icm/sketches/kKUZHmUW9)
+- [toggle button](https://editor.p5js.org/icm/sketches/Wwoh1w632)
+
+### Other resources from class
+
+- [That Creative Code Page](https://available-anaconda-10d.notion.site/That-Creative-Code-Page-c5550ef2f7574126bdc77b09ed76651b)
+- [Calculating Pi with Darts from Physics Girl](https://www.youtube.com/watch?v=M34TO71SKGk), [Pi Approximation Coding Challenge](https://thecodingtrain.com/challenges/95-approximating-the-value-of-pi)
+- [The Modulo Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder)
+- [Shunsuke Takawo](https://www.instagram.com/takawo_dailycoding/?hl=en), [Saskia Freeke](https://sasj.nl/portfolio/), [Fidenze](https://tylerxhobbs.com/fidenza)
+- [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) and [dist()]()
+- [ECMA international](https://www.ecma-international.org/publications-and-standards/standards/ecma-262/)
+- [Perlin Noise Flow Field Coding Challenge](https://thecodingtrain.com/challenges/24-perlin-noise-flow-field) - (for reference, well beyond where we are in class right now.)
+- [blendMode()](https://p5js.org/reference/#/p5/blendMode)
+
+### Assignment
+
+- [Worksheet 3](https://docs.google.com/document/d/11BAw7gx8h-QvLjgohsyNwNtbkKgzAg2mdUjhfX_hLCk/edit?usp=sharing) for self-study.
+- [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own scenario.
+  - Try making a rollover, button, or slider from scratch. Compare your code to [these interface element examples](https://editor.p5js.org/icm/collections/eWjdZG1-a). Later we'll look at how this compare to built-in "DOM" elements in the browser.
+  - Create an algorithmic design with simple parameters. (One example is [10PRINT](htt://10print.org/), see: [10PRINT code example](https://editor.p5js.org/codingtrain/sketches/qtunbzeNb) and this [accompanying video](https://thecodingtrain.com/challenges/76-10Print).
+  - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+### Reading and Videos
+- (before assignment) [Conditionals videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
+- (after assignment) [Loops videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min)
+- Chapter 4.5-4.13 of [Getting Started with p5.js book(https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+### Questions
+- Add questions here!
+
+### Homework Links
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+
 ---
 
 ## Week 2: Variables
