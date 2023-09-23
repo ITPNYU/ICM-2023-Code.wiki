@@ -25,7 +25,7 @@
 - [Calculating Pi with Darts from Physics Girl](https://www.youtube.com/watch?v=M34TO71SKGk), [Pi Approximation Coding Challenge](https://thecodingtrain.com/challenges/95-approximating-the-value-of-pi)
 - [The Modulo Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder)
 - [Shunsuke Takawo](https://www.instagram.com/takawo_dailycoding/?hl=en), [Saskia Freeke](https://sasj.nl/portfolio/), [Fidenze](https://tylerxhobbs.com/fidenza)
-- modulo
+- 
 - [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) and [dist()]()
 - [Sandspiel](https://maxbittker.com/making-sandspiel) and
 - [Cellular Automata](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
