@@ -25,7 +25,6 @@
 - [Calculating Pi with Darts from Physics Girl](https://www.youtube.com/watch?v=M34TO71SKGk), [Pi Approximation Coding Challenge](https://thecodingtrain.com/challenges/95-approximating-the-value-of-pi)
 - [The Modulo Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder)
 - [Shunsuke Takawo](https://www.instagram.com/takawo_dailycoding/?hl=en), [Saskia Freeke](https://sasj.nl/portfolio/), [Fidenze](https://tylerxhobbs.com/fidenza)
-- 
 - [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) and [dist()]()
 - [Sandspiel](https://maxbittker.com/making-sandspiel) and
 - [Cellular Automata](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
@@ -42,7 +41,7 @@
 ### Reading and Videos
 - (before assignment) [Conditionals videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
 - (after assignment) [Loops videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min)
-- Chapter 4.5-4.13 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+- Chapter 4.5-4.13 of [Getting Started with p5.js book(https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
 ### Questions
 - Add questions here!
