@@ -8,6 +8,49 @@
 
 ---
 
+## Week 3: Conditionals
+
+### Code from class
+
+- [distance and circular checking](https://editor.p5js.org/icm/sketches/GvE4vnQSH)
+- [circular rollover](https://editor.p5js.org/icm/sketches/cZopDKhP3)
+- [Every 30 frames](https://editor.p5js.org/icm/sketches/N5frLOi-k)
+- [Bouncing ball starter, with constrain](https://editor.p5js.org/icm/sketches/cw_MaRQjo)
+- [Toggle open and close, boolean variable](https://editor.p5js.org/icm/sketches/z7W_dIgOU)
+
+### Other resources from class
+
+- [That Creative Code Page](https://available-anaconda-10d.notion.site/That-Creative-Code-Page-c5550ef2f7574126bdc77b09ed76651b)
+- [Random Walker](https://thecodingtrain.com/challenges/52-random-walker)
+- [Calculating Pi with Darts from Physics Girl](https://www.youtube.com/watch?v=M34TO71SKGk), [Pi Approximation Coding Challenge](https://thecodingtrain.com/challenges/95-approximating-the-value-of-pi)
+- [The Modulo Operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder)
+- [Shunsuke Takawo](https://www.instagram.com/takawo_dailycoding/?hl=en), [Saskia Freeke](https://sasj.nl/portfolio/), [Fidenze](https://tylerxhobbs.com/fidenza)
+- modulo
+- [Pythagorean Theorem](https://en.wikipedia.org/wiki/Pythagorean_theorem) and [dist()]()
+- [Sandspiel](https://maxbittker.com/making-sandspiel) and
+- [Cellular Automata](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
+- [cursor()](https://p5js.org/reference/#/p5/cursor)
+
+### Assignment
+
+- [Worksheet 3](https://docs.google.com/document/d/1h4F_PozOiQKp8oDRdzRDoAanZLALoOoHvitwNtcsVg4/edit?usp=sharing) for self-study.
+- [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own scenario.
+  - Try making a rollover, button, or slider from scratch. Compare your code to [these interface element examples](https://editor.p5js.org/icm/collections/eWjdZG1-a). Later we'll look at how this compare to built-in "DOM" elements in the browser.
+  - Create an algorithmic design with simple parameters. (One example is [10PRINT](htt://10print.org/), see: [10PRINT code example](https://editor.p5js.org/codingtrain/sketches/qtunbzeNb) and this [accompanying video](https://thecodingtrain.com/challenges/76-10Print).
+  - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+### Reading and Videos
+- (before assignment) [Conditionals videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
+- (after assignment) [Loops videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min)
+- Chapter 4.5-4.13 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+### Questions
+- Add questions here!
+
+### Homework Links
+
+---
+
 ## Week 2: Variables
 
 ### Code from class
@@ -66,7 +109,7 @@
 - Matthew -- [blog and sketches](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwo)
 - baiyuanbyx -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/X_VieDgVS), [blog](https://baiyuanxingblog.wordpress.com/2023/09/20/intro-to-comp-media-week-02/)
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/09/20/icm-week-02/), [Field Condition](https://editor.p5js.org/hnc247/full/neAgcV_ms)
-- Arya -- sketch - https://editor.p5js.org/aryabansal/full/8Iuy_T_b1 
+- Arya -- sketch - https://editor.p5js.org/aryabansal/full/8Iuy_T_b1
 
 ---
 
