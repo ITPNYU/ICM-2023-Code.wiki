@@ -255,10 +255,16 @@ Grouping variables into object literals and passing to functions as parameter va
 
   - Make your own!
 
+- Modulo Operator
+  - example: a % b
+  - [Guest Tutorial #6: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
 - Object Literals
+  - example: let a = { b: 1, c: "two" }
   - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
   - [sketch](https://editor.p5js.org/codingtrain/sketches/6J5VPMbW)
   - [Object Literal documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
+- DOM Slider UI
+  - [3.5 circleX slider](https://editor.p5js.org/jht9629-nyu/sketches/h64xxtnIM)
 
 ### Remix Examples:
 
