@@ -4,13 +4,12 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 
 - [Week 1 • Sept 11 • Introduction and Drawing in p5.js](#week-1--sept-11--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 18 • Animation with Variables](#week-2--sept-18--animation-with-variables)
-- Week 3 • Sept 25 • Interaction with Conditionals
+- [Week 3 • Sept 25 • Interaction with Conditionals](#week-3--sept-25--interaction-with-conditionals)
 - Week 4 • Oct 2 • Repetition with Loops
 - Week 5 • Oct 10 • Organization with Functions (Tuesday)
 - Week 6 • Oct 16 • More Repetition with Classes
 - Week 7 • Oct 23 • The DOM: HTML and CSS
 <!--
-- [Week 3 • Sept 25 • Interaction with Conditionals](#week-3--sept-25--interaction-with-conditionals)
 - [Week 4 • Oct 2 • Repetition with Loops](#week-4--oct-2--repetition-with-loops)
 - [Week 5 • Oct 10 • Organization with Functions](#week-5--oct-10--organization-with-functions)
 - [Week 6 • Oct 16 • More Repetition with Classes](#week-6--oct-16--more-repetition-with-classes)
@@ -241,3 +240,49 @@ Grouping variables into object literals and passing to functions as parameter va
   - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
 
 ---
+
+## Week 3 • Sept 25 • Interaction with Conditionals
+
+### [Week 3 Slides](https://docs.google.com/presentation/d/1ejnz_dmFgYRIo97Akgn7VTjSpVHprBwJ78f7P9glQQM/edit#slide=id.p)
+
+### [Week 3 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/03_interaction.md)
+
+### Additional p5js Resources
+
+- [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
+
+- [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
+
+  - Make your own!
+
+- Object Literals
+  - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
+  - [sketch](https://editor.p5js.org/codingtrain/sketches/6J5VPMbW)
+  - [Object Literal documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
+
+### Remix Examples:
+
+- [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1wxp1l1wuufXVZVoCr4CyX_3yq6UA8fsaqlrB-xxRsjI/edit)
+- CREATE • Assignment #3
+  Make a rule-based animation that incorporates motion and interaction. You can use the ideas below or invent your own!
+
+  - Try making a rollover, button, or slider from scratch that controls the visual design or behavior of other elements in the sketch.
+  - And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown().
+  - Be sure to cite the source of any material / code you use.
+
+  - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
+
+- WATCH, READ, RUN CODE:
+
+  - [Coding Train Videos 4.1 - while for ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)
+  - [Coding Train Videos 4.1 - loop nested](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/2-nested)
+
+    - ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+
+  - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
+
+  - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
