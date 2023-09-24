@@ -250,25 +250,44 @@ Grouping variables into object literals and passing to functions as parameter va
 ### Additional p5js Resources
 
 - [Expressions, variables and loops](https://creative-coding.decontextualize.com/expressions-variables-and-loops/)
-
 - [p5js summary](https://bmoren.github.io/p5js-cheat-sheet/)
-
   - Make your own!
-
 - Modulo Operator
   - example: a % b
   - [Guest Tutorial #6: The Modulo Operator with Golan Levin](https://www.youtube.com/watch?v=r5Iy3v1co0A)
+  -
 - Object Literals
   - example: let a = { b: 1, c: "two" }
   - [Video Tutorial Objects Literals](https://www.youtube.com/watch?v=-e5h4IGKZRY) | ~9mins
   - [sketch](https://editor.p5js.org/codingtrain/sketches/6J5VPMbW)
   - [Object Literal documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
-- DOM Slider UI
-  - [3.5 circleX slider](https://editor.p5js.org/jht9629-nyu/sketches/h64xxtnIM)
-
-### Remix Examples:
-
-- [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+  -
+- Remix Examples:
+  - [Interaction: Conditionals Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/03_interaction.md)
+  - [DOM Slider UI - 3.5 circleX slider](https://editor.p5js.org/jht9629-nyu/sketches/h64xxtnIM)
+  -
+- Boolean logic truth tables
+  - AND &&
+  - OR ||
+  - NOT !
+  - [Boolean Algebra Truth Tables](https://www.electronics-tutorials.ws/boolean/bool_7.html)
+  -
+- Binary Bits
+  - 0 == true
+  - 1 == false
+  - Binary AND &
+  - Binary OR |
+  - Binary XOR ^
+  - Binary NOT ~
+  ```
+  // Try in console pane
+  Number(255).toString(16)
+  ff
+  Number(255).toString(2)
+  11111111
+  parseInt('ff', 16)
+  255
+  ```
 
 ### Assignment due the night before our next class:
 
