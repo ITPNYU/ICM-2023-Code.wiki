@@ -228,12 +228,14 @@ Grouping variables into object literals and passing to functions as parameter va
 
 - WATCH, READ, RUN CODE:
 
-  - [Coding Train Videos 3.1 conditionals](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
-  - [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing) ~1hr
-  - [Coding Train Videos 3.3 else-if-and-or](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/3-else-if-and-or) ~1hr
-  - [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean) ~1hr
+  - [Coding Train Videos 3.1 conditionals](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals)
+  - [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing)
+  - [Coding Train Videos 3.3 else-if-and-or](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/3-else-if-and-or)
+  - [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)
+  - total time: ~1hour
 
     - [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+    - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
 
   - Getting Started with p5: Chapter 5 (Response). | [Get Code](https://github.com/lmccart/gswp5.js-code)
 
@@ -288,6 +290,13 @@ Grouping variables into object literals and passing to functions as parameter va
   parseInt('ff', 16)
   255
   ```
+
+### Remix class activity
+
+- [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing)
+  - [the bouncing ball](https://editor.p5js.org/codingtrain/sketches/Xm4cmQvU)
+- [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)
+  - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
 
 ### Assignment due the night before our next class:
 
