@@ -301,22 +301,21 @@ Grouping variables into object literals and passing to functions as parameter va
 ### Assignment due the night before our next class:
 
 - PRACTICE • [Week 3 Worksheet](https://docs.google.com/document/d/1wxp1l1wuufXVZVoCr4CyX_3yq6UA8fsaqlrB-xxRsjI/edit)
+
 - CREATE • Assignment #3
-  Make a rule-based animation that incorporates motion and interaction. You can use the ideas below or invent your own!
-
+  - [Two roads diverged in a yellow wood, And sorry I could not travel both...](https://www.poetryfoundation.org/poems/44272/the-road-not-taken) Life is full of difficult choices, use conditional statements to control the flow of your programs. In general this week, you should work with rule-based animation, motion, and interaction. You can use the ideas below or invent your own scenario.
+  - Try making a rollover, button, or slider from scratch. Compare your code to [these interface element examples](https://editor.p5js.org/icm/collections/eWjdZG1-a).
+  - Create an algorithmic design with simple parameters. One example is [10PRINT](http://10print.org/), see: [10PRINT code example](https://editor.p5js.org/codingtrain/sketches/qtunbzeNb) and this [accompanying video](https://thecodingtrain.com/challenges/76-10Print).
+  - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+  <!-- Make a rule-based animation that incorporates motion and interaction. You can use the ideas below or invent your own!
   - Try making a rollover, button, or slider from scratch that controls the visual design or behavior of other elements in the sketch.
-  - And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown().
+  - And / or try working with keyboard events: keyIsPressed, key, keyCode, keyPressed(), keyReleased(), keyTyped(), and keyIsDown(). -->
   - Be sure to cite the source of any material / code you use.
-
   - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
-
+  -
 - WATCH, READ, RUN CODE:
-
   - [Coding Train Videos 4.1 - while for ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)
   - [Coding Train Videos 4.1 - loop nested](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/2-nested)
-
     - ~23min | [Get Code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-
   - Getting Started with p5: Chapter 4.5-4.13 (Variables). | [Get Code](https://github.com/lmccart/gswp5.js-code)
-
   - [Repetition: Loops Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/04_loops.md)
