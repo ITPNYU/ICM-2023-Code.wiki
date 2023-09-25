@@ -302,7 +302,9 @@ Grouping variables into object literals and passing to functions as parameter va
 - visualizing the if-then-else flow
 
   - [Hand Single MouseDown - scratch example](https://scratch.mit.edu/projects/203344410)
-  - flow chart | flow blocks
+    - duplicate and add mouse over rotate
+  - [flow chart ](https://www.zenflowchart.com/guides/if-else-flowchart)
+  - if-the-else flow block
 
 ### Assignment due the night before our next class:
 
