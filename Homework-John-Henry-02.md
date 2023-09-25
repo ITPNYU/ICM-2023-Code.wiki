@@ -296,7 +296,13 @@ Grouping variables into object literals and passing to functions as parameter va
 - [Coding Train Videos 3.2 bouncing](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/2-bouncing)
   - [the bouncing ball](https://editor.p5js.org/codingtrain/sketches/Xm4cmQvU)
 - [Coding Train Videos 3.4 boolean](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/4-boolean)
+
   - [3.4_1_p5.js_Boolean_variables](https://editor.p5js.org/jht9629-nyu/sketches/1OY9mWiG4)
+
+- visualizing the if-then-else flow
+
+  - [Hand Single MouseDown - scratch example](https://scratch.mit.edu/projects/203344410)
+  - flow chart | flow blocks
 
 ### Assignment due the night before our next class:
 
