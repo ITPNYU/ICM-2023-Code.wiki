@@ -49,6 +49,7 @@
 
 ### Homework Links
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- Linna -- [Blog](https://itpblog8.wordpress.com/2023/09/24/week-3-conditionals/), [sketch (from the extra challenge worksheet)](https://editor.p5js.org/linnazhou/sketches/1jw8iXEAY)
 
 ---
 
