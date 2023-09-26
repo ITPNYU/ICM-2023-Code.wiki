@@ -112,7 +112,7 @@ links we talked about
    * What internal or external factors influence the choice? How do others’ choices affect your choices?
    * What choices surprise you with unexpected outcomes?
    * Can you combine choices to create hard-to-predict results? (Hint: Use && and ||)
-* Submit on [homework form](https://docs.google.com/forms/d/e/1FAIpQLSc5WZdXYTJJtNgSP6O2XFWU715kqMIx1Ou7zz6k2SfgXy81KQ/viewform?usp=sf_link)   
+* Submit on [homework form](https://forms.gle/qCvA2zZXkYzU1FCH9)   
 2. this [worksheet](https://docs.google.com/document/d/1cwMyA6eie7GkqEQhdzzhx6SaSy6mqvjD/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
 
 (optional) **watch**:   
