@@ -26,6 +26,7 @@
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Chienn Tai -- [Week 3 blog post ](https://wp.nyu.edu/chienntai/icm-week-3-blog-and-sketches/) 
+   * Octavio Figueroa -- [Week 3 blog post](https://eggplant-index-023.notion.site/ICM-Week-3-d534d329908a4827a95e11ef641c4eee?pvs=4)
 
 ***
 
