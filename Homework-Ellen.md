@@ -14,7 +14,7 @@
 - [Week 1 • Sept 5 • Introduction and Drawing in p5.js](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-1--sept-5--introduction-and-drawing-in-p5js)
 - [Week 2 • Sept 12 • Animation with Variables](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-2--sept-12--animation-with-variables)
 - [Week 3 • Sept 19 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-3--sept-19--interaction-with-conditionals)
-- Week 4 • Sept 26 • Repetition with Loops
+- [Week 4 • Sept 26 • Repetition with Loops](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-4--sept-26--repetition-with-loops)
 - Week 5 • Oct 3 • Organization with Functions
 - Week 6 • Oct 17 • More Repetition with Classes
 - Week 7 • Oct 24 • The DOM: HTML and CSS / Present Final Assignment
@@ -184,3 +184,45 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 - WATCH • [Coding Train Videos 4.1-4.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about loops ~25min
 - DO • Create a [ChatGPT account](https://chat.openai.com/) if you don't already have one.
+
+## Week 4 • Sept 26 • Repetition with Loops
+
+### In class
+
+- Share our homework
+- More with conditional statements
+- "AI as Tool"
+- Introduction to loops
+- "AI as Tutor"
+- Creative coding examples
+
+### Resources
+
+- [ChatGPT is everywhere. Here’s where it came from](https://www.technologyreview.com/2023/02/08/1068068/chatgpt-is-everywhere-heres-where-it-came-from/)
+- [ChatGPT and DALL-E-2 — Show me the Data Sources](https://www.linkedin.com/pulse/chatgpt-dall-e-2-show-me-data-sources-dennis-layton/)
+- NYU Libraries Machines and Society: [Large Language Models for Research and
+  Creative Use](https://guides.nyu.edu/data/llm-research-creative-use)
+- [Assigning AI: Seven Approaches for Students with Prompts](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4475995) by Dr. Ethan Mollick and Dr. Lilach Mollick, Wharton School of the University of Pennsylvania & Wharton Interactive (June 11, 2023)
+
+### Examples
+
+- [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/04_loops.md)
+- [bouncing ball](https://editor.p5js.org/enickles/sketches/ar0ZNImwT)
+- [anatomy of a for loop](https://editor.p5js.org/enickles/sketches/HuJJqXxLQ)
+- [drawing columns with a for loop - counting by columns](https://editor.p5js.org/enickles/sketches/Bi_Ssb62B)
+- [drawing columns with a for loop - counting by pixels](https://editor.p5js.org/enickles/sketches/GMUYJiPf5)
+- [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
+- [Test Pattern by Ryoji Ikeda](https://www.ryojiikeda.com/project/testpattern/) ([video](https://www.youtube.com/watch?v=jCR7KJQtwGE)) | [Generative Digital by Tyler Hobbs](https://tylerxhobbs.com/selected-works/generative-digital/1) | [Daily Art from Saskia Freeke](https://sasj.nl/portfolio/daily/) | [Shimmer by Dave Whyte](https://feralfile.com/artworks/shimmer-2nu?fromExhibition=social-codes-pcl) | [Quarantena generativa {2020} by Anna Carreras](https://www.annacarreras.com/quarantena-generativa/)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 4 Worksheet](https://docs.google.com/document/d/1gxVLiZnkbjV09u8aieFwlDypj0ExuyhHJmc0NJOqqxk/edit)
+- CREATE • PATTERNS
+  - We humans have a tendency to look for patterns everywhere. We see patterns in nature and on the urban streets of New York. We rely on patterns we’ve detected in life to make predictions and acquire knowledge. Computation is all about patterns.
+  - Observe, both outside (your surroundings) and inside (your history of thoughts and feelings), make a sketch about a specific pattern you find.
+  - Get creative. Think about how you can tell the unique story of the pattern using code.
+  - Submit on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+- WATCH
+  - [Coding Train Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about functions and [Videos 7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about arrays ~55 min
+  - [A Brief Introduction to Debugging Parts 1-4](https://vimeo.com/channels/debugging) (p5 is not mentioned, but these tips are universal for all programming languages!) ~15min
+- READ • p5 Tutorial: [A Field Guide to Debugging](https://p5js.org/learn/debugging.html)
