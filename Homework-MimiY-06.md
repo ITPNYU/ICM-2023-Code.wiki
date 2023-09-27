@@ -28,6 +28,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
    * Panithan (Penny) + Lucy -- [Penny's Blog](https://www.taapani.com/itp-computational-media/class-03) -- , -- [condition 1](https://editor.p5js.org/pk2785/sketches/jaMz9Om9t) -- ,--  [condition 2](https://editor.p5js.org/pk2785/sketches/3jTRgq7Hf)
    * Proud + Lois [2 Directions](https://editor.p5js.org/ca2969/sketches/y5UI_aP6H)
+   * Elaine & caakyire https://editor.p5js.org/Elaine59/sketches/H9VGZ3yOs
 ***
 
 # Week 2
