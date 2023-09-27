@@ -36,6 +36,7 @@ Josh Sun: Is there any way to push the drawing into different layers? Does it ha
    * Shohnigor -- [3 week blog post](https://lacy-lung-69c.notion.site/3-week-blog-post-92fcf01121954cffa2d0f32578b8de41?pvs=4), [Comfort zone](https://editor.p5js.org/Shohnigor/sketches/uGoJW6c3E) 
    * Xinyu Zhang-- [Blog loading...](Link to Blog Post), [week3 choices](https://editor.p5js.org/XinyuZhang00/sketches/IGFEohtPo) 
    * Josh -- [Week 3 Blog](https://josh-sun.com/itp-blog#/icm-coding/), [need to marry into the 1%](https://editor.p5js.org/joshwaitwhat/sketches/uOejonrVD)
+   * Zoey Ferguson -- [blog post](https://www.notion.so/zoeyferguson/Zoey-Ferguson-Blog-Posts-edc25d93178446be8c7292c840075a62?pvs=4), [Cat choices](https://editor.p5js.org/ZoeyFerguson0/sketches/0H-_yGA3w)
 
 # Week 2
 
