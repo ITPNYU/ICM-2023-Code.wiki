@@ -1,9 +1,10 @@
 ## Week 4
 * RESOURCES FROM CLASS:
-   * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/NNBzETxsD)
-   * [Hand-coded map()](https://editor.p5js.org/icm4.0/sketches/CqSzfYxdi)
+   * [Toggle Light Switch](https://editor.p5js.org/icm4.0/sketches/JTsRXjktV)
+   * [Hand-coded map()](https://editor.p5js.org/icm4.0/sketches/zl_Ibcc-I)
    * [Hand-coded Slider](https://editor.p5js.org/icm4.0/sketches/LKWpmfdnz)
-   * [Loops](https://editor.p5js.org/icm4.0/sketches/dxmDaOO9q)
+   * [Basic Loop](https://editor.p5js.org/icm4.0/sketches/HgPOfua41)
+   * [10-column Loop](https://editor.p5js.org/icm4.0/sketches/_UivP8nE5)
      
 * TEST YOURSELF: Complete [Worksheet 4](https://docs.google.com/document/d/1xhQi_mLBgxlp0i1lZIPBpQ_TOoyYbuZn/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
