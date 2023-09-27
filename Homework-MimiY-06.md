@@ -121,4 +121,4 @@
  - Lucy -- [Blog](https://lucy-kira.notion.site/lucy-kira/ICM-676e2a72b6784c92bea8587f257496bc)
  - &theNIGHT - [Computational Media & Me](http://ogu.zaz.mybluehost.me/computational-media-me/)
 - Melika - [blog](https://melikaitp.notion.site/Computational-Media-3b2b340e91684fc9ac14d5f981fdbd60?pvs=4), [self-portrait ](https://editor.p5js.org/mvlikaa/sketches/Jzdz7tK0N)
-- Caakyire - [blog post](https://caakyire.nationtonstudios.com/week-1), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS)
+- Caakyire - [blog post](https://caakyire.nationtonstudios.com/week-1),
