@@ -29,7 +29,7 @@
    * Octavio Figueroa -- [Week 3 blog post](https://eggplant-index-023.notion.site/Week-3-3a2d897960764b488805b0d6d9304f45?pvs=4), [Two Roads](https://editor.p5js.org/OctavioFM/sketches/PnZhzmBlM)
    * Tamanna -- [Week 3](https://www.notion.so/Conditionals-078ce0d047414cdc97006b00e8bd8e33?pvs=4) , [Difficult Choices](https://editor.p5js.org/TammyJain1998/sketches/5RiPOrYP1)
    * Cassidy -- [Difficult Choices](https://editor.p5js.org/CassidyC1225/sketches/8-3_eWp7Rj)
-   * Yidan -- [Week 3 blog post ] (https://www.notion.so/yidanpcomp2023/Week-3-4b7d858f211644348e00718e6380466b?pvs=4) 
+   * Yidan -- [Week 3](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-3-4b7d858f211644348e00718e6380466b) 
 ***
 
 # Week 2
