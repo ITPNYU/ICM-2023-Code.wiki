@@ -31,6 +31,8 @@
    * Cassidy -- [Difficult Choices](https://editor.p5js.org/CassidyC1225/sketches/8-3_eWp7Rj)
    * Yidan -- [Week 3](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-3-4b7d858f211644348e00718e6380466b) 
    * Sahal Ali -- [Week 3](https://s-ahal.notion.site/Week-3-4603afacc1d643a0a2d4b8ac2ff7745d?pvs=4), [Your Toy](https://editor.p5js.org/s-ahal/sketches/klNMh6SAu)
+   * Shohnigor -- [Title of Blog Post](Link to Blog Post), [Comfort zone](https://editor.p5js.org/Shohnigor/sketches/uGoJW6c3E) 
+   
 ***
 
 # Week 2
