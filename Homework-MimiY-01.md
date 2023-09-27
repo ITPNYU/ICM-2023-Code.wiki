@@ -37,7 +37,7 @@
    * Yidan -- [Week 3](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-3-4b7d858f211644348e00718e6380466b),[Choose](https://editor.p5js.org/YidanH1999/sketches/OUGyaL0DC)
    * Sahal Ali -- [Week 3](https://s-ahal.notion.site/Week-3-4603afacc1d643a0a2d4b8ac2ff7745d?pvs=4), [Your Toy](https://editor.p5js.org/s-ahal/sketches/klNMh6SAu)
    * Shohnigor -- [3 week blog post](https://lacy-lung-69c.notion.site/3-week-blog-post-92fcf01121954cffa2d0f32578b8de41?pvs=4), [Comfort zone](https://editor.p5js.org/Shohnigor/sketches/uGoJW6c3E) 
-   * Xinyu Zhang-- [Blog loading...](Link to Blog Post), [week3 choices](https://editor.p5js.org/XinyuZhang00/sketches/IGFEohtPo) 
+   * Xinyu Zhang-- [Week 3 Blog](https://www.notion.so/Week-3-Blog-14ce46ca2d7844dfad71524c117f311f?pvs=4), [week3 choices](https://editor.p5js.org/XinyuZhang00/sketches/IGFEohtPo) 
    * Josh -- [Week 3 Blog](https://josh-sun.com/itp-blog#/icm-coding/), [need to marry into the 1%](https://editor.p5js.org/joshwaitwhat/sketches/uOejonrVD)
    * Zoey Ferguson -- [blog post](https://www.notion.so/zoeyferguson/Zoey-Ferguson-Blog-Posts-edc25d93178446be8c7292c840075a62?pvs=4), [Cat choices](https://editor.p5js.org/ZoeyFerguson0/sketches/0H-_yGA3w)
 
