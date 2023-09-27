@@ -50,6 +50,7 @@
 ### Homework Links
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Linna -- [Blog](https://itpblog8.wordpress.com/2023/09/24/week-3-conditionals/), [sketch (from the extra challenge worksheet)](https://editor.p5js.org/linnazhou/sketches/1jw8iXEAY)
+- Michal -- [character generator](<iframe src="https://editor.p5js.org/mbs9316/full/byJnDZ4dk"></iframe>), [character + shape slider](<iframe src="https://editor.p5js.org/mbs9316/full/byJnDZ4dk"></iframe>),[Character + shape and color slider](<iframe src="https://editor.p5js.org/mbs9316/full/f2zDIsKjZ"></iframe>),[]["10PRINT" variation](<iframe src="https://editor.p5js.org/mbs9316/full/D9d8g3IJH"></iframe>)
 
 ---
 
