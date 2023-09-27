@@ -21,8 +21,10 @@
 
 * ASK
    - Post at least 1 question below. [Examples of good questions...](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+   - Josh Sun: Is there any way to push the drawing into different layers? Does it have to be clear logical chain of commands? Sometimes moving around blocks of codes will interrupt the train of thoughts while coding, can I just call for new things to be in the background easily? Also is there a way to set up two sets of frameCount? I know it sounds insane but when many output all use that and all require resetting it then one frameCount won't fit it all.
+   - Zoey: Is there a built-in function or boolean which relates to the space bar / other keys being pressed? 
 
-Josh Sun: Is there any way to push the drawing into different layers? Does it have to be clear logical chain of commands? Sometimes moving around blocks of codes will interrupt the train of thoughts while coding, can I just call for new things to be in the background easily? Also is there a way to set up two sets of frameCount? I know it sounds insane but when many output all use that and all require resetting it then one frameCount won't fit it all.
+
 
  
 #### Homework Links: 1 Sketch Per Pair
