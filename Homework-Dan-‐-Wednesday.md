@@ -111,6 +111,7 @@
 - baiyuanbyx -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/X_VieDgVS), [blog](https://baiyuanxingblog.wordpress.com/2023/09/20/intro-to-comp-media-week-02/)
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/09/20/icm-week-02/), [Field Condition](https://editor.p5js.org/hnc247/full/neAgcV_ms)
 - Arya -- sketch - https://editor.p5js.org/aryabansal/full/8Iuy_T_b1
+- Fatima -- [Blog](https://www.notion.so/Week-2-aa3f9be643d84363ba0f40a247e2b11b?pvs=4), [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/rQ31fiuFJ)
 
 ---
 
