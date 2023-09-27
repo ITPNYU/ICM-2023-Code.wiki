@@ -44,7 +44,7 @@
 
 ### Questions
 - Add questions here!
-- I am wondering how these 3D infinite loops are made. [Example 1](https://twitter.com/smjtyazdi/status/1445116539116662793?s=46) , [Example 2](https://twitter.com/smjtyazdi/status/1706644876513648712?s=46)
+- I am wondering how these 3D infinite loops are made. [Example 1](https://twitter.com/smjtyazdi/status/1445116539116662793?s=46) , [Example 2](https://twitter.com/smjtyazdi/status/1706644876513648712?s=46), [Example 3](https://twitter.com/jn3008/status/1699497083013640481?s=46)
 
 ### Homework Links
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
