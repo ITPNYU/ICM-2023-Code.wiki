@@ -6,7 +6,7 @@
 | Office Hours          | (check email for calendar link)                                                                                                                                                                                                                                        |
 | Additional Help       | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
---
+---
 
 ## Week 3: Conditionals
 
