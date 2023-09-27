@@ -26,7 +26,7 @@
  
 #### Homework Links: 1 Sketch Per Pair
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Code) -- any other comments
-
+   * Panithan ( Penny ) -- [Penny's output + Lucy's condition 2](https://editor.p5js.org/pk2785/sketches/3jTRgq7Hf)-- ,-- [Penny's output + Lucy's condition 1](https://editor.p5js.org/pk2785/sketches/jaMz9Om9t) 
 ***
 
 # Week 2
