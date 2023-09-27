@@ -50,7 +50,7 @@
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [Conditions](https://icm.kmoene.com/p/115640-2701)
 - baiyuanbyx -- [Sketch](https://editor.p5js.org/baiyuanbyx/sketches/OQCpX-6gE)
-- AstroBoi -- [Sketch] (https://editor.p5js.org/sl7882/sketches/vm45ExOzI), [Blog] (https://www.astroleeart.com/post/3-0-icm)
+- AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/vm45ExOzI), [Blog](https://www.astroleeart.com/post/3-0-icm)
 
 ---
 
