@@ -55,7 +55,7 @@
 - Georgia -- [blog](https://georgiachen.notion.site/ICM-Week-3-8cff38c0329a4021a17818f1a7f8ff1e?pvs=4), [sketch1](https://editor.p5js.org/georgiachen/sketches/gYDCfXvv0), [sketch2](https://editor.p5js.org/georgiachen/sketches/YiTXr63UN)
 - Fay -- [A simple Interactive game(unpolished version)](https://editor.p5js.org/Faycx/sketches/jXNIGukQg)
 - Lejing -- [week3 blog](https://lejingqiu.notion.site/ICM-Week-3-55b765a105e24a9dad0890160d6fb7ab?pvs=4), [10 print quinoa](https://editor.p5js.org/lqiuuu/sketches/ZbX1Sp9iR)
-- Michal -- [character generator](https://editor.p5js.org/mbs9316/sketches/f2zDIsKjZ), [character generator + slider ](https://editor.p5js.org/mbs9316/sketches/byJnDZ4dk),
+- Michal -- [character generator](https://editor.p5js.org/mbs9316/sketches/f2zDIsKjZ), [character generator + slider ](https://editor.p5js.org/mbs9316/sketches/byJnDZ4dk),[character generator + color slider](https://editor.p5js.org/mbs9316/sketches/f2zDIsKjZ), ["10PRINT" variation](https://editor.p5js.org/mbs9316/sketches/D9d8g3IJH)
 
 ## Week 2: Variables
 
