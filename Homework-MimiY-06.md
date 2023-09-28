@@ -30,7 +30,7 @@
    * Proud + Lois [2 Directions](https://editor.p5js.org/ca2969/sketches/y5UI_aP6H)
    * Elaine & caakyire (https://editor.p5js.org/Elaine59/sketches/H9VGZ3yOs), [Task]
    * Lucy (Lusine)[Blog](https://www.notion.so/lucy-kira/Week-3-95e3563a4bcb42a98ba25eb82bb4390c), (https://editor.p5js.org/Greenfishyy/sketches/Ow0O6Fx8V)
-   * Diana -- [original](https://editor.p5js.org/thisistherealdiana/sketches/W7nlAD33n), [condition 1 with Melika](https://editor.p5js.org/thisistherealdiana/sketches/OpvFZwc1p), [condition 2 with Melika](https://editor.p5js.org/thisistherealdiana/sketches/MzZhEg3v6)
+   * Diana + Melika -- [condition 1](https://editor.p5js.org/thisistherealdiana/sketches/OpvFZwc1p), [condition 2](https://editor.p5js.org/thisistherealdiana/sketches/MzZhEg3v6), [bonus mix](https://editor.p5js.org/mvlikaa/sketches/25WqW130J)
 ***
 
 # Week 2
