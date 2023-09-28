@@ -129,6 +129,8 @@ before homework, these were already assigned last week but if you want further r
 
  [class 4 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/04_loops.md)  
  [review survey](https://forms.gle/KrNptxV7jN5arqtK7)  
+ [worksheet 3 problem 2](https://editor.p5js.org/samheckle/sketches/Z4lzTTuXd)  
+ [worksheet 3 problem 4](https://editor.p5js.org/samheckle/sketches/kdF5p1705L)
 
 ---
 links we talked about 
