@@ -22,12 +22,6 @@
 * ASK
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
       * Name (optional): Question
-
-      * Elif- Can you please go over map()?
-      * Elif - What did "if (canSlide) x = mouseX;" meant in the Slider example?
-      * Elif - How can we randomize colors? Do we have to give an array?
-      * Elif - How can we rotate a line grid/or our checkerboard? + how does overlay() work?
-
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
