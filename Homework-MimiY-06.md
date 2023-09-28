@@ -31,6 +31,7 @@
    * Elaine & caakyire (https://editor.p5js.org/Elaine59/sketches/H9VGZ3yOs), [Task]
    * Lucy (Lusine)[Blog](https://www.notion.so/lucy-kira/Week-3-95e3563a4bcb42a98ba25eb82bb4390c), (https://editor.p5js.org/Greenfishyy/sketches/Ow0O6Fx8V)
    * Diana + Melika -- [condition 1](https://editor.p5js.org/thisistherealdiana/sketches/OpvFZwc1p), [condition 2](https://editor.p5js.org/thisistherealdiana/sketches/MzZhEg3v6), [bonus mix](https://editor.p5js.org/mvlikaa/sketches/25WqW130J)
+   * Andy -- [Connect Four](https://editor.p5js.org/and-the-night/sketches/VQOvWZLrZ)
 ***
 
 # Week 2
