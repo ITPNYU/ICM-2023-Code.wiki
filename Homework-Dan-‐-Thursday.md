@@ -56,6 +56,7 @@
 - Fay -- [A simple Interactive game(unpolished version)](https://editor.p5js.org/Faycx/sketches/jXNIGukQg)
 - Lejing -- [week3 blog](https://lejingqiu.notion.site/ICM-Week-3-55b765a105e24a9dad0890160d6fb7ab?pvs=4), [10 print quinoa](https://editor.p5js.org/lqiuuu/sketches/ZbX1Sp9iR)
 - Michal -- [blog](https://www.notion.so/michalshoshan/Week-03-character-generator-10ea2b1540394e0c8956c09631e7bd67?pvs=4),[character generator](https://editor.p5js.org/mbs9316/full/nB0kS1Iap), [character generator + slider ](https://editor.p5js.org/mbs9316/sketches/byJnDZ4dk),[character generator + color slider](https://editor.p5js.org/mbs9316/sketches/f2zDIsKjZ), ["10PRINT" variation](https://editor.p5js.org/mbs9316/sketches/D9d8g3IJH)
+- Fiona -- [blog](https://www.notion.so/fionawshuxuan/3ab755662dbc4266b7cce2e96c1dc27b?v=030011a107ea4dee90292e811c1871ab&p=847884ee0f6146bfa7cfd98def34c37a&pm=s)
 
 ## Week 2: Variables
 
