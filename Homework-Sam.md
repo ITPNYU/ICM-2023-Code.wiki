@@ -17,6 +17,9 @@ book any and all office hours [here](https://itp.nyu.edu/help/office-hours/)
 book coding lab appointments [here](https://codinglab.itp.io/)   
 specific resident drop in hours in **room 426 on fridays 2pm-4pm**    
 
+## **important links**
+[full coding glossary](https://docs.google.com/presentation/d/1r8xmewrH83IHGBcAxj9kMflAEl5Aw4QxyF2q0CcJanE/edit?usp=sharing)  
+
 ---
 
 # Week 1
@@ -128,9 +131,15 @@ before homework, these were already assigned last week but if you want further r
 **resources from class**:   
 
  [class 4 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/04_loops.md)  
+ [class 4 slides](https://drive.google.com/file/d/10pzZaGxtgV58C9ZJjdYE7q65whg458-1/view?usp=sharing)
  [review survey](https://forms.gle/KrNptxV7jN5arqtK7)  
  [worksheet 3 problem 2](https://editor.p5js.org/samheckle/sketches/Z4lzTTuXd)  
- [worksheet 3 problem 4](https://editor.p5js.org/samheckle/sketches/kdF5p1705L)
+ [worksheet 3 problem 4](https://editor.p5js.org/samheckle/sketches/kdF5p1705L)  
+ [demo -- replacing if with for loop](https://editor.p5js.org/samheckle/sketches/GXZGPfPWH)  
+ [demo -- anatomy of a loop](https://editor.p5js.org/samheckle/sketches/niStrmERA)  
+ we didn't do these in class but i said i would upload them:  
+ [demo -- slider from scratch](https://editor.p5js.org/samheckle/sketches/9eVrGLPDs)  
+ [demo -- nested for loop](https://editor.p5js.org/samheckle/sketches/DfASxzQjm)  
 
 ---
 links we talked about 
