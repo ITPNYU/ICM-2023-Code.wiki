@@ -51,7 +51,7 @@
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Linna -- [Blog](https://itpblog8.wordpress.com/2023/09/24/week-3-conditionals/), [sketch (from the extra challenge worksheet)](https://editor.p5js.org/linnazhou/sketches/1jw8iXEAY)
 - Iris -- [sketch](https://editor.p5js.org/bw2635/sketches/maqLhejUl), [blog](https://bw0914.notion.site/Week-3-b9504b6b868b481c927445508c3e2c95?pvs=4)
-- Sofia -- [Loki watching] (https://editor.p5js.org/buymecheesecake/sketches/od15XjFyN), [Blog](https://buymecheesecake.notion.site/Week-3-26dcc23fe69146c49f98770ca6647119?pvs=4)
+- Sofia -- [Loki watching](https://editor.p5js.org/buymecheesecake/sketches/od15XjFyN), [Blog](https://buymecheesecake.notion.site/Week-3-26dcc23fe69146c49f98770ca6647119?pvs=4)
 
 ---
 
