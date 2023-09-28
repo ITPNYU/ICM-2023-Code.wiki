@@ -69,7 +69,7 @@
    * Chienn Tai -- [Week 3 blog post ](https://wp.nyu.edu/chienntai/icm-week-3-blog-and-sketches/) 
    * Octavio Figueroa -- [Week 3 blog post](https://eggplant-index-023.notion.site/Week-3-3a2d897960764b488805b0d6d9304f45?pvs=4), [Two Roads](https://editor.p5js.org/OctavioFM/sketches/PnZhzmBlM)
    * Tamanna -- [Week 3](https://www.notion.so/Conditionals-078ce0d047414cdc97006b00e8bd8e33?pvs=4) , [Difficult Choices](https://editor.p5js.org/TammyJain1998/sketches/5RiPOrYP1)
-   * Cassidy -- [Difficult Choices](https://editor.p5js.org/CassidyC1225/sketches/8-3_eWp7Rj)
+   * Cassidy -- [Week 3 blog](https://www.notion.so/cassidy-itppcompf2023/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e&p=e6d02702927140848d6b799ccaa00c3c&pm=s),[Difficult Choices](https://editor.p5js.org/CassidyC1225/sketches/8-3_eWp7Rj)
    * Yidan -- [Week 3](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-3-4b7d858f211644348e00718e6380466b),[Choose](https://editor.p5js.org/YidanH1999/sketches/OUGyaL0DC)
    * Sahal Ali -- [Week 3](https://s-ahal.notion.site/Week-3-4603afacc1d643a0a2d4b8ac2ff7745d?pvs=4), [Your Toy](https://editor.p5js.org/s-ahal/sketches/klNMh6SAu)
    * Shohnigor -- [3 week blog post](https://lacy-lung-69c.notion.site/3-week-blog-post-92fcf01121954cffa2d0f32578b8de41?pvs=4), [Comfort zone](https://editor.p5js.org/Shohnigor/sketches/uGoJW6c3E) 
