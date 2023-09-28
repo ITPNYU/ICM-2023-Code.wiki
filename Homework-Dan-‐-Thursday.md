@@ -54,6 +54,7 @@
 - Sofia -- [Loki watching](https://editor.p5js.org/buymecheesecake/sketches/od15XjFyN), [Blog](https://buymecheesecake.notion.site/Week-3-26dcc23fe69146c49f98770ca6647119?pvs=4)
 - Georgia -- [blog](https://georgiachen.notion.site/ICM-Week-3-8cff38c0329a4021a17818f1a7f8ff1e?pvs=4), [sketch1](https://editor.p5js.org/georgiachen/sketches/gYDCfXvv0), [sketch2](https://editor.p5js.org/georgiachen/sketches/YiTXr63UN)
 - Fay -- [A simple Interactive game(unpolished version)](https://editor.p5js.org/Faycx/sketches/jXNIGukQg)
+- Lejing -- [week3 blog](https://lejingqiu.notion.site/ICM-Week-3-55b765a105e24a9dad0890160d6fb7ab?pvs=4), [10 print quinoa](https://editor.p5js.org/lqiuuu/sketches/ZbX1Sp9iR)
 
 ## Week 2: Variables
 
