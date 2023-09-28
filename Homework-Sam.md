@@ -120,3 +120,39 @@ before homework, these were already assigned last week but if you want further r
 1. review translate, push, pop:[ Videos 9.1 - 9.3](https://thecodingtrain.com/tracks/transformations-in-p5/transformations/translate-rotate-push-pop)(~1h)
 2. review conditionals:[ Videos 3.1 - 3.4](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) (~30m) 
 3. primer for loops: [Videos 4.1 & 4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)
+
+---
+
+# Week 4  
+
+**resources from class**:   
+
+ [class 4 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/04_loops.md)  
+ [review survey](https://forms.gle/KrNptxV7jN5arqtK7)  
+
+---
+links we talked about 
+
+---
+**do**  
+1. Create a sketch using the following prompt:
+* Our ability to see patterns is what makes us human. However we also see patterns where none exist because our brains are biased towards detecting certain kinds of patterns over others (e.g. faces). 
+   * Create a pattern by making something with a lot of repetition. 
+   * Is the resulting pattern easy to see or hard to see? 
+   * What would it mean to create the illusion of pattern? 
+   * Can you predict what the pattern will be when you run your code or does it surprise you? 
+* You could take something you've already done where there was a lot of repetition in the code (e.g. your self-portrait) and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters. (One example is [10PRINT](https://gist.github.com/shiffman/e683b93f5600dbb7495f)).
+* Submit on [homework form](https://forms.gle/qCvA2zZXkYzU1FCH9) 
+
+2. this [worksheet](https://docs.google.com/document/d/19tyD6bEMNC2r71tiq0GeYTz5QKjaB_dg/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+
+(optional) **watch**:   
+
+before homework, if you want further review:
+* [Videos 4.1 & 4.2](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)  
+
+after homework, if you want to prime for next week:  
+* [5.1: Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
+* [5.2: Function Parameters and Arguments](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=17)
+* [5.3: Functions and Return](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=18)
+  
