@@ -15,7 +15,7 @@
 - [Week 2 • Sept 12 • Animation with Variables](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-2--sept-12--animation-with-variables)
 - [Week 3 • Sept 19 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-3--sept-19--interaction-with-conditionals)
 - [Week 4 • Sept 26 • Repetition with Loops](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-4--sept-26--repetition-with-loops)
-- Week 5 • Oct 3 • Organization with Functions
+- [Week 5 • Oct 3 • Organization with Functions](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-5--oct-3--organization-with-functions)
 - Week 6 • Oct 17 • More Repetition with Classes
 - Week 7 • Oct 24 • The DOM: HTML and CSS / Present Final Assignment
 
@@ -226,3 +226,39 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - [Coding Train Videos 5.1-5.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about functions and [Videos 7.1-7.2](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about arrays ~55 min
   - [A Brief Introduction to Debugging Parts 1-4](https://vimeo.com/channels/debugging) (p5 is not mentioned, but these tips are universal for all programming languages!) ~15min
 - READ • p5 Tutorial: [A Field Guide to Debugging](https://p5js.org/learn/debugging.html)
+
+## Week 5 • Oct 3 • Organization with Functions
+
+### In class
+
+- Introduction to arrays
+- Share our homework (1/2 class)
+- Define functions to perform tasks
+- Call functions with and without arguments
+- Functions that calculate values for us
+- Anonymous check-in survey
+
+### Examples
+
+- [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/05_functions.md)
+- [random name generator (part 1)](https://editor.p5js.org/enickles/sketches/_IIupQHV1)
+- [face without functions](https://editor.p5js.org/enickles/sketches/o1qstx5I9)
+- [face with functions v1](https://editor.p5js.org/enickles/sketches/GIb81wNrH)
+- [face with functions v2](https://editor.p5js.org/enickles/sketches/9sx-3Xxr7)
+- [p5 functions that return values](https://editor.p5js.org/enickles/sketches/JUXlBSEXM)
+- [custom function that returns a value (generic bounce function)](https://editor.p5js.org/enickles/sketches/368kyPbh7)
+- [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+
+### Assignment due the night before our next class (in two weeks)
+
+- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/1GlFiQfE96KAxWq9HmB-XLe8cCSXUM68PAHykcxI0dw8/edit)
+- CREATE • TIME
+  - This week’s computational theme is organization. In what ways do we conceive of and organize time? Create a sketch to represent “time”. Think about what quality of time you would like to portray. A few ideas to consider:
+    - The passing of time through change, motion, or accumulation of elements
+    - The relativity of time
+    - Time twisted
+    - Capturing time
+    - The stillness of time
+    - …what else?
+  - Submit your documentation on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+- WATCH • [Coding Train Videos 6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
