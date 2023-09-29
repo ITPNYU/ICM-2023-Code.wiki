@@ -30,7 +30,7 @@
 
  
 #### Homework Links
-   * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [Procedural Grass](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
+   * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [Crop Circles](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
 
 ***
 
