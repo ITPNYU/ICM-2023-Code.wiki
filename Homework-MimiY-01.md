@@ -30,7 +30,7 @@
 
  
 #### Homework Links
-   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [Procedural Grass](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
 
 ***
 
