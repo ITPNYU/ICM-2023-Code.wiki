@@ -56,7 +56,7 @@ https://editor.p5js.org/icm/sketches/uXUAZZVOl
 - Iris -- [sketch](https://editor.p5js.org/bw2635/sketches/maqLhejUl), [blog](https://bw0914.notion.site/Week-3-b9504b6b868b481c927445508c3e2c95?pvs=4)
 - Sofia -- [Loki watching](https://editor.p5js.org/buymecheesecake/sketches/od15XjFyN), [Blog](https://buymecheesecake.notion.site/Week-3-26dcc23fe69146c49f98770ca6647119?pvs=4)
 - Georgia -- [blog](https://georgiachen.notion.site/ICM-Week-3-8cff38c0329a4021a17818f1a7f8ff1e?pvs=4), [sketch1](https://editor.p5js.org/georgiachen/sketches/gYDCfXvv0), [sketch2](https://editor.p5js.org/georgiachen/sketches/YiTXr63UN)
-- Fay -- [A simple Interactive game(unpolished version)](https://editor.p5js.org/Faycx/sketches/jXNIGukQg)[Bubble Party](https://editor.p5js.org/Faycx/sketches/IfD3GGrcL)
+- Fay -- [A simple Interactive game(unpolished version)](https://editor.p5js.org/Faycx/sketches/jXNIGukQg), [Bubble Party](https://editor.p5js.org/Faycx/sketches/IfD3GGrcL)
 - Lejing -- [week3 blog](https://lejingqiu.notion.site/ICM-Week-3-55b765a105e24a9dad0890160d6fb7ab?pvs=4), [10 print quinoa](https://editor.p5js.org/lqiuuu/sketches/ZbX1Sp9iR), [slider in progress](https://editor.p5js.org/lqiuuu/sketches/MP2NIau5I)
 - Michal -- [blog](https://www.notion.so/michalshoshan/Week-03-character-generator-10ea2b1540394e0c8956c09631e7bd67?pvs=4),[character generator](https://editor.p5js.org/mbs9316/full/nB0kS1Iap),[character + slider](https://editor.p5js.org/mbs9316/sketches/f2zDIsKjZ), ["10PRINT" variation](https://editor.p5js.org/mbs9316/sketches/D9d8g3IJH)
 - Fiona -- [blog](https://www.notion.so/fionawshuxuan/3ab755662dbc4266b7cce2e96c1dc27b?v=030011a107ea4dee90292e811c1871ab&p=847884ee0f6146bfa7cfd98def34c37a&pm=s)
