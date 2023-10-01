@@ -12,6 +12,16 @@
 
 ### Code from class
 
+- [worksheet solution](https://editor.p5js.org/icm/sketches/V6ZU5Sb1a)
+- ["quinoa" variation with probability](https://editor.p5js.org/icm/sketches/V6ZU5Sb1a)
+- [worksheet "toggle" solution](https://editor.p5js.org/icm/sketches/QG-dZcj88)
+- ["state" machine - incomplete code](https://editor.p5js.org/icm/sketches/m3jwq3QZT)
+- [random gaussian](https://editor.p5js.org/icm/sketches/iaqSOp8oX)
+- [10 print variation](https://editor.p5js.org/icm/sketches/i2FddBUol)
+- [for loop demonstration](https://editor.p5js.org/icm/sketches/AqMfiX3WN2)
+- [for loop "rows"](https://editor.p5js.org/icm/sketches/uXUAZZVOl)
+- [modulo example](https://editor.p5js.org/icm/sketches/cM3SsWcb_)
+
 ### Other resources from class
 
 ### Assignment
