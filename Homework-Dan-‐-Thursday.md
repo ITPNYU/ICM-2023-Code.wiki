@@ -1,6 +1,3 @@
-https://editor.p5js.org/icm/sketches/uXUAZZVOl
-
-
 | Shiffman Section Info | &nbsp;                                                                                                                                                                                                                                                                 |
 | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Meeting Time          | Thurs 12:30pm - 3:00pm EST                                                                                                                                                                                                                                             |
@@ -11,9 +8,34 @@ https://editor.p5js.org/icm/sketches/uXUAZZVOl
 
 ---
 
+## Week 4: Loops
+
+### Code from class
+
+### Other resources from class
+
+### Assignment
+
+- Our ability to see patterns is what makes us human. However we also see patterns where none exist because our brains are biased towards detecting certain kinds of patterns over others (e.g. faces). Create a pattern by making something with a lot of repetition. Is the resulting pattern easy to see or hard to see? What would it mean to create the illusion of pattern? Can you predict what the pattern will be when you run your code or does it surprise you? You could take something you've already done where there was a lot of repetition in the code (e.g. your self-portrait) and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters. (Feel free to continue exploring [10PRINT](htt://10print.org/), but now using a `for` or `while` loop!
+
+### Reading and Videos
+
+- (before assignment) [Loops videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min)
+- (after assignment)[Functions Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics)(~40min)
+- Chapters 9-10 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+### Questions
+
+- Add questions here!
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+
 ## Week 3: Conditionals
 
 ### Code from class
+
 - [worksheet solution with counter](https://editor.p5js.org/icm/sketches/TAEWuWEqq)
 - [distance and circular checking](https://editor.p5js.org/icm/sketches/GvE4vnQSH)
 - [bouncing ball starter code](https://editor.p5js.org/icm/sketches/uP8s_2xPv)
@@ -43,14 +65,17 @@ https://editor.p5js.org/icm/sketches/uXUAZZVOl
   - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
 ### Reading and Videos
+
 - (before assignment) [Conditionals videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
 - (after assignment) [Loops videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min)
 - Chapter 4.5-4.13 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
 ### Questions
+
 - Add questions here!
 
 ### Homework Links
+
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Linna -- [Blog](https://itpblog8.wordpress.com/2023/09/24/week-3-conditionals/), [sketch (from the extra challenge worksheet)](https://editor.p5js.org/linnazhou/sketches/1jw8iXEAY)
 - Iris -- [sketch](https://editor.p5js.org/bw2635/sketches/maqLhejUl), [blog](https://bw0914.notion.site/Week-3-b9504b6b868b481c927445508c3e2c95?pvs=4)
@@ -60,7 +85,7 @@ https://editor.p5js.org/icm/sketches/uXUAZZVOl
 - Lejing -- [week3 blog](https://lejingqiu.notion.site/ICM-Week-3-55b765a105e24a9dad0890160d6fb7ab?pvs=4), [10 print quinoa](https://editor.p5js.org/lqiuuu/sketches/ZbX1Sp9iR), [slider in progress](https://editor.p5js.org/lqiuuu/sketches/MP2NIau5I)
 - Michal -- [blog](https://www.notion.so/michalshoshan/Week-03-character-generator-10ea2b1540394e0c8956c09631e7bd67?pvs=4),[character generator](https://editor.p5js.org/mbs9316/full/nB0kS1Iap),[character + slider](https://editor.p5js.org/mbs9316/sketches/f2zDIsKjZ), ["10PRINT" variation](https://editor.p5js.org/mbs9316/sketches/D9d8g3IJH)
 - Fiona -- [blog](https://www.notion.so/fionawshuxuan/3ab755662dbc4266b7cce2e96c1dc27b?v=030011a107ea4dee90292e811c1871ab&p=847884ee0f6146bfa7cfd98def34c37a&pm=s)
-- Wallis -- [blog](https://www.notion.so/wallismb/Intro-to-Computational-Media-b0ec40aeaa2c4034a123aba95745281c?pvs=4) 
+- Wallis -- [blog](https://www.notion.so/wallismb/Intro-to-Computational-Media-b0ec40aeaa2c4034a123aba95745281c?pvs=4)
 
 ## Week 2: Variables
 
@@ -168,7 +193,7 @@ https://editor.p5js.org/icm/sketches/uXUAZZVOl
 ### Add Your Homework
 
 - Boaty McBoatface -- [blog post](url to blog), [zoog](https://editor.p5js.org/mimiyin/sketches/SiMFwzSGS) -- any other comments
-- Fay Cai -- [Blog-week1](https://www.faycai.com/icm-week-1)  ["self-portrait"](https://editor.p5js.org/Faycx/sketches/R1O0cgjY4)
+- Fay Cai -- [Blog-week1](https://www.faycai.com/icm-week-1) ["self-portrait"](https://editor.p5js.org/Faycx/sketches/R1O0cgjY4)
 - Lejing Qiu -- [week1 blog](https://lejingqiu.notion.site/ICM-Week-1-faa51edddd6747d6aaa0f47ebdb0e4d8), [peace](https://editor.p5js.org/lqiuuu/sketches/yw-iiE-5Z)
 - Fiona Wang -- [blog](https://fionawshuxuan.notion.site/Weekly-blog-1-4b333c3b0e5c447487de67e67cc7ce44?pvs=4), [self portrait](https://editor.p5js.org/fiowshuxuan/sketches/T-k3kvQ3u)
 - Sofia Shen [Loki](https://editor.p5js.org/buymecheesecake/full/s9wPP0a7t), [blog](https://buymecheesecake.notion.site/Computational-Media-851b3449d8c54a1fa678d3517f2e6d2a?pvs=4)
