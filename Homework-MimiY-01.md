@@ -32,6 +32,7 @@
  
 #### Homework Links
    * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [Crop Circles](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
+   * Shohnigor -- [Title of Blog Post](Link to Blog Post), [Pattern changing color](https://editor.p5js.org/Shohnigor/sketches/AUUpNmZU5)
 
 ***
 
