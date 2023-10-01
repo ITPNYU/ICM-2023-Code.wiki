@@ -23,6 +23,9 @@
 - [modulo example](https://editor.p5js.org/icm/sketches/cM3SsWcb_)
 
 ### Other resources from class
+- [random.org](https://www.random.org/)
+- [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+- [A Million Random Digits](https://www.rand.org/pubs/monograph_reports/MR1418.html)
 
 ### Assignment
 
