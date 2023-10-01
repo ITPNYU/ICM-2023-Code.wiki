@@ -6,9 +6,6 @@
 | Office Hours          | (check email for calendar link)                                                                                                                                                                                                                                        |
 | Additional Help       | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
-- [in class exercise](https://editor.p5js.org/icm/sketches/dfCn4KuDw)
-- https://editor.p5js.org/icm/sketches/IywOrINfq
-
 ---
 
 ## Week 4: Loops
