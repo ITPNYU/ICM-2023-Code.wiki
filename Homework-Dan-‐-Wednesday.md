@@ -6,10 +6,45 @@
 | Office Hours          | (check email for calendar link)                                                                                                                                                                                                                                        |
 | Additional Help       | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
-* [in class exercise](https://editor.p5js.org/icm/sketches/dfCn4KuDw)
-* https://editor.p5js.org/icm/sketches/IywOrINfq
+- [in class exercise](https://editor.p5js.org/icm/sketches/dfCn4KuDw)
+- https://editor.p5js.org/icm/sketches/IywOrINfq
 
 ---
+
+## Week 4: Loops
+
+### Code from class
+
+- [p5.js DOM slider](https://editor.p5js.org/icm/sketches/fFdQKnb3t)
+- [Worksheet 1: Rollover Columns](https://editor.p5js.org/icm/sketches/fFdQKnb3t)
+- [Worksheet 2: Toggle Column](https://editor.p5js.org/icm/sketches/JGBK6b3Ik)
+- [Worksheet 2: Column Center](https://editor.p5js.org/icm/sketches/4_6qcXI03)
+- ["State" machine (incomplete code)](https://editor.p5js.org/icm/sketches/LK-ZNbDqQ)
+- [frameCount and modulo (%)](https://editor.p5js.org/icm/sketches/IywOrINfq)
+- [for loop row of squares](https://editor.p5js.org/icm/sketches/dfCn4KuDw)
+- [for loop rows](https://editor.p5js.org/icm/sketches/ItQoolem2)
+- [checkerboard](https://editor.p5js.org/icm/sketches/r7BOwmHu2)
+- [10PRINT variation](https://editor.p5js.org/icm/sketches/agnLiiGGJ)
+
+### Other resources from class
+
+### Assignment
+
+- Our ability to see patterns is what makes us human. However we also see patterns where none exist because our brains are biased towards detecting certain kinds of patterns over others (e.g. faces). Create a pattern by making something with a lot of repetition. Is the resulting pattern easy to see or hard to see? What would it mean to create the illusion of pattern? Can you predict what the pattern will be when you run your code or does it surprise you? You could take something you've already done where there was a lot of repetition in the code (e.g. your self-portrait) and see if you can re-write it using a loop so that instead of 28 lines of code that call rect(), you have 1 line of code calls rect() inside of a loop that goes around 28 times. How do you need to rework the way you position that rect() in order to make it work in a loop? Try creating an algorithmic design with simple parameters. (Feel free to continue exploring [10PRINT](htt://10print.org/), but now using a `for` or `while` loop!
+
+### Reading and Videos
+
+- (before assignment) [Loops videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min)
+- (after assignment)[Functions Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics)(~40min)
+- Chapters 9-10 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+### Questions
+
+- Add questions here!
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 
 ## Week 3: Conditionals
 
@@ -41,21 +76,25 @@
   - Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
 
 ### Reading and Videos
+
 - (before assignment) [Conditionals videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/3-conditionals/1-conditionals) ~1hr
 - (after assignment) [Loops videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/4-loops/1-while-for)(~25min)
 - Chapter 4.5-4.13 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
 
 ### Questions
+
 - Add questions here!
 - Long - I am wondering how these 3D infinite loops are made. [Example 1](https://twitter.com/smjtyazdi/status/1445116539116662793?s=46) , [Example 2](https://twitter.com/smjtyazdi/status/1706644876513648712?s=46), [Example 3](https://twitter.com/jn3008/status/1699497083013640481?s=46)
 
 ### Homework Links
+
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [Conditions](https://icm.kmoene.com/p/115640-2701)
 - baiyuanbyx -- [Sketch](https://editor.p5js.org/baiyuanbyx/sketches/OQCpX-6gE)
 - AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/vm45ExOzI), [Blog](https://www.astroleeart.com/post/3-0-icm)
 - Long [Sketch(with error)](https://editor.p5js.org/zy2907/sketches/Bb4QsdZm-)
 - Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/7xI4bsbqI), [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekThree)
+
 ---
 
 ## Week 2: Variables
