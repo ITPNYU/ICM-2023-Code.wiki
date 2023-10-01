@@ -27,6 +27,10 @@
 - [10PRINT variation](https://editor.p5js.org/icm/sketches/agnLiiGGJ)
 
 ### Other resources from class
+- [Light Forest by Maria Paula Saba](http://www.2014.mariapaulasaba.com/installations.php)
+- [dat GUI](https://github.com/dataarts/dat.gui/)
+- [Complex Systems (Flocking) from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/autonomous-agents/#complex-systems)
+- [Beyond the Canvas, p5.js](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
 ### Assignment
 
