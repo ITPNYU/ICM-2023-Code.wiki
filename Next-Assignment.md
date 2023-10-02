@@ -13,7 +13,7 @@
    * Available windows of time:
       * Thursday Oct 4 3:30PM - 5:30PM
       * Friday Oct 5 12:00PM - 2PM
-      * Tuesday Oct 10 Time TBD
+      * Week of Oct 9: Date / Time TBD
 
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/15G4NBvV--Jt8v7cbiIo4AslcooW5kN8M/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
