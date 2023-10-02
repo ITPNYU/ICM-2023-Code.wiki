@@ -342,11 +342,6 @@ Grouping variables into object literals and passing to functions as parameter va
 - Introduction to loops
 - Preview of functions
 
-### Resources :
-
-- [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/04_loops.md)
-- [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
-
 ### Examples :
 
 - [Future Sketches - Exploring the essence of code as a creative medium](https://www.media.mit.edu/groups/future-sketches/overview/)
@@ -370,6 +365,10 @@ Grouping variables into object literals and passing to functions as parameter va
 What could the code look like?
 
 ### Patterns with Loops
+
+- Resources :
+  - [Week 4 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/04_loops.md)
+  - [Nested For Loop Visualization Designed and Coded by Roy Yang](https://editor.p5js.org/Mustard-Roy/full/QHkGnGqtx)
 
 Remix in class
 
