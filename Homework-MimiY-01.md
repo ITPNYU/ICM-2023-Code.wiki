@@ -23,6 +23,7 @@
       * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
      
       * Octavio: Is there a quick way to comment out large sections (several lines) of code?
+      * How can we make a shape repeat without the for loop and using our own functions?
 
       * Elif- Can you please go over map()?
       * Elif - What did "if (canSlide) x = mouseX;" meant in the Slider example?
