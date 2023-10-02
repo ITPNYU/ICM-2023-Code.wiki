@@ -46,7 +46,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
-- Fay -- [Bubble Party](https://editor.p5js.org/Faycx/sketches/IfD3GGrcL), [Flowers in daytime/nighttime](https://editor.p5js.org/Faycx/sketches/Lx5hDhLx0)
+- Fay -- [Bubble Party](https://editor.p5js.org/Faycx/sketches/IfD3GGrcL), [Flowers in daytime&nighttime](https://editor.p5js.org/Faycx/sketches/Lx5hDhLx0)
 
 ## Week 3: Conditionals
 
