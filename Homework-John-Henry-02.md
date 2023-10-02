@@ -392,7 +392,7 @@ Remix in class
   - [Coding Train Videos 5.1 - Function Basics](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics)
   - [Coding Train Videos 5.2 - Function Parameters and Arguments](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/2-arguments)
   - [Coding Train Videos 5.3 - Functions & Return](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/3-return)
-  - [Coding Train Videos 7.1 - arrays ](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays)
+  - [Coding Train Videos 7.1 - Arrays](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays)
   - [Coding Train Videos 7.2 - Arrays and Loops](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/2-arrays-loops)
     - ~55 min
 
