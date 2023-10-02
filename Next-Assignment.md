@@ -6,6 +6,14 @@
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
    * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
 
+* REQUIRED ASSESSMENT ON LOOPS (1 of 2):
+   * Location: Common Area across from the Equipment Room
+   * There is no time-limit, however give yourself at least 30 minutes.
+   * Available windows of time:
+      * Thursday Oct 4 3:30PM - 5:30PM
+      * Friday Oct 5 12:00PM - 2PM
+      * Tuesday Oct 10 Time TBD
+
 * TEST YOURSELF
    - Complete the [Worksheet](https://docs.google.com/document/d/15G4NBvV--Jt8v7cbiIo4AslcooW5kN8M/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
 
