@@ -7,7 +7,7 @@
    * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
 
 * REQUIRED ASSESSMENT ON LOOPS (1 of 2):
-   * Location: Common Area across from the Equipment Room
+   * Location: Common Area outside of Room 426
    * There is no time-limit, however give yourself at least 30 minutes.
    * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.    
    * Available windows of time:
