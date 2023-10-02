@@ -9,6 +9,7 @@
 * REQUIRED ASSESSMENT ON LOOPS (1 of 2):
    * Location: Common Area across from the Equipment Room
    * There is no time-limit, however give yourself at least 30 minutes.
+   * Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.    
    * Available windows of time:
       * Thursday Oct 4 3:30PM - 5:30PM
       * Friday Oct 5 12:00PM - 2PM
