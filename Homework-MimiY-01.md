@@ -29,7 +29,7 @@
       * Elif - What did "if (canSlide) x = mouseX;" meant in the Slider example?
       * Elif - How can we randomize colors? Do we have to give an array?
       * Elif - How can we rotate a line grid/or our checkerboard? + how does overlay() work?
-
+      * Chienn- silly question but essentially, why do we use "i" instead of "x" when fundamentall we can do the same thing? Is it just because of legibility? 
  
 #### Homework Links
    * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [Crop Circles](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
