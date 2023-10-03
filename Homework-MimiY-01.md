@@ -32,7 +32,7 @@
       * Chienn- silly question but essentially, why do we use "i" instead of "x" when fundamentall we can do the same thing? Is it just because of legibility? 
  
 #### Homework Links
-   * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [Crop Circles](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
+   * Octavio Figueroa -- [Patterns](https://eggplant-index-023.notion.site/Week-4-55a56942cd3f47aaa77584b9f256a78b?pvs=4), [Crop Circles](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
    * Shohnigor -- [4 week blog post](https://lacy-lung-69c.notion.site/4-week-blog-post-a0dd9ab4e9df4805a4a736cf01c3895a?pvs=4), [Pattern changing color](https://editor.p5js.org/Shohnigor/sketches/AUUpNmZU5)
    * Tamanna -- [Week 4 Blog](https://www.notion.so/Creative-Interactive-Pattern-26c5231dc38644c69bc6133fccaefd40?pvs=4), [Interactive Squares Pattern](https://editor.p5js.org/TammyJain1998/sketches/RL6d12pQlv) 
    * Chienn -- [Week 4 Blog](https://wp.nyu.edu/chienntai/icm-week-4-blog-post/) I'm glad that not a lot of people stayed on the floor on Sunday night + notes from ICM help session
