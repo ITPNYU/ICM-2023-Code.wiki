@@ -24,6 +24,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * &theNIGHT -- [Mouse Trail](https://editor.p5js.org/and-the-night/sketches/0cthNg9IT)
+   * Elaine -- https://editor.p5js.org/Elaine59/sketches/lLPsx0Teh
 
 
 ***
