@@ -248,6 +248,8 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - [p5 functions that return values](https://editor.p5js.org/enickles/sketches/JUXlBSEXM)
 - [custom function that returns a value (generic bounce function)](https://editor.p5js.org/enickles/sketches/368kyPbh7)
 - [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+- [Coding Train: Perlin Noise playlist](https://www.youtube.com/watch?v=Qf4dIN99e2w&list=PLRqwX-V7Uu6bgPNQAdxQZpJuJCjeOr7VD)
+- [Coding Train Video: Graphing Sine Wave](https://thecodingtrain.com/tracks/the-nature-of-code-2/noc/3-angles/6-graphing-sine-wave)
 
 ### Assignment due the night before our next class (in two weeks)
 
