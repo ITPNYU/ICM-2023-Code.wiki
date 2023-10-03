@@ -236,7 +236,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
 - Define functions to perform tasks
 - Call functions with and without arguments
 - Functions that calculate values for us
-- Anonymous check-in survey
 
 ### Examples
 
