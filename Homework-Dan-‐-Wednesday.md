@@ -48,6 +48,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- LovelyA72 -- [For Loop](https://icm.kmoene.com/p/114742-0402)
 
 ## Week 3: Conditionals
 
