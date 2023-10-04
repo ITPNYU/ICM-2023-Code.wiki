@@ -37,6 +37,8 @@
    * Tamanna -- [Week 4 Blog](https://www.notion.so/Creative-Interactive-Pattern-26c5231dc38644c69bc6133fccaefd40?pvs=4), [Interactive Squares Pattern](https://editor.p5js.org/TammyJain1998/sketches/RL6d12pQlv) 
    * Chienn -- [Week 4 Blog](https://wp.nyu.edu/chienntai/icm-week-4-blog-post/) I'm glad that not a lot of people stayed on the floor on Sunday night + notes from ICM help session
    * Sahal Ali -- [Week 4](https://s-ahal.notion.site/Week-4-d5cb911a47f94a78874547e9b73ebbe7?pvs=4), [a braid](https://editor.p5js.org/s-ahal/sketches/lwLESd1jB)
+   * Yidan Hu -- [Week 4](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-4-f06779da8f334352914f0214f49bbb1a?pvs=4)
+
 
 ***
 
