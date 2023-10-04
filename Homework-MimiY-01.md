@@ -40,6 +40,7 @@
    * Yidan Hu -- [Week 4](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-4-f06779da8f334352914f0214f49bbb1a?pvs=4)
    * Cassidy -- [Week 4 Blog](https://www.notion.so/cassidy-itppcompf2023/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e&p=992996578c0945ee84f97d9dfc5996eb&pm=s), [Patterns](https://editor.p5js.org/CassidyC1225/sketches/xv-zoDtWP)
    * Xinyu Zhang -- [Week 4 Blog](https://www.notion.so/Week-4-Blog-85f6fade578147b3849ddb34175252da), [Waves](https://editor.p5js.org/XinyuZhang00/sketches/QbAbShsaZ)
+   * Josh Sun -- [Week 4 Blog](https://josh-sun.com/itp-blog#/icm-coding/), [Only modified the 10print but it's kinda pretty? after a minute](https://editor.p5js.org/joshwaitwhat/sketches/tkojhPT5U)
 
 ***
 
