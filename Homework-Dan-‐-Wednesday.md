@@ -51,6 +51,7 @@
 - LovelyA72 -- [For Loop](https://icm.kmoene.com/p/114742-0402)
 - baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/6NH3xkrdQ), [blog](https://baiyuanxingblog.wordpress.com/2023/10/03/intro-to-comp-media-week-04/)
 - AstroBoi --[sketch0](https://editor.p5js.org/sl7882/sketches/lZoygEIDw) , [sketch1](https://editor.p5js.org/sl7882/sketches/jaxgSJHD6), [sketch2](https://editor.p5js.org/sl7882/sketches/dZqbi1Dr7), [sketch3](https://editor.p5js.org/sl7882/sketches/kHab6Rx29)
+- Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/10/04/icm-week-04/)
 
 ## Week 3: Conditionals
 
