@@ -30,6 +30,8 @@
       * Elif - How can we randomize colors? Do we have to give an array?
       * Elif - How can we rotate a line grid/or our checkerboard? + how does overlay() work?
       * Chienn- so is it because p5 lanauge understand setting up a variable "i" so that we don't necessarily have to declare it before we use it?
+      * Josh - I'm having trouble of letting things drawn by any loop or random() function stay unchanged on canvas just waiting for new frames being drawn. (see my worksheet challenge 5)
+             - why my function can't be used continuously without interfering with each time it's called?
  
 #### Homework Links
    * Octavio Figueroa -- [Week 4 Blog](https://eggplant-index-023.notion.site/Week-4-55a56942cd3f47aaa77584b9f256a78b?pvs=4), [Crop Circles](https://editor.p5js.org/OctavioFM/sketches/EoAwx8EQK)
