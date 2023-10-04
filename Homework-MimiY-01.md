@@ -38,7 +38,7 @@
    * Chienn -- [Week 4 Blog](https://wp.nyu.edu/chienntai/icm-week-4-blog-post/) I'm glad that not a lot of people stayed on the floor on Sunday night + notes from ICM help session
    * Sahal Ali -- [Week 4](https://s-ahal.notion.site/Week-4-d5cb911a47f94a78874547e9b73ebbe7?pvs=4), [a braid](https://editor.p5js.org/s-ahal/sketches/lwLESd1jB)
    * Yidan Hu -- [Week 4](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-4-f06779da8f334352914f0214f49bbb1a?pvs=4)
-   * Cassidy -- [patterns](https://editor.p5js.org/CassidyC1225/sketches/xv-zoDtWP)
+   * Cassidy -- [Week 4 Blog](https://www.notion.so/cassidy-itppcompf2023/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e&p=992996578c0945ee84f97d9dfc5996eb&pm=s)[Patterns](https://editor.p5js.org/CassidyC1225/sketches/xv-zoDtWP)
 
 
 ***
