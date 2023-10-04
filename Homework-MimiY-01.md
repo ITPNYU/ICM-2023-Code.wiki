@@ -39,7 +39,7 @@
    * Sahal Ali -- [Week 4](https://s-ahal.notion.site/Week-4-d5cb911a47f94a78874547e9b73ebbe7?pvs=4), [a braid](https://editor.p5js.org/s-ahal/sketches/lwLESd1jB)
    * Yidan Hu -- [Week 4](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-4-f06779da8f334352914f0214f49bbb1a?pvs=4)
    * Cassidy -- [Week 4 Blog](https://www.notion.so/cassidy-itppcompf2023/b301a46ed7da4c78b1831fa026478855?v=faebbbf5207544c9b86b6681a698dd3e&p=992996578c0945ee84f97d9dfc5996eb&pm=s), [Patterns](https://editor.p5js.org/CassidyC1225/sketches/xv-zoDtWP)
-   * Xinyu Zhang -- [Week 4 Blog], [Waves](https://editor.p5js.org/XinyuZhang00/sketches/QbAbShsaZ)
+   * Xinyu Zhang -- [Week 4 Blog](https://www.notion.so/Week-4-Blog-85f6fade578147b3849ddb34175252da), [Waves](https://editor.p5js.org/XinyuZhang00/sketches/QbAbShsaZ)
 
 ***
 
