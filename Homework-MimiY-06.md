@@ -27,6 +27,7 @@
    * Elaine -- https://editor.p5js.org/Elaine59/sketches/lLPsx0Teh
    * Panithan (Penny) -- [Pattern 1](https://editor.p5js.org/pk2785/sketches/QsmbBvmyn)-- , -- [Pattern 2](https://editor.p5js.org/pk2785/sketches/hBjnjzLla) 
    * Lucy (Lusine) [Blog](https://www.notion.so/lucy-kira/Week-4-e033d49ef32f4d629271dd3ba995a04b) [Pattern](https://editor.p5js.org/Greenfishyy/sketches/pa0ZuXBC_)
+   * Proud [pattern](https://editor.p5js.org/ca2969/sketches/mDhnYwwaK)
 
 
 ***
