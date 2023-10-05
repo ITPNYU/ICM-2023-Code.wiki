@@ -52,6 +52,7 @@
 - Fiona -- [disco bubble](https://editor.p5js.org/fiowshuxuan/sketches/hzJ7rCZN3)--[blog](https://www.notion.so/fionawshuxuan/Weekly-blog-4-d18df61304a040fca92539c2f491f153)
 - wallis — [For loop + questions](https://editor.p5js.org/wcm9947/sketches/IAnlwnEqQ)
 - Michal -- [patterns](https://editor.p5js.org/mbs9316/full/h3k-0wPrO) -- [Blog](https://www.notion.so/michalshoshan/Week-04-64d907990a9a432783f619346b05fb05?pvs=4)
+- Iris -- [Pattern](https://editor.p5js.org/bw2635/sketches/UJmNcca-w), [blog](https://bw0914.notion.site/Week-4-Loop-a44abde4a07340418203bad0f0c7e8ac?pvs=4)
 
 ## Week 3: Conditionals
 
