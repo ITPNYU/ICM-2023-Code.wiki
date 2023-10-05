@@ -50,6 +50,7 @@
 - Sofia -- [Loki Watching Stars](https://editor.p5js.org/buymecheesecake/full/od15XjFyN), [Blog](https://buymecheesecake.notion.site/Week-4-20689738e38f41c3aaf3c28bd9946e82?pvs=4)
 - Georgia -- [Blooming+sliders](https://editor.p5js.org/georgiachen/sketches/pHDRM2qZU), [bloom](https://editor.p5js.org/georgiachen/sketches/dU3mCtf0o),[blog](https://www.notion.so/georgiachen/ICM-Week-4-5f949ce97e0f443384e2e7ba6509cc0d?pvs=4)
 - Fiona -- [disco bubble](https://editor.p5js.org/fiowshuxuan/sketches/hzJ7rCZN3)--[blog](https://www.notion.so/fionawshuxuan/Weekly-blog-4-d18df61304a040fca92539c2f491f153)
+- wallis — [For loop + questions] (https://editor.p5js.org/wcm9947/sketches/IAnlwnEqQ)
 
 ## Week 3: Conditionals
 
