@@ -172,7 +172,8 @@ after homework, if you want to prime for next week:
 # Week 5  
 
 **resources from class**:  
-
+  [class 5 slides](https://drive.google.com/file/d/1MWMrcHMsmxCDnhrG3jefPJ0iJVD_LWs7/view?usp=sharing)  
+  [class 5 function demo](https://editor.p5js.org/samheckle/sketches/EZbiQgM0N)  
 ---
 
 links we talked about 
