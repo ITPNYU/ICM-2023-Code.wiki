@@ -54,7 +54,7 @@
 - wallis — [For loop + questions](https://editor.p5js.org/wcm9947/sketches/IAnlwnEqQ)
 - Michal -- [patterns](https://editor.p5js.org/mbs9316/full/h3k-0wPrO) -- [Blog](https://www.notion.so/michalshoshan/Week-04-64d907990a9a432783f619346b05fb05?pvs=4)
 - Iris -- [Pattern](https://editor.p5js.org/p0ndraverr/sketches/UJmNcca-w), [blog](https://bw0914.notion.site/Week-4-Loop-a44abde4a07340418203bad0f0c7e8ac?pvs=4)
-- Lejing --[week4 blog](https://lejingqiu.notion.site/ICM-Week-4-1fdec8602ea74ba98c0467e9ed539112?pvs=4), [for loop] (https://editor.p5js.org/lqiuuu/sketches/QEU4hjCgS)
+- Lejing --[week4 blog](https://lejingqiu.notion.site/ICM-Week-4-1fdec8602ea74ba98c0467e9ed539112?pvs=4), [forloop](https://editor.p5js.org/lqiuuu/sketches/QEU4hjCgS)
 
 ## Week 3: Conditionals
 
