@@ -42,6 +42,7 @@
 ### Questions
 
 - Add questions here!
+- https://editor.p5js.org/p0ndraverr/sketches/NX7i7edAfC question: why if I put the code line 10-15 before line 17 if statement, the color fill will not be accurate following the mouse? while if I put the rect() after line 17-26 if() statement, it will be accurate again.
 
 ### Homework Links
 
