@@ -4,7 +4,7 @@
    * [recursive tree](https://p5js.org/examples/simulate-recursive-tree.html)
    * [drawMyRect()](https://editor.p5js.org/icm4.0/sketches/cTOjtH_Ew)
    * [bounce()](https://editor.p5js.org/icm4.0/sketches/VIfP9L58w)
-   * [addNumbers()](https://editor.p5js.org/icm4.0/sketches/CEZRqDvGn)
+   * [responsive checkerboard](https://editor.p5js.org/icm4.0/sketches/EAAkZxEqG)
 
 * REQUIRED ASSESSMENT ON LOOPS (1 of 2):
    * Location: Common Area outside of Room 426
