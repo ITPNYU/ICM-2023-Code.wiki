@@ -102,6 +102,7 @@
 - AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/vm45ExOzI), [Blog](https://www.astroleeart.com/post/3-0-icm)
 - Long [Sketch(with error)](https://editor.p5js.org/zy2907/sketches/Bb4QsdZm-)
 - Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/7xI4bsbqI), [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekThree)
+- Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/muLLLDsjX)
 
 ---
 
