@@ -70,7 +70,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * &theNIGHT -- [Mouse Trail](https://editor.p5js.org/and-the-night/sketches/0cthNg9IT)
    * Elaine -- https://editor.p5js.org/Elaine59/sketches/lLPsx0Teh
-   * Panithan (Penny) -- [Pattern 1](https://editor.p5js.org/pk2785/sketches/QsmbBvmyn)-- , -- [Pattern 2](https://editor.p5js.org/pk2785/sketches/hBjnjzLla) 
+   * Panithan (Penny) -- [Penny's Blog](https://www.taapani.com/itp-computational-media/class-04)--,--[Pattern 1](https://editor.p5js.org/pk2785/sketches/QsmbBvmyn)-- , -- [Pattern 2](https://editor.p5js.org/pk2785/sketches/hBjnjzLla) 
    * Lucy (Lusine) [Blog](https://www.notion.so/lucy-kira/Week-4-e033d49ef32f4d629271dd3ba995a04b) [Pattern](https://editor.p5js.org/Greenfishyy/sketches/pa0ZuXBC_)
    * Proud [pattern](https://editor.p5js.org/ca2969/sketches/mDhnYwwaK)
    * Diana [Week 4](https://editor.p5js.org/thisistherealdiana/sketches/3LcUlKbm7)
