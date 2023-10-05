@@ -181,6 +181,7 @@ links we talked about
 
 **do**  
 1. REQUIRED ASSESSMENT ON LOOPS (1 of 2):  
+
     Location: Common Area outside of Room 426  
     There is no time-limit, however give yourself at least 30 minutes.  
     Topic: Loops. However it assumes basic knowledge of p5 drawing functions, variables and conditionals.  
@@ -189,12 +190,12 @@ links we talked about
          * Friday Oct 5 11AM - 2PM  
          * Wednesday Oct 11 1-3PM  
 
-2. TEST YOURSELF  
-* Complete the [Worksheet](https://docs.google.com/document/d/15G4NBvV--Jt8v7cbiIo4AslcooW5kN8M/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true)
+2. this [worksheet](https://docs.google.com/document/d/1RMup1yi2MytBZ_UpHLUDH4dHOIgMncgr/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
 
 3. Create a sketch using the following prompt:  
 * Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run?
    * Aim to keep setup() and draw() as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define.
    * Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
    * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
+* Submit on [homework form](https://forms.gle/qCvA2zZXkYzU1FCH9) 
   
