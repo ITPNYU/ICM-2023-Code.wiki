@@ -29,6 +29,7 @@
    * Lucy (Lusine) [Blog](https://www.notion.so/lucy-kira/Week-4-e033d49ef32f4d629271dd3ba995a04b) [Pattern](https://editor.p5js.org/Greenfishyy/sketches/pa0ZuXBC_)
    * Proud [pattern](https://editor.p5js.org/ca2969/sketches/mDhnYwwaK)
    * Diana [Week 4](https://editor.p5js.org/thisistherealdiana/sketches/3LcUlKbm7)
+   * Lois/Qiuyao [net](https://editor.p5js.org/qh2207/sketches/R2ZzgxHtb)
 
 
 ***
