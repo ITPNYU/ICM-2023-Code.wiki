@@ -51,7 +51,7 @@
 - Georgia -- [Blooming+sliders](https://editor.p5js.org/georgiachen/sketches/pHDRM2qZU), [bloom](https://editor.p5js.org/georgiachen/sketches/dU3mCtf0o),[blog](https://www.notion.so/georgiachen/ICM-Week-4-5f949ce97e0f443384e2e7ba6509cc0d?pvs=4)
 - Fiona -- [disco bubble](https://editor.p5js.org/fiowshuxuan/sketches/hzJ7rCZN3)--[blog](https://www.notion.so/fionawshuxuan/Weekly-blog-4-d18df61304a040fca92539c2f491f153)
 - wallis — [For loop + questions](https://editor.p5js.org/wcm9947/sketches/IAnlwnEqQ)
-- Michal -- [patterns](<iframe src="https://editor.p5js.org/mbs9316/full/h3k-0wPrO"></iframe>)[patterns] -- [Blog](https://www.notion.so/michalshoshan/Week-04-64d907990a9a432783f619346b05fb05?pvs=4)
+- Michal -- [patterns](<iframe src="https://editor.p5js.org/mbs9316/full/h3k-0wPrO"></iframe>)-- [Blog](https://www.notion.so/michalshoshan/Week-04-64d907990a9a432783f619346b05fb05?pvs=4)
 
 ## Week 3: Conditionals
 
