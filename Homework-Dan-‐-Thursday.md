@@ -48,6 +48,7 @@
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Fay -- [Bubble Party](https://editor.p5js.org/Faycx/sketches/IfD3GGrcL), [Flowers in daytime&nighttime](https://editor.p5js.org/Faycx/sketches/Lx5hDhLx0)
 - Sofia -- [Loki Watching Stars](https://editor.p5js.org/buymecheesecake/full/od15XjFyN), [Blog](https://buymecheesecake.notion.site/Week-4-20689738e38f41c3aaf3c28bd9946e82?pvs=4)
+- Georgia -- [Bloom+sliders](https://editor.p5js.org/georgiachen/sketches/pHDRM2qZU), [bloom](https://editor.p5js.org/georgiachen/sketches/dU3mCtf0o),[blog](https://www.notion.so/georgiachen/ICM-Week-4-5f949ce97e0f443384e2e7ba6509cc0d?pvs=4)
 
 ## Week 3: Conditionals
 
