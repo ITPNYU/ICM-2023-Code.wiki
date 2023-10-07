@@ -39,7 +39,7 @@
    * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions)
 
 #### Homework Links
-   * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [DropSquareBlink](https://editor.p5js.org/OctavioFM/sketches/l0DnaIaqF) -- any other
+   * Octavio Figueroa -- [Title of Blog Post](Link to Blog Post), [DropSquareBlink](https://editor.p5js.org/OctavioFM/sketches/l0DnaIaqF)
 
 ***
 
