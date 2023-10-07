@@ -8,6 +8,55 @@
 
 ---
 
+## Week 5: Functions
+
+### Code from class
+
+- [Bouncing "row" of circles](https://editor.p5js.org/icm/sketches/P81xEraqo)
+- [Color data](https://editor.p5js.org/icm/sketches/ChPLl-fRM)
+- [rows and columns, nested loop](https://editor.p5js.org/icm/sketches/Cq6KjXkfc)
+- [checkerboard](https://editor.p5js.org/icm/sketches/QhVzNGL6c)
+- [randomSeed, random walk, save()](https://editor.p5js.org/icm/sketches/WmibwEHBG)
+- [recursion](https://editor.p5js.org/icm/sketches/PfypEXfZ5)
+
+### Other resources from class
+
+- [Buffon's Needle Wikipedia](https://en.wikipedia.org/wiki/Buffon%27s_needle_problem), [video and code](https://thecodingtrain.com/challenges/176-buffon-needle)
+- [Conway's Game of Life](https://davebsoft.com/software/conway-life/)
+- [Math.random()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random)
+- [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now)
+- [Random Walk](https://en.wikipedia.org/wiki/Random_walk), [video and code example](https://thecodingtrain.com/challenges/52-random-walker)
+- [Fractals chapter from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/fractals/), [Cellular Automata Chapter from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
+
+### Assignment
+
+- [Week 5 Worksheet](https://docs.google.com/document/d/12AvXbaNA_aoNT5Bz-EvtYJdjN4hncdB0_aebOEqE7io/edit?usp=sharing)
+- Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run?
+  - Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define.
+  - Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
+  - Challenge: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time. [Here is an example with three functions, two re-usable](https://editor.p5js.org/icm/sketches/9ZgI9noxb).
+  - Challenge: Incorporate recursion into your function. You can read more about recursion in the [Nature of Code](https://editor.p5js.org/natureofcode/sketches/0ENwBr7Idw), though note this chapter also uses concepts we haven't covered yet. And here is [a recursion code example](https://editor.p5js.org/natureofcode/sketches/0ENwBr7Idw), and [recursion video tutorial](https://thecodingtrain.com/challenges/77-recursion).
+
+### Reading and Videos
+
+- (before assignment)[Functions Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics)(~40min)
+- (after assignment)[Object-Oriented Programming Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro)(~30min)
+- Chapters 9-10 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+### Questions
+
+- Add questions here!
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- LovelyA72 -- [For Loop](https://icm.kmoene.com/p/114742-0402)
+- baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/6NH3xkrdQ), [blog](https://baiyuanxingblog.wordpress.com/2023/10/03/intro-to-comp-media-week-04/)
+- AstroBoi --[sketch0](https://editor.p5js.org/sl7882/sketches/lZoygEIDw) , [sketch1](https://editor.p5js.org/sl7882/sketches/jaxgSJHD6), [sketch2](https://editor.p5js.org/sl7882/sketches/dZqbi1Dr7), [sketch3](https://editor.p5js.org/sl7882/sketches/kHab6Rx29)
+- Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/10/04/icm-week-04/)
+- Matthew -- [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekFour)
+- Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/IcL1fWzVX)
+
 ## Week 4: Loops
 
 ### Code from class
@@ -54,7 +103,6 @@
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/10/04/icm-week-04/)
 - Matthew -- [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekFour)
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/IcL1fWzVX)
-
 
 ## Week 3: Conditionals
 

@@ -8,6 +8,50 @@
 
 ---
 
+## Week 5: Functions
+
+### Code from class
+
+- [hovering over cells on grid](https://editor.p5js.org/icm/sketches/L25cKriyi)
+- [recursion example](https://editor.p5js.org/icm/sketches/ex-_dLoCb)
+- [Date.now() and floor()](https://editor.p5js.org/icm/sketches/U6edaLi7c)
+- [Bouncing ball with functions](https://editor.p5js.org/icm/sketches/-2IxLp5qo)
+- [checkerboard](https://editor.p5js.org/icm/sketches/o6GLzVCRB)
+- [grid of circles with functions](https://editor.p5js.org/icm/sketches/WEMS1oBI2)
+
+### Other resources from class
+
+- [Math.random()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random)
+- [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now)
+- [Random Walk](https://en.wikipedia.org/wiki/Random_walk), [video and code example](https://thecodingtrain.com/challenges/52-random-walker)
+- [Fractals chapter from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/fractals/), [Cellular Automata Chapter from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
+- [Conway's Game of Life demo](https://davebsoft.com/software/conway-life/)
+- [toxiclibs.js](http://haptic-data.com/toxiclibsjs)
+- [thi.ng](https://thi.ng/)
+
+### Assignment
+
+- [Week 5 Worksheet](https://docs.google.com/document/d/1cV1d0nn_KoA763A2EqnjqkcSEf64W7emdU9UVvyZVlI/edit?usp=sharing)
+- Functions are the basic unit of labor in your code. Take a sketch you’ve already done and re-organize the code into functional units of labor that you define. You can also conceive of an entirely new world of labor. What kinds of labor does it take to make your sketch run?
+  - Aim to keep `setup()` and `draw()` as clean as possible, and do everything (calculations, drawing, etc.) in functions that you define.
+  - Take care to name your functions precisely and accurately. Whenever possible, use verbs to name your functions. A good test of whether your functions are well-named is: Can someone else comment in/out individual function calls and predict what behaviors will start / stop working in your sketch?
+  - Challenge: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time. [Here is an example with three functions, two re-usable](https://editor.p5js.org/icm/sketches/9ZgI9noxb).
+  - Challenge: Incorporate recursion into your function. You can read more about recursion in the [Nature of Code](https://editor.p5js.org/natureofcode/sketches/0ENwBr7Idw), though note this chapter also uses concepts we haven't covered yet. And here is [a recursion code example](https://editor.p5js.org/natureofcode/sketches/0ENwBr7Idw), and [recursion video tutorial](https://thecodingtrain.com/challenges/77-recursion).
+
+### Reading and Videos
+
+- (before assignment)[Functions Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/5-functions/1-basics)(~40min)
+- (after assignment)[Object-Oriented Programming Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro)(~30min)
+- Chapters 9-10 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+### Questions
+
+- Add questions here!
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+
 ## Week 4: Loops
 
 ### Code from class
@@ -111,7 +155,6 @@
 - Michal -- [blog](https://www.notion.so/michalshoshan/Week-03-character-generator-10ea2b1540394e0c8956c09631e7bd67?pvs=4),[character generator](https://editor.p5js.org/mbs9316/full/nB0kS1Iap),[character + slider](https://editor.p5js.org/mbs9316/sketches/f2zDIsKjZ), ["10PRINT" variation](https://editor.p5js.org/mbs9316/sketches/D9d8g3IJH)
 - Fiona -- [blog](https://www.notion.so/fionawshuxuan/3ab755662dbc4266b7cce2e96c1dc27b?v=030011a107ea4dee90292e811c1871ab&p=847884ee0f6146bfa7cfd98def34c37a&pm=s)
 - Wallis -- [blog](https://www.notion.so/wallismb/Intro-to-Computational-Media-b0ec40aeaa2c4034a123aba95745281c?pvs=4)
-
 
 ## Week 2: Variables
 
