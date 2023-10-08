@@ -40,6 +40,7 @@
 
 #### Homework Links
    * Octavio Figueroa -- [Week 5 Blog](https://eggplant-index-023.notion.site/Week-5-af79d8e37d8243dfa3b7a7a1aed845eb?pvs=4), [DropSquareBlink](https://editor.p5js.org/OctavioFM/sketches/l0DnaIaqF)
+   * Sahal Ali -- [BLOG TK], [a braid V2](https://editor.p5js.org/s-ahal/sketches/I4xZqc5mo)
 
 ***
 
