@@ -51,6 +51,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- Linna [Blog](https://itpblog8.wordpress.com/2023/10/07/w5-functions/)
 
 ## Week 4: Loops
 
