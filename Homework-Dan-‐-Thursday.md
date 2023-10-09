@@ -52,7 +52,7 @@
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - Linna [Blog](https://itpblog8.wordpress.com/2023/10/07/w5-functions/), [sketch(object)](https://editor.p5js.org/linnazhou/sketches/ucJu5vOyj)
-- Fay [leaf veins(recursion sketch 1)](https://editor.p5js.org/Faycx/sketches/WZ2oJO9V-)
+- Fay [leaf veins(recursion sketch 1)](https://editor.p5js.org/Faycx/sketches/WZ2oJO9V-)[Birds(sketch 2)](https://editor.p5js.org/Faycx/sketches/IHdNq-nxJ)
 
 ## Week 4: Loops
 
