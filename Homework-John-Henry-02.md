@@ -401,16 +401,18 @@ Remix in class
 
 ### [Week 5 Slides](https://docs.google.com/presentation/d/1-iSIRID8okRbiGfMgbB9BxxkHMdHrSOxNQtPbhHLgbM/edit#slide=id.p)
 
+### Examples:
+
+- [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/05_functions.md)
+- [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+
 ### In class:
 
 - For-loop review
 - Introduction to arrays
 - Defining and Using Functions
 
-### Examples:
-
-- [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/05_functions.md)
-- [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+- [functions remix](https://github.com/jht9629-nyu/ICM-Code-Remix/blob/master/weeks/05_functions.md)
 
 ### Assignment due the night before our next class:
 
@@ -430,6 +432,7 @@ Remix in class
   - [Coding Train Videos 6.2 classes](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/2-classes)
   - [Coding Train Videos 6.3 constructor](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/3-constructor)
   - [Coding Train Videos 7.3 arrays-objects](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/3-arrays-objects)
+
   - [Coding Train Videos 7.4 mouse-interaction](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/4-mouse-interaction)
   - [Coding Train Videos 7.5 removing-elements](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/5-removing-elements)
   - [Coding Train Videos 7.6 object-communication-1](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/6-object-communication-1)
