@@ -42,7 +42,7 @@
    * Octavio Figueroa -- [Week 5 Blog](https://eggplant-index-023.notion.site/Week-5-af79d8e37d8243dfa3b7a7a1aed845eb?pvs=4), [DropSquareBlink](https://editor.p5js.org/OctavioFM/sketches/l0DnaIaqF)
    * Sahal Ali -- [Week 5](https://s-ahal.notion.site/Week-5-c7772d2dc6f0424e87a75095ce062dc7?pvs=4), [a braid V2](https://editor.p5js.org/s-ahal/sketches/I4xZqc5mo)
    * Tamanna -- [Week 5](https://www.notion.so/Week-5-1127ac4a0f1540dc85011260f5d74550?pvs=4), [Difficult Choices](https://editor.p5js.org/TammyJain1998/sketches/d4pJYn7ZQ)
-   * Tamanna -- [Week 5](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-5-99122935c6a94a4e98cff0f019f56e18), [assignment link is still on the way]
+   * Yidan Hu -- [Week 5](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-5-99122935c6a94a4e98cff0f019f56e18), [assignment link is still on the way]
 ***
 
 ## Week 4
