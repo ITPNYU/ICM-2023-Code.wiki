@@ -418,7 +418,7 @@ Remix in class
 
 ### Assignment due the night before our next class:
 
-- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/1ZT_yEEMbm6xWTTh6j5K-tYEXABdqwmCjN1InpGrGk0U/edit)
+- PRACTICE • [Week 5 Worksheet](https://docs.google.com/document/d/1ZT_yEEMbm6xWTTh6j5K-tYEXABdqwmCjN1InpGrGk0U/edit) - include any questions along with the link to your sketch
 
 - CREATE • Functions
 
