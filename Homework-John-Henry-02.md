@@ -405,6 +405,8 @@ Remix in class
 
 - [Week 5 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/05_functions.md)
 - [Generative Design, Creative Coding on the Web](http://www.generative-gestaltung.de/2/)
+- [Physarum Letters -- jht remix](https://editor.p5js.org/jht9629-nyu/sketches/zVQJNjK8R)
+  - from [Physarum Letters by jasontothenextone on openprocessing.org](https://openprocessing.org/sketch/1188858)
 
 ### In class:
 
