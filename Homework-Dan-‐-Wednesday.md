@@ -50,6 +50,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- LovelyA72 -- [Function and Vector3](https://icm.kmoene.com/p/585345-1102)
 
 ## Week 4: Loops
 
