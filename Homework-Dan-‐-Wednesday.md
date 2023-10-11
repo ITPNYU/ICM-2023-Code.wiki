@@ -214,7 +214,7 @@
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/09/20/icm-week-02/), [Field Condition](https://editor.p5js.org/hnc247/full/neAgcV_ms)
 - Arya -- sketch - https://editor.p5js.org/aryabansal/full/8Iuy_T_b1
 - Fatima -- [Blog](https://www.notion.so/Week-2-aa3f9be643d84363ba0f40a247e2b11b?pvs=4), [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/rQ31fiuFJ)
-- Henrique -- [Blog](https://henriquestockler.notion.site/Week-2-Broken-Clocks-4b67ccaee46745e8932b9ee7bf1e0f6b?pvs=4), [Sketch] (https://editor.p5js.org/hb2772/sketches/YmhzwaOBA)
+- Henrique -- [Blog](https://henriquestockler.notion.site/Week-2-Broken-Clocks-4b67ccaee46745e8932b9ee7bf1e0f6b?pvs=4), [Sketch](https://editor.p5js.org/hb2772/sketches/YmhzwaOBA)
 
 ---
 
