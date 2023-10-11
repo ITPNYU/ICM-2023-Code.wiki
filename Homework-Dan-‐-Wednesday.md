@@ -51,6 +51,7 @@
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [Function and Vector3](https://icm.kmoene.com/p/585345-1102)
+- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekFive)
 
 ## Week 4: Loops
 
