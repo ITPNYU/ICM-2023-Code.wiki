@@ -53,6 +53,7 @@
 - LovelyA72 -- [Function and Vector3](https://icm.kmoene.com/p/585345-1102)
 - Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekFive)
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/10/11/icm-week-05/)
+- baiyuan -- [Blog](https://baiyuanxingblog.wordpress.com/2023/10/11/intro-to-comp-media-week-05/)
 
 ## Week 4: Loops
 
