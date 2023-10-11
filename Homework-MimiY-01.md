@@ -48,6 +48,7 @@
    * Shohnigor Ulmasova -- [Week 5 blog post](https://lacy-lung-69c.notion.site/5-week-blog-post-03971bf10baa4dceb42f645d73933983?pvs=4), [pattern that changes color](https://editor.p5js.org/Shohnigor/sketches/8ufm5zc9E)
    * Josh Sun -- [Week 5 Blog](https://josh-sun.com/itp-blog#/icm-coding/), [who/where/what am I???](https://editor.p5js.org/joshwaitwhat/sketches/fI_4A32DU)
    * Cassidy Chen -- [Difficult Choice](https://editor.p5js.org/CassidyC1225/sketches/dajABs0Y6)
+   * Zoey Ferguson [Blog post](https://www.notion.so/zoeyferguson/Zoey-Ferguson-Blog-Posts-edc25d93178446be8c7292c840075a62?pvs=4), [Cat choices with modularity](https://editor.p5js.org/ZoeyFerguson0/sketches/vtcbje0rl)
 
 
 ***
