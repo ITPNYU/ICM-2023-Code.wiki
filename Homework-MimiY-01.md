@@ -47,6 +47,8 @@
    * Xinyu Zhang -- [Week 5 blog is still on the way :D ], [still the sea wave](https://editor.p5js.org/XinyuZhang00/sketches/jWZuSK0AR)
    * Shohnigor Ulmasova -- [Week 5 blog post](https://lacy-lung-69c.notion.site/5-week-blog-post-03971bf10baa4dceb42f645d73933983?pvs=4), [pattern that changes color](https://editor.p5js.org/Shohnigor/sketches/8ufm5zc9E)
    * Josh Sun -- [Week 5 Blog](https://josh-sun.com/itp-blog#/icm-coding/), [who/where/what am I???](https://editor.p5js.org/joshwaitwhat/sketches/fI_4A32DU)
+   * Cassidy Chen -- [Difficult Choices] (https://editor.p5js.org/CassidyC1225/sketches/dajABs0Y6)
+
 
 ***
 
