@@ -43,7 +43,7 @@
    * Octavio Figueroa -- [Week 5 Blog](https://eggplant-index-023.notion.site/Week-5-af79d8e37d8243dfa3b7a7a1aed845eb?pvs=4), [DropSquareBlink](https://editor.p5js.org/OctavioFM/sketches/l0DnaIaqF)
    * Sahal Ali -- [Week 5](https://s-ahal.notion.site/Week-5-c7772d2dc6f0424e87a75095ce062dc7?pvs=4), [a braid V2](https://editor.p5js.org/s-ahal/sketches/I4xZqc5mo)
    * Tamanna -- [Week 5](https://www.notion.so/Week-5-1127ac4a0f1540dc85011260f5d74550?pvs=4), [Difficult Choices](https://editor.p5js.org/TammyJain1998/sketches/d4pJYn7ZQ)
-   * Yidan Hu -- [Week 5](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-5-99122935c6a94a4e98cff0f019f56e18), [assignment link is still on the way]
+   * Yidan Hu -- [Week 5](https://www.notion.so/yidanpcomp2023/Yidan-Hu-Week-5-99122935c6a94a4e98cff0f019f56e18), [Week 5 Assignment](https://editor.p5js.org/YidanH1999/sketches/QMs8edGTX)
    * Xinyu Zhang -- [Week 5 blog is still on the way :D ], [still the sea wave](https://editor.p5js.org/XinyuZhang00/sketches/jWZuSK0AR)
    * Shohnigor Ulmasova -- [Week 5 blog post](https://lacy-lung-69c.notion.site/5-week-blog-post-03971bf10baa4dceb42f645d73933983?pvs=4), [pattern that changes color](https://editor.p5js.org/Shohnigor/sketches/8ufm5zc9E)
    * Josh Sun -- [Week 5 Blog](https://josh-sun.com/itp-blog#/icm-coding/), [who/where/what am I???](https://editor.p5js.org/joshwaitwhat/sketches/fI_4A32DU)
