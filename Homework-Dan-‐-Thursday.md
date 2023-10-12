@@ -56,6 +56,10 @@
 - Georgia [Sketch](https://editor.p5js.org/georgiachen/sketches/q6pHyaxZj), [Blog](https://georgiachen.notion.site/ICM-Week-5-2093e3a15a3549439efd6a81905f9bd5?pvs=4)
 - Lejing [fractal mushroom](https://editor.p5js.org/lqiuuu/sketches/4xfaNLdcE), [blog](https://lejingqiu.notion.site/ICM-Week-5-62b05b1b99704db7a0c15b1c882803b8?pvs=4)
 - Wallis [solarSystem](https://editor.p5js.org/wcm9947/sketches/xT99AiwFn) 
+- Iris Wu [starwatching](https://editor.p5js.org/bw2635/sketches/LrtUyy94K)
+[colorful drops](https://editor.p5js.org/bw2635/sketches/4_ayNznE0)
+[blog](https://bw0914.notion.site/Week-5-8bb63dd9c58640f2afef6256f92ea75a?pvs=4)
+- Sofia [Blog](https://buymecheesecake.notion.site/Week-5-ca4ced8e7a0c42f785b0cca6704ce197?pvs=4), [Sketch](https://editor.p5js.org/buymecheesecake/full/aEb3kxqUG)
 
 ## Week 4: Loops
 
