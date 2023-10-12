@@ -45,6 +45,7 @@
    * Elaine -- https://editor.p5js.org/Elainevul/sketches/mB3WE1Hoj 
                https://editor.p5js.org/Elainevul/sketches/lP0tCUj4f
    * Caakyire -- [Function](https://editor.p5js.org/caakyire/sketches/cVglaGXd-)
+   * Lusine (Lucy)- [Blog](https://www.notion.so/lucy-kira/Week-5-71ba7ef46124436785494a045ab68cc9)
 
 ***
 
