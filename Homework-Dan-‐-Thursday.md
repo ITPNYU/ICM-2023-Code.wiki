@@ -60,6 +60,7 @@
 [colorful drops](https://editor.p5js.org/bw2635/sketches/4_ayNznE0)
 [blog](https://bw0914.notion.site/Week-5-8bb63dd9c58640f2afef6256f92ea75a?pvs=4)
 - Sofia [Blog](https://buymecheesecake.notion.site/Week-5-ca4ced8e7a0c42f785b0cca6704ce197?pvs=4), [Sketch](https://editor.p5js.org/buymecheesecake/full/aEb3kxqUG)
+- fiona [blog](https://www.notion.so/fionawshuxuan/Weekly-blog-5-8d0eb0c9148148c1ada7a94633eb95dc)
 
 ## Week 4: Loops
 
