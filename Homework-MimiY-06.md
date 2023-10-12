@@ -42,6 +42,8 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Diana -- [Week 5](https://editor.p5js.org/thisistherealdiana/sketches/W7nlAD33n)
    * Penny -- [Function1](https://editor.p5js.org/pk2785/sketches/0jtQu3UKe)--,--[Function2](https://editor.p5js.org/pk2785/sketches/UhD1MAzfq)
+   * Elaine -- https://editor.p5js.org/Elainevul/sketches/mB3WE1Hoj 
+               https://editor.p5js.org/Elainevul/sketches/lP0tCUj4f
 
 ***
 
