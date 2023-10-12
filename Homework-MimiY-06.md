@@ -79,7 +79,7 @@
    * Proud [pattern](https://editor.p5js.org/ca2969/sketches/mDhnYwwaK)
    * Diana [Week 4](https://editor.p5js.org/thisistherealdiana/sketches/3LcUlKbm7)
    * Lois/Qiuyao [net](https://editor.p5js.org/qh2207/sketches/R2ZzgxHtb)
-
+   * Caakyire -- [ICM WEEK 4](Link to Blog Post), [Parttern Week 4](https://editor.p5js.org/caakyire/sketches/X9XDmKC2Q) -- any other comments
 
 ***
 
