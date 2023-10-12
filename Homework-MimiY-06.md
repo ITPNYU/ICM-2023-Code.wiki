@@ -44,7 +44,7 @@
    * Penny -- [Blog](https://www.taapani.com/itp-computational-media/project-five-jkmzy-ypsc7)--,--[Function1](https://editor.p5js.org/pk2785/sketches/0jtQu3UKe)--,--[Function2](https://editor.p5js.org/pk2785/sketches/UhD1MAzfq)
    * Elaine -- https://editor.p5js.org/Elainevul/sketches/mB3WE1Hoj 
                https://editor.p5js.org/Elainevul/sketches/lP0tCUj4f
-   * Caakyire -- [Funtion](https://editor.p5js.org/caakyire/sketches/cVglaGXd-)
+   * Caakyire -- [Function](https://editor.p5js.org/caakyire/sketches/cVglaGXd-)
 
 ***
 
