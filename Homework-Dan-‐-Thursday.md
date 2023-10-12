@@ -54,6 +54,7 @@
 - Linna [Blog](https://itpblog8.wordpress.com/2023/10/07/w5-functions/), [sketch(object)](https://editor.p5js.org/linnazhou/sketches/ucJu5vOyj)
 - Fay [leaf veins(recursion sketch 1)](https://editor.p5js.org/Faycx/sketches/WZ2oJO9V-), [Birds(sketch 2)](https://editor.p5js.org/Faycx/sketches/IHdNq-nxJ), [ICM Blog](https://www.faycai.com/icm-leaf-veins)
 - Georgia [Sketch](https://editor.p5js.org/georgiachen/sketches/q6pHyaxZj), [Blog](https://georgiachen.notion.site/ICM-Week-5-2093e3a15a3549439efd6a81905f9bd5?pvs=4)
+- Lejing [mushroom](https://editor.p5js.org/lqiuuu/sketches/0WJ5Ldmqx), [blog](https://lejingqiu.notion.site/ICM-Week-5-62b05b1b99704db7a0c15b1c882803b8?pvs=4)
 
 ## Week 4: Loops
 
