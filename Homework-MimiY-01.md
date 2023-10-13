@@ -1,5 +1,6 @@
 # Week 6
 * RESOURCES FROM CLASS
+   * [Resuable, portable add()](https://editor.p5js.org/icm4.0/sketches/4LwFtE8yk)
    * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
    * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
    * [Counting with an array](https://editor.p5js.org/icm4.0/sketches/vYE_GVEvm)
