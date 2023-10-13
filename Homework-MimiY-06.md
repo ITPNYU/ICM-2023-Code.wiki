@@ -8,7 +8,7 @@
    * Re-factored HW Sketches
       * [Melika's circles and cylinders](https://editor.p5js.org/icm4.0/sketches/lbp3s81Dx)
       * [Caakyire's colorful bouncing grid cells](https://editor.p5js.org/icm4.0/sketches/UooRjjIOO)
-
+      * [Penny's grid of rotating lines](https://editor.p5js.org/icm4.0/sketches/WasCGgSiq)
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1hszFuhcbqKaSROZGSs0X7BOjpzckeN0l/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) - Due in 2 weeks.
