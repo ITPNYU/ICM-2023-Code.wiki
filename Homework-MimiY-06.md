@@ -7,6 +7,7 @@
    * [Ball() class](https://editor.p5js.org/icm4.0/sketches/ItK2Bvv8A)
    * Re-factored HW Sketches
       * [Melika's circles and cylinders](https://editor.p5js.org/icm4.0/sketches/lbp3s81Dx)
+      * [Caakyire's bouncing colored grid cells](https://editor.p5js.org/icm4.0/sketches/UooRjjIOO)
 
 
 * TEST YOURSELF
