@@ -3,7 +3,7 @@
    * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
    * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
    * [10 balls with arrays](https://editor.p5js.org/icm4.0/sketches/IAj50QiRc)
-   * [Ball() class](https://editor.p5js.org/icm4.0/sketches/1YoFHsR7U)
+   * [Ball() class](https://editor.p5js.org/icm4.0/sketches/ItK2Bvv8A)
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1hszFuhcbqKaSROZGSs0X7BOjpzckeN0l/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) - Due in 2 weeks.
