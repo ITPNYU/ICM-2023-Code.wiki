@@ -209,7 +209,7 @@ links we talked about
 
 **resources from class**:  
   [class 6 slides](https://drive.google.com/file/d/1Ryz7AwhsLc5RidFtc5CHJi_zWbnLtBRQ/view?usp=sharing)  
-  [class 6 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/06_objects.md)
+  [class 6 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/06_objects.md)  
   [demo -- array poem](https://editor.p5js.org/samheckle/sketches/oJSji4X6W)  
   [demo -- object poem](https://editor.p5js.org/samheckle/sketches/545VcLKhn)  
   [demo -- class poem](https://editor.p5js.org/samheckle/sketches/w79q0Xaqm)
