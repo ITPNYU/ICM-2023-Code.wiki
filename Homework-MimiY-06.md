@@ -1,9 +1,13 @@
 # Week 6
 * RESOURCES FROM CLASS
+   * [Resuable, portable add()](https://editor.p5js.org/icm4.0/sketches/4LwFtE8yk)
    * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
    * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
    * [10 balls with arrays](https://editor.p5js.org/icm4.0/sketches/IAj50QiRc)
    * [Ball() class](https://editor.p5js.org/icm4.0/sketches/ItK2Bvv8A)
+   * Re-factored HW Sketches
+      * [Melika's circles and cylinders](https://editor.p5js.org/icm4.0/sketches/lbp3s81Dx)
+
 
 * TEST YOURSELF
    * [Worksheet](https://docs.google.com/document/d/1hszFuhcbqKaSROZGSs0X7BOjpzckeN0l/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) - Due in 2 weeks.
