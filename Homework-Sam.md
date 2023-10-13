@@ -173,7 +173,10 @@ after homework, if you want to prime for next week:
 
 **resources from class**:  
   [class 5 slides](https://drive.google.com/file/d/1MWMrcHMsmxCDnhrG3jefPJ0iJVD_LWs7/view?usp=sharing)  
+  [class 5 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/05_functions.md)  
   [class 5 function demo](https://editor.p5js.org/samheckle/sketches/EZbiQgM0N)  
+
+
 ---
 
 links we talked about 
@@ -200,3 +203,66 @@ links we talked about
    * Challenge goal: Write a re-usable function, a function you can call in multiple ways to do the same thing slightly differently each time.
 * Submit on [homework form](https://forms.gle/qCvA2zZXkYzU1FCH9) 
   
+---
+
+# Week 6  
+
+**resources from class**:  
+  [class 6 slides](https://drive.google.com/file/d/1Ryz7AwhsLc5RidFtc5CHJi_zWbnLtBRQ/view?usp=sharing)  
+  [class 6 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/06_objects.md)
+  [demo -- array poem](https://editor.p5js.org/samheckle/sketches/oJSji4X6W)  
+  [demo -- object poem](https://editor.p5js.org/samheckle/sketches/545VcLKhn)  
+  [demo -- class poem](https://editor.p5js.org/samheckle/sketches/w79q0Xaqm)
+
+
+---
+
+links we talked about  
+  [grepper code extension for chrome](https://chrome.google.com/webstore/detail/grepper/amaaokahonnfjjemodnpmeenfpnnbkco)  
+  [data structures mdn documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)  
+  [array mdn documentation: tutorial](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections)  
+  [object p5 reference](https://p5js.org/reference/#/p5/object)  
+  [object mdn documentation: tutorial](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) 
+  [class p5 reference](https://p5js.org/reference/#/p5/class)   
+  [class mdn documentation: usage](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/class)  
+  [class mdn documentation: tutorial](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)  
+  [images p5 reference](https://p5js.org/reference/#/p5/image)
+
+---
+
+**do**  
+1. DUE 10/19 MIDTERM PRESENTATION: EXPLAIN 1 THING.
+* Prepare a 5-minute technical presentation of one of your sketches.
+   * Focus on what's happening in your sketch computationally.  Write out what you're going to say and prepare any diagrams that will help you explain what's going on. You can create a slide deck or use a blog post to share diagrams of the flow of your program.
+   * Give yourself time to properly demo 1 aspect of your sketch.
+   * Explain 1 thing you learned in making your sketch. Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions)
+* OPTIONS FOR WHAT TO DO:
+   * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
+   * Add descriptive comments.
+   * Carefully name your variables and functions.
+   * Remove unnecessary repetition.
+   * Mash up a couple of your past assignments into a new sketch.
+   * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
+   * IF you are already working with classes/objects and arrays:
+     * Re-organize / break-down your classes into the "smallest functional units" possible.
+     * Try different ways to have your objects "communicate" with each other in some way.
+ * Submit your updated sketch on [homework form](https://forms.gle/qCvA2zZXkYzU1FCH9) 
+
+2. DUE 10/26: this [worksheet](https://docs.google.com/document/d/1fPq_vk8n3WjP6JKMTHtNCmVbmg6lmBgB/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+
+(optional) **watch**:   
+
+before homework, if you want further review:  
+**reminder -- these materials are always posted in the [main ICM syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/06_objects.md) for the week along with additional material.** i include these here for your convenience, but all the content for the semester is already posted there.
+* [5.1: Function Basics](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=16)
+* [5.2: Function Parameters and Arguments](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=17)
+* [5.3: Functions and Return](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=18)
+* [7.1 What is an array?](https://www.youtube.com/watch?v=VIQoUghHSxU)
+* [7.2 Arrays and loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
+* [7.3 Arrays of objects](https://www.youtube.com/watch?v=fBqaA7zRO58)
+* [7.6: Object Communication Part 1](https://youtu.be/W1-ej3Wu5zg?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [7.7: Object Communication Part 2](https://youtu.be/5Q9cA0REztY?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [7.8: Objects and Images](https://youtu.be/i2C1hrJMwz0?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [6.1 Intro to ES6 OOP](https://www.youtube.com/watch?v=xG2Vbnv0wvg)
+* [6.2 Writing a Class](https://www.youtube.com/watch?v=T-HGdc8L-7w) 
+* [6.3 Constructor Arguments](https://www.youtube.com/watch?v=rHiSsgFRgx4)
