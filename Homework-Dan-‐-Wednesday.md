@@ -1,6 +1,5 @@
 https://editor.p5js.org/icm/sketches/lBQ2R-F3e
 
-
 | Shiffman Section Info | &nbsp;                                                                                                                                                                                                                                                                 |
 | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Meeting Time          | Wed 12:30pm - 3:00pm EST                                                                                                                                                                                                                                               |
@@ -10,6 +9,47 @@ https://editor.p5js.org/icm/sketches/lBQ2R-F3e
 | Additional Help       | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
 ---
+
+## Week 6: Objects and Arrays
+
+### Code from class
+
+- [Function returning a random color](https://editor.p5js.org/icm/sketches/0j9LokkmR)
+- [Demonstrating floating point errors](https://editor.p5js.org/icm/sketches/TXAarJgSK)
+- [translate and rotate](https://editor.p5js.org/icm/sketches/mQsa75VLq)
+- [confetti example](https://editor.p5js.org/icm/sketches/lBQ2R-F3e)
+
+### Other resources from class
+
+- [Gibber: Live Coding](https://gibber.cc/)
+- [Drawing Object Trails video](https://youtu.be/vqE8DMfOajk), [Object Trails Code](https://editor.p5js.org/codingtrain/sketches/9DnjxCNB-)
+- [JS "Big" Numbers Library](https://github.com/MikeMcl/bignumber.js)
+- [Particle Systems from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/particles/)
+
+### Assignment
+
+- [Worksheet 6](https://docs.google.com/document/d/1BnaWNv2Xn63hacr2fg7uPJL8lcaBtCus361pt9R_FbA/edit?usp=sharing) - Take your time with this one, maybe save it for after next week (no assignment between weeks 7-8)
+- Prepare a short presentation of one of your sketches.
+  - You can focus on what's happening in your sketch computationally. Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List). Plan in advance what you're going to say and prepare any diagrams that will help you explain what's going on. [See Mimi's demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
+  - Take your time to demo the sketch.
+  - Discuss something you learned in making your sketch. Feel free to talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions)
+- What sketch should you prepare?
+  - Take this opportunity to clean-up your code. You are welcome to pick a previous assignment. You don’t even need to add any functionality!
+    - Add descriptive comments.
+    - Carefully name your variables and functions.
+    - Remove unnecessary repetition.
+  - Another idea is to mash up a couple of your past assignments into a new sketch.
+  - You are not required to work with objects and arrays, but you could consider re-organizing a previous sketch into objects or creating a new one based on the "particle system" concepts explored in class. One idea is to augment this [Confetti Party](https://editor.p5js.org/icm/sketches/MZQcP5fxR)!
+    - How might you re-organize your sketch and break down the elements into classes. Can they be the "smallest functional units" possible?
+    - Are the objects interactive? Do they "communicate" with each other?
+
+### Reading and Videos
+
+### Questions
+
+- Add questions here!
+
+### Homework Links
 
 ## Week 5: Functions
 
