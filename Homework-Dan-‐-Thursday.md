@@ -20,9 +20,11 @@
 
 ### Other resources from class
 
+- [p5.js transformations, written tutorial](https://genekogan.com/code/p5js-transformations/), [transformations videos](https://thecodingtrain.com/tracks/transformations-in-p5)
 - ["Everything" game](https://www.davidoreilly.com/everything)
 - [Particle Systems from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/particles/)
 - [Fractals from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/fractals/)
+- [Koch Snowflake](https://en.wikipedia.org/wiki/Koch_snowflake)
 - [NaN](https://en.wikipedia.org/wiki/NaN)
 - [Mind and Machines Syllabus](https://www.nyu.edu/content/dam/nyu/globalPrgms/documents/paris/academics/Syllabi/Fall2018Accessible/Syl_Paris_PHIL-UA9005%20001_De%20Vignemont_Fall%202018.pdf)
 

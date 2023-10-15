@@ -74,6 +74,7 @@
 - [Date.now()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now)
 - [Random Walk](https://en.wikipedia.org/wiki/Random_walk), [video and code example](https://thecodingtrain.com/challenges/52-random-walker)
 - [Fractals chapter from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/fractals/), [Cellular Automata Chapter from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/cellular-automata/)
+- [3D rendering without 3D renderer](https://thecodingtrain.com/challenges/112-3d-rendering-with-rotation-and-projection), [Matrix Multiplication video](https://www.youtube.com/watch?v=tzsgS19RRc8)
 
 ### Assignment
 
