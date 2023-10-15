@@ -1,6 +1,3 @@
-https://editor.p5js.org/icm/sketches/RQLLg0SZt
-
-
 | Shiffman Section Info | &nbsp;                                                                                                                                                                                                                                                                 |
 | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Meeting Time          | Thurs 12:30pm - 3:00pm EST                                                                                                                                                                                                                                             |
@@ -10,6 +7,55 @@ https://editor.p5js.org/icm/sketches/RQLLg0SZt
 | Additional Help       | [Resident office hours](https://itp.nyu.edu/help/office-hours/) (schedule) <br>[The Coding Lab](https://codinglab.itp.io/) (schedule or drop-in help)<br>[How to ask code-related questions: examples](https://github.com/ITPNYU/ICM-2021-Code/wiki/Example-Questions) |
 
 ---
+
+## Week 6: Objects and Arrays
+
+### Code from class
+
+- [Recursion (stack overflow fixed)](https://editor.p5js.org/icm/sketches/IngrCnyzV)
+- [Zoog with increasing antennae size, but needs objects!](https://editor.p5js.org/icm/sketches/gw_2QSSGE)
+- [Function that returns sum](https://editor.p5js.org/icm/sketches/SOelDP0sN)
+- [Function with error handling](https://editor.p5js.org/icm/sketches/YtlV1SIO4)
+- [Lollipop Objects](https://editor.p5js.org/icm/sketches/RQLLg0SZt)
+
+### Other resources from class
+
+- ["Everything" game](https://www.davidoreilly.com/everything)
+- [Particle Systems from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/particles/)
+- [Fractals from Nature of Code](https://nature-of-code-2nd-edition.netlify.app/fractals/)
+- [NaN](https://en.wikipedia.org/wiki/NaN)
+- [Mind and Machines Syllabus](https://www.nyu.edu/content/dam/nyu/globalPrgms/documents/paris/academics/Syllabi/Fall2018Accessible/Syl_Paris_PHIL-UA9005%20001_De%20Vignemont_Fall%202018.pdf)
+
+### Assignment
+
+- [Worksheet 6](https://docs.google.com/document/d/1BnaWNv2Xn63hacr2fg7uPJL8lcaBtCus361pt9R_FbA/edit?usp=sharing) - Take your time with this one, maybe save it for after next week (no assignment between weeks 7-8)
+- Prepare a short presentation of one of your sketches.
+  - You can focus on what's happening in your sketch computationally. Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List). Plan in advance what you're going to say and prepare any diagrams that will help you explain what's going on. [See Mimi's demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
+  - Take your time to demo the sketch.
+  - Discuss something you learned in making your sketch. Feel free to talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions)
+- What sketch should you prepare?
+  - Take this opportunity to clean-up your code. You are welcome to pick a previous assignment. You don’t even need to add any functionality!
+    - Add descriptive comments.
+    - Carefully name your variables and functions.
+    - Remove unnecessary repetition.
+  - Another idea is to mash up a couple of your past assignments into a new sketch.
+  - You are not required to work with objects and arrays, but you could consider re-organizing a previous sketch into objects or creating a new one based on the "particle system" concepts explored in class. One idea is to augment this [Confetti Party](https://editor.p5js.org/icm/sketches/MZQcP5fxR)!
+    - How might you re-organize your sketch and break down the elements into classes. Can they be the "smallest functional units" possible?
+    - Are the objects interactive? Do they "communicate" with each other?
+
+### Reading and Videos
+
+- [Object-Oriented Programming Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro) (~30min)
+- [Arrays Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays) (~2 hours)—this is too much for now! Don't feel you have to go through all of these now, save some of this for after next week.
+- Chapters 10-11 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
+### Questions
+
+- Add questions here!
+
+### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 
 ## Week 5: Functions
 
@@ -60,8 +106,8 @@ https://editor.p5js.org/icm/sketches/RQLLg0SZt
 - Lejing [fractal mushroom](https://editor.p5js.org/lqiuuu/sketches/4xfaNLdcE), [blog](https://lejingqiu.notion.site/ICM-Week-5-62b05b1b99704db7a0c15b1c882803b8?pvs=4)
 - Wallis [solarSystem](https://editor.p5js.org/wcm9947/sketches/xT99AiwFn), [recursion1](https://editor.p5js.org/wcm9947/sketches/pjmrXILEm), [recursion 2](https://editor.p5js.org/wcm9947/sketches/PQYjudpxA)
 - Iris Wu [starwatching](https://editor.p5js.org/bw2635/sketches/LrtUyy94K)
-[colorful drops](https://editor.p5js.org/bw2635/sketches/4_ayNznE0)
-[blog](https://bw0914.notion.site/Week-5-8bb63dd9c58640f2afef6256f92ea75a?pvs=4)
+  [colorful drops](https://editor.p5js.org/bw2635/sketches/4_ayNznE0)
+  [blog](https://bw0914.notion.site/Week-5-8bb63dd9c58640f2afef6256f92ea75a?pvs=4)
 - Sofia [Blog](https://buymecheesecake.notion.site/Week-5-ca4ced8e7a0c42f785b0cca6704ce197?pvs=4), [Sketch](https://editor.p5js.org/buymecheesecake/full/aEb3kxqUG)
 - fiona [blog](https://www.notion.so/fionawshuxuan/Weekly-blog-5-8d0eb0c9148148c1ada7a94633eb95dc)
 

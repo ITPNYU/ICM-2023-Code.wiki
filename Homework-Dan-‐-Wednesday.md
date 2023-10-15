@@ -1,5 +1,3 @@
-https://editor.p5js.org/icm/sketches/lBQ2R-F3e
-
 | Shiffman Section Info | &nbsp;                                                                                                                                                                                                                                                                 |
 | --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Meeting Time          | Wed 12:30pm - 3:00pm EST                                                                                                                                                                                                                                               |
@@ -45,11 +43,17 @@ https://editor.p5js.org/icm/sketches/lBQ2R-F3e
 
 ### Reading and Videos
 
+- [Object-Oriented Programming Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/6-objects/1-intro) (~30min)
+- [Arrays Videos](https://thecodingtrain.com/tracks/code-programming-with-p5-js/code/7-arrays/1-arrays) (~2 hours)—this is too much for now! Don't feel you have to go through all of these now, save some of this for after next week.
+- Chapters 10-11 of [Getting Started with p5.js book](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4333728) | [Code](https://github.com/lmccart/gswp5.js-code)
+
 ### Questions
 
 - Add questions here!
 
 ### Homework Links
+
+- name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 
 ## Week 5: Functions
 
