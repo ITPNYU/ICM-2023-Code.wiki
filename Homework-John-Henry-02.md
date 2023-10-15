@@ -7,14 +7,12 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 - [Week 3 • Sept 25 • Interaction with Conditionals](#week-3--sept-25--interaction-with-conditionals)
 - [Week 4 • Oct 2 • Repetition with Loops](#week-4--oct-2--repetition-with-loops)
 - [Week 5 • Oct 10 • Organization with Functions](#week-5--oct-10--organization-with-functions) (Tuesday)
-- Week 6 • Oct 16 • More Repetition with Classes
+- [Week 6 • Oct 16 • More Repetition with Classes](#week-6--oct-16--more-repetition-with-classes)
 - Week 7 • Oct 23 • The DOM: HTML and CSS
 <!--
-- [Week 5 • Oct 10 • Organization with Functions](#week-5--oct-10--organization-with-functions)
-- [Week 6 • Oct 16 • More Repetition with Classes](#week-6--oct-16--more-repetition-with-classes)
 - [Week 7 • Oct 23 • The DOM: HTML and CSS](#week-7--oct-23--the-dom)
   -->
-- [Weeks 7 - 14 • Media ](https://github.com/ITPNYU/ICM-2023-Media)
+- [Weeks 8 - 14 • Media ](https://github.com/ITPNYU/ICM-2023-Media)
 
 ## Contacting John Henry
 
@@ -444,3 +442,34 @@ Remix in class
 - [Objects and Arrays - Remix](https://github.com/jht9629/ICM-Code-Remix/blob/master/weeks/06_objects.md#6-recap-explore-and-experiment---objects-and-arrays)
 
 ---
+
+## Week 6 • Oct 16 • More Repetition with Classes
+
+### [Week 6 Slides](https://docs.google.com/presentation/d/1zvO6LLrBPzQgw2RVns7kjODzJwEds66ig1Na0_U8mjM/edit#slide=id.p)
+
+### In class:
+
+- Object-Oriented Programming -- a revolution
+
+### Examples
+
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/06_objects.md)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1UwXkrdS6FVcYh23BocZ33ZgCNWCD3AhLaIspWURv53g/edit)
+
+- CREATE • Arrays and objects allow you to do something new with your programs: keep track
+  of user action over the course of your sketch's execution. Create a sketch that takes advantage of your new skills. The sketch should allow the user to use clicks, key presses, etc. to add new elements to the scene (and potentially to remove them later). Your sketch should use an _array of objects_.
+
+  - You will have two weeks to work on this creative assignment. For next week prepare a plan for what you hope to accomplish and be prepared to show work in progress.
+
+  - Be sure to cite the source of any material / code you use.
+  - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
+
+- WATCH •
+
+  - [Coding Train Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+  - Focus on the basics, videos 8.1 - 8.4 (~40 minute)
+
+--
