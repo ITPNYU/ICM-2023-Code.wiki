@@ -263,3 +263,42 @@ A big part of learning at ITP is learning from each other. Share your work and i
     - …what else?
   - Submit your documentation on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
 - WATCH • [Coding Train Videos 6.2-6.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and [7.3-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) about writing classes to create many objects, mouse interacting with those objects, and objects communicating with each other ~1hr 40min
+
+## Week 6 • Oct 17 • More Repetition with Classes
+
+### In class
+
+- Share our homework (1/2 class)
+- Introduction to classes to make objects
+- Objects with arrays and loops
+- Adding objects with mouse press
+- Mouse interaction with objects (and class methods that return values)
+
+### Examples
+
+- [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/06_objects.md)
+- [random name generator (part
+  2)](https://editor.p5js.org/enickles/sketches/J7bMN2CVU)
+- [many balls - what's the same and what's different?](https://editor.p5js.org/enickles/sketches/IaEuQl9XD)
+- [make objects with a class](https://editor.p5js.org/enickles/sketches/JZgSb7GJr)
+- [make objects from a class with mouse press](https://editor.p5js.org/enickles/sketches/Q1blJqASN)
+- [mouse interaction with objects](https://editor.p5js.org/enickles/sketches/u6NZ8dAPv)
+- [Ever-changing columns](https://editor.p5js.org/enickles/sketches/orfTlLTAl)
+- [Arrels by Anna Carreras](https://feralfile.com/artworks/arrels-y0v?fromExhibition=social-codes-pcl) | [uneasy dream by Manolo Gamboa Naon](https://feralfile.com/artworks/9983bf66-380e-4af3-bee9-237c492f18a0) | [Infinite Entropy by Rafaël Rozendaal](https://feralfile.com/exhibitions/infinite-entropy-xhj) | [Delicate Boundaries by Chris Sugrue](https://csugrue.com/delicateboundaries/)
+
+### Assignment due the night before our next class
+
+- PRACTICE • [Week 6 Worksheet](https://docs.google.com/document/d/1p-Ijq143A9uOB5u11CRjTsS6lXxKzlBGysmtgrlN1xw/edit)
+- CREATE • SIMULATION
+  - The idea this week is to explore the topic of simulation with computation. Now that we can scale our programs with many more objects to behave independently of one another, in what ways can we model the world around us? To get started, consider how simulations might be used to:
+    - Practice a procedure
+    - Test a strategy
+    - Visualize a system (natural? biological? social?)
+    - Study a situation to predict or retell an event
+  - Submit your documentation on [our homework form](https://forms.gle/S9tmvpGnukQ2TszW7).
+  - Prepare a 4-minute presentation to share with the class to introduce your sketch, choose one interaction to demo (which one is the most interesting to you?), and walk us through the related code. Use your documentation as an outline to help you plan out everything you want to share. This is an opportunity to practice the technical language introduced in this course.
+- READ / INTERACT • Allison Parrish’s tutorial on [Browser Controls](https://creative-coding.decontextualize.com/browser-controls/)
+- WATCH
+  - Method 1 • [Coding Train Video 8.1](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) on creating HTML elements on a webpage with HTML tags ~13min
+  - Method 2 • [Videos 8.2 and 8.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) on creating HTML elements with p5 ~20min
+  - (OPTIONAL) [Videos 8.3 and 8.5-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX) for more on HTML and CSS with p5 ~1hr 45min
