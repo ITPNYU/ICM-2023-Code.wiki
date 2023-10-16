@@ -16,7 +16,7 @@
 - [Week 3 • Sept 19 • Interaction with Conditionals](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-3--sept-19--interaction-with-conditionals)
 - [Week 4 • Sept 26 • Repetition with Loops](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-4--sept-26--repetition-with-loops)
 - [Week 5 • Oct 3 • Organization with Functions](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-5--oct-3--organization-with-functions)
-- Week 6 • Oct 17 • More Repetition with Classes
+- [Week 6 • Oct 17 • More Repetition with Classes](https://github.com/ITPNYU/ICM-2023-Code/wiki/Homework-Ellen#week-6--oct-17--more-repetition-with-classes)
 - Week 7 • Oct 24 • The DOM: HTML and CSS / Present Final Assignment
 
 ## About Our Course
