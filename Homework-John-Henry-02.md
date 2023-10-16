@@ -449,9 +449,11 @@ Remix in class
 
 ### In class:
 
-- Object-Oriented Programming -- a revolution
+- hover over algorithm
 
-### Examples
+- animation cycle using step and delta
+
+- Object-Oriented Programming -- a revolution
 
 - [Week 6 Syllabus Resources](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/06_objects.md)
 
@@ -469,7 +471,7 @@ Remix in class
 
 - WATCH •
 
-  - [Coding Train Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
-  - Focus on the basics, videos 8.1 - 8.4 (~40 minute)
+  - [Coding Train Videos 8.1-8.10 - Enter the DOM!](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+  - Focus on DOM basics, videos 8.1 - 8.4 (~40 minute)
 
 --
