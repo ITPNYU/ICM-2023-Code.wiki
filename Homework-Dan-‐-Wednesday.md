@@ -54,6 +54,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
+- LovelyA72 -- [Class and Object](https://icm.kmoene.com/p/461947-1720)
 
 ## Week 5: Functions
 
