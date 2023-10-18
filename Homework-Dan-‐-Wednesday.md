@@ -60,6 +60,7 @@
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/MBI57OyYf6)
 - Henrique -- [Sketch](https://editor.p5js.org/hb2772/sketches/IgAsayRD9)
 - Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekSix)
+- Damon -- [Sketch](https://editor.p5js.org/hnc247/full/e7xn3sBrj)
 
 ## Week 5: Functions
 
