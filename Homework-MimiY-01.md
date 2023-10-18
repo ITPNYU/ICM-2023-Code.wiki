@@ -99,6 +99,7 @@
    * Josh Sun -- [Week 5 Blog](https://josh-sun.com/itp-blog#/icm-coding/), [who/where/what am I???](https://editor.p5js.org/joshwaitwhat/sketches/fI_4A32DU)
    * Cassidy Chen -- [Difficult Choice](https://editor.p5js.org/CassidyC1225/sketches/dajABs0Y6)
    * Zoey Ferguson [Blog post](https://www.notion.so/zoeyferguson/Zoey-Ferguson-Blog-Posts-edc25d93178446be8c7292c840075a62?pvs=4), [Cat choices with modularity](https://editor.p5js.org/ZoeyFerguson0/sketches/vtcbje0rl)
+   *Chienn-- [Organized: Dust in NY houses](https://editor.p5js.org/chienntai/sketches/1u2efClsI)
 
 
 ***
