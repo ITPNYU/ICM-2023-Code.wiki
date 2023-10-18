@@ -52,7 +52,6 @@
 - Add questions here!
 
 ### Homework Links
-
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [Class and Object](https://icm.kmoene.com/p/461947-1720)
 - baiyuan -- [Sketch](https://editor.p5js.org/baiyuanbyx/sketches/1zHq-nX10)
@@ -60,6 +59,7 @@
 - AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS), [Blog](https://www.astroleeart.com/post/6-0-icm)
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/MBI57OyYf6)
 - Henrique -- [Sketch](https://editor.p5js.org/hb2772/sketches/IgAsayRD9)
+- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekSix)
 
 ## Week 5: Functions
 
