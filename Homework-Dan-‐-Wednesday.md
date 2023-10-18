@@ -55,6 +55,7 @@
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [Class and Object](https://icm.kmoene.com/p/461947-1720)
+- baiyuan -- [Sketch](https://editor.p5js.org/baiyuanbyx/sketches/1zHq-nX10)
 
 ## Week 5: Functions
 
