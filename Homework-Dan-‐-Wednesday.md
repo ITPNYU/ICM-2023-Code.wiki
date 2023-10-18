@@ -57,7 +57,7 @@
 - LovelyA72 -- [Class and Object](https://icm.kmoene.com/p/461947-1720)
 - baiyuan -- [Sketch](https://editor.p5js.org/baiyuanbyx/sketches/1zHq-nX10)
 - Long -- [Sketch](https://editor.p5js.org/zy2907/sketches/OF3q7Gj6AV)
-- AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS)
+- AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS), [Blog](https://www.astroleeart.com/post/6-0-icm)
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/MBI57OyYf6)
 - Henrique -- [Sketch](https://editor.p5js.org/hb2772/sketches/IgAsayRD9)
 
