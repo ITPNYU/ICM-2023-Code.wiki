@@ -45,7 +45,7 @@
    * Tamanna -- [MidTerm Blog](https://www.notion.so/Mid-Term-Week-19913afd1bd0482994d62581ed58f81e?pvs=4), [Lines,lines,lines!](https://editor.p5js.org/TammyJain1998/sketches/CwHCOQh4f)
    * Chienn -- [Hectic Period](https://editor.p5js.org/chienntai/sketches/P7_7AR0Hq)
    * Xinyu -- [feeding balls](https://editor.p5js.org/XinyuZhang00/sketches/zfFztpftc) 
-
+   * Shohnigor -- [life cycle](https://editor.p5js.org/Shohnigor/sketches/b0MI65ypB) 
 ***
 ***
 
