@@ -46,6 +46,7 @@
    * Chienn -- [Hectic Period](https://editor.p5js.org/chienntai/sketches/P7_7AR0Hq)
    * Xinyu -- [feeding balls](https://editor.p5js.org/XinyuZhang00/sketches/zfFztpftc) 
    * Shohnigor -- [life cycle](https://editor.p5js.org/Shohnigor/sketches/b0MI65ypB), [6 week blog post](https://lacy-lung-69c.notion.site/6-week-blog-45b16929834d494fb895d5ab88da9d2b?pvs=4)
+   * Yidan -- [Stars](https://editor.p5js.org/YidanH1999/sketches/L89VcI3BU)
 ***
 ***
 
