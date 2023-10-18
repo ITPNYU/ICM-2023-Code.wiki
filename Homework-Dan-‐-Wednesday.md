@@ -59,6 +59,7 @@
 - Long -- [Sketch](https://editor.p5js.org/zy2907/sketches/OF3q7Gj6AV)
 - AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS)
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/MBI57OyYf6)
+- Henrique -- [Sketch](https://editor.p5js.org/hb2772/sketches/IgAsayRD9)
 
 ## Week 5: Functions
 
