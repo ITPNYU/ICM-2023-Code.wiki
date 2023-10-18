@@ -3,7 +3,7 @@
    - [The DOM](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/07_dom.md)
    - [MDN Documentation](https://developer.mozilla.org/en-US/)
    - [p5 Element reference](https://p5js.org/reference/#/p5.Element)
-   - [button and input with callback function](https://editor.p5js.org/icm4.0/sketches/_7r1VmRS7)
+   - [input with callback function](https://editor.p5js.org/icm4.0/sketches/xIyXKHfbl)
 
 #### TEST YOURSELF
    * [Complete worksheet](https://docs.google.com/document/d/14I2Mw0Z5P4Pi6fggG5VWTvV0AYmJ8ddj/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) and also [complete last week's worksheet](https://docs.google.com/document/d/1pjRzGlwiZTFb45O9C5k0IpH8ncjL4lK0/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
