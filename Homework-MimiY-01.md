@@ -50,6 +50,7 @@
    * Cassidy -- [pixel drawing](https://editor.p5js.org/CassidyC1225/sketches/jue8Ie1on)
    * Zoey - [Cat moods upgraded](https://editor.p5js.org/ZoeyFerguson0/sketches/nFIkubJ-s)
    * Sahal -- [Your Toy](https://editor.p5js.org/s-ahal/sketches/klNMh6SAu)
+   * Josh [bubbles](https://editor.p5js.org/joshwaitwhat/sketches/fI_4A32DU)
 ***
 ***
 
