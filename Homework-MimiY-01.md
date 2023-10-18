@@ -47,7 +47,7 @@
    * Xinyu -- [feeding balls](https://editor.p5js.org/XinyuZhang00/sketches/zfFztpftc) 
    * Shohnigor -- [life cycle](https://editor.p5js.org/Shohnigor/sketches/b0MI65ypB), [6 week blog post](https://lacy-lung-69c.notion.site/6-week-blog-45b16929834d494fb895d5ab88da9d2b?pvs=4)
    * Yidan -- [Stars](https://editor.p5js.org/YidanH1999/sketches/L89VcI3BU)
-   * Cassidy -- [pixel drawing](https://editor.p5js.org/CassidyC1225/sketches/9n6CZur8r)
+   * Cassidy -- [pixel drawing](https://editor.p5js.org/CassidyC1225/sketches/jue8Ie1on)
 ***
 ***
 
