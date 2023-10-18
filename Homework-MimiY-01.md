@@ -242,7 +242,7 @@
 [friendship](https://editor.p5js.org/Shohnigor/sketches/97QcwdeMn)
    * Xinyu Zhang -- [week 2 BB](https://www.notion.so/Week-2-Blog-3d9774afd6bc44198393c7be0e65c2ef), [Journey](https://editor.p5js.org/XinyuZhang00/sketches/UHaohqfTs)
    * Josh Sun -- [Blog Week02](https://josh-sun.com/itp-blog#/icm-coding/), [What am I even doing](https://editor.p5js.org/joshwaitwhat/sketches/3ECA2iI1j)
-   * Chienn Tai -- [my laptop quits after taking Listening to Machines, I’ll make up the assignment by the end of this week]
+   * Chienn Tai -- [Fly that we can never catch](https://editor.p5js.org/chienntai/sketches/PpFhyCDju)
    * Zoey Ferguson -- [blog post](https://www.notion.so/zoeyferguson/Zoey-Ferguson-Blog-Posts-edc25d93178446be8c7292c840075a62?pvs=4), [Color changing blobs](https://editor.p5js.org/ZoeyFerguson0/sketches/exr38qq2M)
 
 
