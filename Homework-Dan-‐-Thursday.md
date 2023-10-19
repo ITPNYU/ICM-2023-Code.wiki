@@ -64,7 +64,7 @@
 - Georgia - [Pop Bubble](https://editor.p5js.org/georgiachen/sketches/iHFl3758O), [sketch](https://editor.p5js.org/georgiachen/sketches/q6pHyaxZj)
 - Sofia [Blog](https://buymecheesecake.notion.site/Week-6-4c393bc1342a4373ba8eefa7ed1b8416?pvs=4)
 - Wallis [sketch](https://editor.p5js.org/wcm9947/sketches/N1Va87Et5)
-
+- Fiona [Blog](https://fionawshuxuan.notion.site/Weekly-blog-midterm-c9ef8258d57c4f7594cb45a6e5fe1bf1)
 ## Week 5: Functions
 
 ### Code from class
