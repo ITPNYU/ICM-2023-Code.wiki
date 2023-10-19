@@ -274,10 +274,13 @@ before homework, if you want further review:
 **resources from class**:   
 [class 7 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/07_dom.md)   
 [class 7 slides]()   
-[demo -- ]()  
+[demo -- class array review](https://editor.p5js.org/samheckle/sketches/w79q0Xaqm)  
+[demo -- dom](https://editor.p5js.org/samheckle/sketches/839ZGE1fy)  
  
 ---
 links we talked about     
+[css text attributes](http://web.simmons.edu/~grabiner/comm244/weekthree/css-basic-properties.html)  
+[default fonts](https://www.w3schools.com/w3css/w3css_fonts.asp)  
  
 ---
 **do**:
