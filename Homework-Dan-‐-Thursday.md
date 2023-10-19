@@ -58,8 +58,7 @@
 ### Homework Links
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments 
-
-Linna - [sketch](https://editor.p5js.org/linnazhou/sketches/ucJu5vOyj)
+- Linna - [sketch](https://editor.p5js.org/linnazhou/sketches/ucJu5vOyj)
 - Lejing - [sketch](https://editor.p5js.org/lqiuuu/sketches/_4cxRAXhT), [blog](https://lejingqiu.notion.site/ICM-Week-6-Midterm-272f77807ee843af822d271842d2ad8a?pvs=4)
 -- Michal - [Blog](https://www.notion.so/michalshoshan/Week-06-music-box-7dfe8bd9ce59414ea5ef28e553e1d881?pvs=4)
 
