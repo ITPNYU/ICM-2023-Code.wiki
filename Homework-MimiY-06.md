@@ -1,3 +1,68 @@
+## Week 7
+### RESOURCES FROM CLASS
+   - [The DOM](https://github.com/ITPNYU/ICM-2023-Code/blob/master/weeks/07_dom.md)
+   - [MDN Documentation](https://developer.mozilla.org/en-US/)
+   - [p5 Element reference](https://p5js.org/reference/#/p5.Element)
+   - [input with callback function](https://editor.p5js.org/icm4.0/sketches/_7r1VmRS7)
+   - [Bouncing Balls with Arrays](https://editor.p5js.org/icm4.0/sketches/qjF2GTItd)
+
+#### TEST YOURSELF
+   * [Complete worksheet](https://docs.google.com/document/d/10wV6kRba87hfHV1NGCye6G-Sf8qgueL_/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) and also [complete last week's worksheet](https://docs.google.com/document/d/1hszFuhcbqKaSROZGSs0X7BOjpzckeN0l/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true).
+
+#### ASK
+   * Post at least 1 question here. [Need help on asking a question?](https://github.com/ITPNYU/ICM-2019-Code/wiki/Example-Questions)
+
+#### Questions ([example questions](Example-Questions))
+
+### READ / WATCH
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+   - Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+   - [p5VideoKit for Video Mixing Effects](https://github.com/jht1493/p5VideoKit)
+   - [Full Resources](https://github.com/ITPNYU/ICM-2022-Media/blob/master/weeks/01_pixels.md)
+
+***
+
+# Week 6
+* RESOURCES FROM CLASS
+   * [Resuable, portable add()](https://editor.p5js.org/icm4.0/sketches/4LwFtE8yk)
+   * [Re-usable, portable, modular bounce()](https://editor.p5js.org/icm4.0/sketches/DfWY_lnn0)
+   * [2 balls with numbered variables](https://editor.p5js.org/icm4.0/sketches/vASPriACf)
+   * [Counting with an array](https://editor.p5js.org/icm4.0/sketches/vYE_GVEvm)
+   * [10 balls with arrays](https://editor.p5js.org/icm4.0/sketches/IAj50QiRc)
+   * [Ball() class](https://editor.p5js.org/icm4.0/sketches/Ez-1tJ_Qe)
+
+* TEST YOURSELF
+   * [Worksheet](https://docs.google.com/document/d/1pjRzGlwiZTFb45O9C5k0IpH8ncjL4lK0/edit?usp=sharing&ouid=109387785994057335338&rtpof=true&sd=true) - Due in 2 weeks.
+
+* DO: EXPLAIN 1 THING. 
+   * Prepare a 5-minute technical presentation of one of your sketches.
+   * Focus on what's happening in your sketch computationally. Clarify the [vocabulary](https://github.com/ITPNYU/ICM-2023-Code/wiki/Vocabulary-List) you will use. Write out what you're going to say and prepare any diagrams that will help you explain what's going on. [See my demo video](https://drive.google.com/file/d/1AmhHdLk39jlOHPu3ZlvCUivD9soA58tx/view?usp=sharing) (It is much longer than the time you will have!)
+      * Give yourself time to properly demo 1 aspect of your sketch. 
+      * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
+      * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
+   * OPTIONS FOR WHAT TO DO:
+      * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
+         * Add descriptive comments.
+         * Carefully name your variables and functions. 
+         * Remove unnecessary repetition.
+      * Mash up a couple of your past assignments into a new sketch.
+      * Try incorporating arrays and classes with a sketch that has lots of something (balls, sheep, eyes).
+      * IF you are already working with classes/objects and arrays:
+         1. Re-organize / break-down your classes into the "smallest functional units" possible.
+         1. Try different ways to have your objects "communicate" with each other in some way.
+
+* READ / WATCH
+   * [Videos 8.1-8.10](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)(~2 hours)
+      * Focus on the basics, videos 8.1, 8.2, 8.4 (~30 minute)
+   * [More resources from syllabus](https://github.com/ITPNYU/ICM-2020-Code/blob/master/weeks/07_dom.md)
+   * p5.dom section of Chapter 13.4-13.6 in Getting Started with P5.js
+
+* Examples
+   * [Video Examples](https://github.com/CodingTrain/website/tree/master/Tutorials/P5JS/p5.js/08)
+   * [Getting Started with p5.js Chapters 13_05 + 13_06](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+
+***
+
 # Week 6
 * RESOURCES FROM CLASS
    * [Resuable, portable add()](https://editor.p5js.org/icm4.0/sketches/4LwFtE8yk)
