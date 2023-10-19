@@ -63,6 +63,7 @@
 - Michal - [Blog](https://www.notion.so/michalshoshan/Week-06-music-box-7dfe8bd9ce59414ea5ef28e553e1d881?pvs=4)
 - Georgia - [Pop Bubble](https://editor.p5js.org/georgiachen/sketches/iHFl3758O), [sketch](https://editor.p5js.org/georgiachen/sketches/q6pHyaxZj)
 -- Sofia [Blog](https://buymecheesecake.notion.site/Week-6-4c393bc1342a4373ba8eefa7ed1b8416?pvs=4)
+-- Wallis [sketch](https://editor.p5js.org/wcm9947/sketches/N1Va87Et5)
 
 ## Week 5: Functions
 
