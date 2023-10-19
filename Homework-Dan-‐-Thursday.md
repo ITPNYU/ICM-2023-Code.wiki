@@ -65,7 +65,7 @@
 - Sofia [Blog](https://buymecheesecake.notion.site/Week-6-4c393bc1342a4373ba8eefa7ed1b8416?pvs=4)
 - Wallis [sketch](https://editor.p5js.org/wcm9947/sketches/N1Va87Et5)
 - Fiona [Blog](https://fionawshuxuan.notion.site/Weekly-blog-midterm-c9ef8258d57c4f7594cb45a6e5fe1bf1)
-- Fay [Sketch](https://editor.p5js.org/Faycx/full/eabKoEcLt)
+- Fay [Totoro's Bubble Party](https://editor.p5js.org/Faycx/full/eabKoEcLt)
 ## Week 5: Functions
 
 ### Code from class
