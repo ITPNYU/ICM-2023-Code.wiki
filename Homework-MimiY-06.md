@@ -49,7 +49,7 @@
    * Caakyire -- [Midterm](https://editor.p5js.org/caakyire/sketches/FVOJBKxe7)
    * Proud -- [Midterm](https://editor.p5js.org/ca2969/sketches/ZP_ybbPfi)
    * Penny -- [midterm](https://editor.p5js.org/pk2785/sketches/5YejB3JWM)
-   * Lucy -https://editor.p5js.org/Greenfishyy/sketches/VZ3Ag2eGJ
+   * Lucy - https://editor.p5js.org/Greenfishyy/sketches/OyH4qoVrO
    * Melika - https://editor.p5js.org/mvlikaa/sketches/KziFK7gas
    * Elaine -[midterm](https://editor.p5js.org/Elainevul/sketches/0tvhpR6NT)
 
