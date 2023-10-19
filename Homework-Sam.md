@@ -266,3 +266,26 @@ before homework, if you want further review:
 * [6.1 Intro to ES6 OOP](https://www.youtube.com/watch?v=xG2Vbnv0wvg)
 * [6.2 Writing a Class](https://www.youtube.com/watch?v=T-HGdc8L-7w) 
 * [6.3 Constructor Arguments](https://www.youtube.com/watch?v=rHiSsgFRgx4)
+
+---
+
+# Week 7
+
+**resources from class**:   
+[class 7 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/07_dom.md)   
+[class 7 slides]()   
+[demo -- ]()  
+ 
+---
+links we talked about     
+ 
+---
+**do**:
+1. DUE 10/26: this [worksheet](https://docs.google.com/document/d/1fPq_vk8n3WjP6JKMTHtNCmVbmg6lmBgB/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+2. DUE 10/26: this [other worksheet](https://docs.google.com/document/d/1Kabq0E59b91JeUQ0pPmIV1xrXwAvfcJM/edit?usp=sharing&ouid=115894786002173985462&rtpof=true&sd=true)
+
+(optional) **watch**:
+1. before homework review: [week 7 syllabus with related videos](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/07_dom.md)
+
+
+---
