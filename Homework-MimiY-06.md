@@ -51,7 +51,7 @@
    * Penny -- [midterm](https://editor.p5js.org/pk2785/sketches/5YejB3JWM)
    * Lucy -https://editor.p5js.org/Greenfishyy/sketches/VZ3Ag2eGJ
    * Melika - https://editor.p5js.org/mvlikaa/sketches/KziFK7gas
-   * Elaine -[midterm] https://editor.p5js.org/Elainevul/sketches/0tvhpR6NT
+   * Elaine -[midterm](https://editor.p5js.org/Elainevul/sketches/0tvhpR6NT)
 
 
  
