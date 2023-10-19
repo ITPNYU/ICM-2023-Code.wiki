@@ -60,7 +60,7 @@
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 
 Linna - [sketch](https://editor.p5js.org/linnazhou/sketches/ucJu5vOyj)
-Lejing - [sketch](https://editor.p5js.org/lqiuuu/sketches/_4cxRAXhT), [blog](https://lejingqiu.notion.site/ICM-Week-6-Midterm-272f77807ee843af822d271842d2ad8a?pvs=4)
+- Lejing - [sketch](https://editor.p5js.org/lqiuuu/sketches/_4cxRAXhT), [blog](https://lejingqiu.notion.site/ICM-Week-6-Midterm-272f77807ee843af822d271842d2ad8a?pvs=4)
 
 ## Week 5: Functions
 
