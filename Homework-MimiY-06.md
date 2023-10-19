@@ -275,3 +275,4 @@
  - &theNIGHT - [Computational Media & Me](http://ogu.zaz.mybluehost.me/computational-media-me/)
 - Melika - [blog](https://melikaitp.notion.site/Computational-Media-3b2b340e91684fc9ac14d5f981fdbd60?pvs=4), [self-portrait ](https://editor.p5js.org/mvlikaa/sketches/Jzdz7tK0N)
 - Caakyire - [blog post](https://caakyire.nationtonstudios.com/icm-week-1), [self portriat](https://editor.p5js.org/caakyire/sketches/XOjziqJ7N)
+-Lois - [blog](https://editor.p5js.org/qh2207/sketches/R2ZzgxHtb)
