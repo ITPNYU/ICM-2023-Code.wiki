@@ -46,6 +46,7 @@
 * Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other
    * Diana -- [Midterm](https://editor.p5js.org/thisistherealdiana/sketches/W7nlAD33n)
+   * Caakyire -- [Midterm](https://editor.p5js.org/caakyire/sketches/FVOJBKxe7)
 
 ***
 
