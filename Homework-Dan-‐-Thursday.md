@@ -62,7 +62,7 @@
 - Lejing - [sketch](https://editor.p5js.org/lqiuuu/sketches/_4cxRAXhT), [blog](https://lejingqiu.notion.site/ICM-Week-6-Midterm-272f77807ee843af822d271842d2ad8a?pvs=4)
 - Michal - [Blog](https://www.notion.so/michalshoshan/Week-06-music-box-7dfe8bd9ce59414ea5ef28e553e1d881?pvs=4)
 - Georgia - [Pop Bubble](https://editor.p5js.org/georgiachen/sketches/iHFl3758O), [sketch](https://editor.p5js.org/georgiachen/sketches/q6pHyaxZj)
-- Sofia [Blog](https://buymecheesecake.notion.site/Week-6-4c393bc1342a4373ba8eefa7ed1b8416?pvs=4)
+- Sofia [Blog](https://buymecheesecake.notion.site/Week-6-cb6394df6cae4004b1d3f5edd8844f29?pvs=4)
 - Wallis [sketch](https://editor.p5js.org/wcm9947/sketches/N1Va87Et5)
 - Fiona [Blog](https://fionawshuxuan.notion.site/Weekly-blog-midterm-c9ef8258d57c4f7594cb45a6e5fe1bf1)
 - Fay [Totoro's Bubble Party](https://editor.p5js.org/Faycx/full/eabKoEcLt)
