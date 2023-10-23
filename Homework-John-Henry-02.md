@@ -8,10 +8,8 @@ ICM Section 02 • Meeting Monday 3:20PM - 5:50PM EST in Room 409
 - [Week 4 • Oct 2 • Repetition with Loops](#week-4--oct-2--repetition-with-loops)
 - [Week 5 • Oct 10 • Organization with Functions](#week-5--oct-10--organization-with-functions) (Tuesday)
 - [Week 6 • Oct 16 • More Repetition with Classes](#week-6--oct-16--more-repetition-with-classes)
-- Week 7 • Oct 23 • The DOM: HTML and CSS
-<!--
 - [Week 7 • Oct 23 • The DOM: HTML and CSS](#week-7--oct-23--the-dom)
-  -->
+-
 - [Weeks 8 - 14 • Media ](https://github.com/ITPNYU/ICM-2023-Media)
 
 ## Contacting John Henry
@@ -475,3 +473,30 @@ Remix in class
   - Focus on DOM basics, videos 8.1 - 8.4 (~40 minute)
 
 --
+
+## Week 7 • Oct 23 • The DOM
+
+### [Week 7 Slides]()
+
+### In class:
+
+- The DOM
+- [Preview of next 8 weeks - media](https://github.com/ITPNYU/ICM-2023-Media)
+
+### Examples
+
+- [Week 7 Syllabus Resources](https://github.com/ITPNYU/ICM-2022-Code/blob/master/weeks/07_dom.md)
+- [sketches on github](https://github.com/CodingTrain/website-archive/tree/main/Tutorials/P5JS/p5.js/08)
+- [sketches as a collection](https://editor.p5js.org/jht1493/collections/Gr9aCJs6t)
+
+### Assignment due the night before our next class:
+
+- PRACTICE • Complete previous worksheets
+
+- EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to an new or existing sketch. The DOM elements should control some key aspect of the sketch. See if you can learn something new about your sketch thru interactive controls.
+
+  - Submit on [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38).
+
+- WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
+  - [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2023-Media)
+  - [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
