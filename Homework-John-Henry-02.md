@@ -481,7 +481,6 @@ Remix in class
 ### In class:
 
 - The DOM
-- [Preview of next 8 weeks - media](https://github.com/ITPNYU/ICM-2023-Media)
 
 ### Examples
 
@@ -498,5 +497,8 @@ Remix in class
   - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
 
 - WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
-  - [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2023-Media)
-  - [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
+
+## Preview of Media Weeks
+
+- [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2023-Media)
+- [Preview of Week 8 - Video Pixels](https://github.com/ITPNYU/ICM-2023-Media/blob/master/weeks/01_pixels.md)
