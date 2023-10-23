@@ -8,6 +8,24 @@
 
 ---
 
+## Week 7: First Half Wrap-Up
+
+### Resources from Class
+- [The DOM](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/07_dom.md)
+- [Beyond the Canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+- [MDN Documentation](https://developer.mozilla.org/en-US/)
+- [p5 Element reference](https://p5js.org/reference/#/p5.Element)
+
+### Assignment
+- Review your understanding of objects and arrays with [Worksheet 6](https://docs.google.com/document/d/13S5fiTlpqjqxmnq8j11irug2ALBuvY_TWoHjjCvPsjM/edit?usp=sharing). Take a look at [Worksheet 7](https://docs.google.com/document/d/1FCu0Z7PaWVE-h3SdMhzUqQs8fhTn5JeVVZnHpVvMujM/edit?usp=sharing) as well which we will discuss in class.
+
+### Material to Review for next class
+- [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+Focus on videos 11.1 and 11.3
+- Chapter 7 in Getting Started with P5.js through Ex 7-9 | [Code](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
+- [p5VideoKit for Video Mixing Effects](https://github.com/jht1493/p5VideoKit)
+- [All materials for next week's ICM "media"](https://github.com/ITPNYU/ICM-2023-Media/blob/main/weeks/01_pixels.md)
+
 ## Week 6: Objects and Arrays
 
 ### Code from class
