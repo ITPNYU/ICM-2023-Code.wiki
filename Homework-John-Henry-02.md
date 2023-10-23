@@ -476,7 +476,7 @@ Remix in class
 
 ## Week 7 • Oct 23 • The DOM
 
-### [Week 7 Slides]()
+### [Week 7 Slides](https://docs.google.com/presentation/d/1dty8KPo_-yQVYMajoVzuD_HmNrk76p83rOmWb1XEOM0/edit#slide=id.g28304ff2ae3_1_2)
 
 ### In class:
 
