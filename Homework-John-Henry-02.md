@@ -492,7 +492,9 @@ Remix in class
 
 - PRACTICE • Complete previous worksheets
 
-- EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to an new or existing sketch. The DOM elements should control some key aspect of the sketch. See if you can learn something new about your sketch thru interactive controls.
+- CREATE • Complete your array of objects two week assignment.
+
+- Optional: EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to an new or existing sketch. The DOM elements should control some key aspect of the sketch. See if you can learn something new about your sketch thru interactive controls.
 
   - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
 
