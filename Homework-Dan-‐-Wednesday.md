@@ -17,7 +17,7 @@
 - [p5 Element reference](https://p5js.org/reference/#/p5.Element)
 
 ### Assignment
-- Review your understanding of objects and arrays with [Worksheet 6](https://docs.google.com/document/d/1BnaWNv2Xn63hacr2fg7uPJL8lcaBtCus361pt9R_FbA/edit?usp=sharing))
+- Review your understanding of objects and arrays with [Worksheet 6](https://docs.google.com/document/d/1BnaWNv2Xn63hacr2fg7uPJL8lcaBtCus361pt9R_FbA/edit?usp=sharing). Take a look at [Worksheet 7](https://docs.google.com/document/d/10jleN1AFg0MQPKKEwJERfZXD4_8cPQe1UK6VIoLekBc/edit?usp=sharing) as well which we will discuss in class.
 
 ### Material to Review for next class
 - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
