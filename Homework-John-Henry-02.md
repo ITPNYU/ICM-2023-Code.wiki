@@ -495,7 +495,7 @@ Remix in class
 
 - EXPLORE-CREATE • Add DOM elements (eg. sliders, buttons) to an new or existing sketch. The DOM elements should control some key aspect of the sketch. See if you can learn something new about your sketch thru interactive controls.
 
-  - Submit on [our homework form](https://docs.google.com/forms/d/1KDQVoxeFZhaDCSlmlRQfXMVYMfKMFKL7zEUqCtlzk38).
+  - Submit your assignment on [our homework form](https://forms.gle/zNQRwYtGfT93CRVz6).
 
 - WATCH • [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig) - Focus on videos 11.1 and 11.3
   - [Preview of Media Weeks](https://github.com/ITPNYU/ICM-2023-Media)
