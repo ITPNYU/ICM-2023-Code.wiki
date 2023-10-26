@@ -118,8 +118,7 @@
    * Melika - https://editor.p5js.org/mvlikaa/sketches/KziFK7gas
    * Elaine -[midterm](https://editor.p5js.org/Elainevul/sketches/0tvhpR6NT)
    * &theNIGHT - [Psytrance Art](https://editor.p5js.org/and-the-night/sketches/ZrBM5gJAt)
-   * Lois -[midterm]（https://editor.p5js.org/qh2207/sketches/R2ZzgxHtb）（https://editor.p5js.org/qh2207/sketches/60-4vtaEW）
-
+   * Lois -[midterm]（https://editor.p5js.org/qh2207/sketches/R2ZzgxHtb）
 
 
  
