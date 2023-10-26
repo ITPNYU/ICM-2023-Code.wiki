@@ -273,7 +273,7 @@ before homework, if you want further review:
 
 **resources from class**:   
 [class 7 syllabus](https://github.com/ITPNYU/ICM-2023-Code/blob/main/weeks/07_dom.md)   
-[class 7 slides]()   
+[class 7 slides](https://drive.google.com/file/d/1URx_bj1wVfq1tiWu_DnWt8rhpiBeKTxR/view?usp=sharing)   
 [demo -- class array review](https://editor.p5js.org/samheckle/sketches/w79q0Xaqm)  
 [demo -- dom](https://editor.p5js.org/samheckle/sketches/839ZGE1fy)  
  
@@ -292,3 +292,5 @@ links we talked about
 
 
 ---
+
+# WEEK 8 -- MOVE TO [ICM-MEDIA SYLLABUS](https://github.com/ITPNYU/ICM-2023-Media/wiki/Homework-Sam)
