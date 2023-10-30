@@ -24,6 +24,10 @@ All assignments are **due the night before class**
 
 #### [Homework Form (Responses)](https://docs.google.com/spreadsheets/d/1T567if91PIIxVmeHtL-UzmGpTTt1H-OSbQqns8L0c5g/edit?resourcekey#gid=369072653)
 
+## Sketches from class
+
+[Sketches from class](https://editor.p5js.org/jht9629-nyu/sketches)
+
 ## Week 1 • Sept 11 • Introduction and Drawing in p5.js
 
 ### [Week 1 Slides](https://docs.google.com/presentation/d/1aQRbEpi_oPigBvcdBj0xEUU8Hlpg5ojiqKn1QQGngOk/edit#slide=id.p)
