@@ -44,7 +44,7 @@
       * Give yourself time to properly demo 1 aspect of your sketch. 
       * Explain 1 thing you learned in making your sketch.  Talk about what programming concept(s) you are using (e.g. objects and arrays, nested for loops, toggle logic, portable functions) 
       * Write down what you're going to say ahead of time. Prepare diagrams to help get your point across!
-      * Post your written presentation to your blog.
+      * POST YOUR WRITTEN PRESENTATION TO YOUR BLOG
    * OPTIONS FOR WHAT TO DO:
       * Take this opportunity to really clean-up your code. You don’t even need to add any functionality!
          * Add descriptive comments.
