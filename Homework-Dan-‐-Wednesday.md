@@ -77,7 +77,7 @@ Focus on videos 11.1 and 11.3
 - AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/3EvH9Sm_vS), [Blog](https://www.astroleeart.com/post/6-0-icm)
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/MBI57OyYf6)
 - Henrique -- [Sketch](https://editor.p5js.org/hb2772/sketches/IgAsayRD9)
-- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekSix)
+- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week6)
 - Damon -- [Sketch](https://editor.p5js.org/hnc247/full/e7xn3sBrj)
 
 ## Week 5: Functions
@@ -124,7 +124,7 @@ Focus on videos 11.1 and 11.3
 
 - name -- [blog title](url to blog), [sketch title](url to sketch) -- any other comments
 - LovelyA72 -- [Function and Vector3](https://icm.kmoene.com/p/585345-1102)
-- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekFive)
+- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week5)
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/10/11/icm-week-05/)
 - baiyuan -- [Blog](https://baiyuanxingblog.wordpress.com/2023/10/11/intro-to-comp-media-week-05/)
 - AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/IxfIEj0Y0), [Blog](https://www.astroleeart.com/post/5-0-icm)
@@ -173,7 +173,7 @@ Focus on videos 11.1 and 11.3
 - baiyuan -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/6NH3xkrdQ), [blog](https://baiyuanxingblog.wordpress.com/2023/10/03/intro-to-comp-media-week-04/)
 - AstroBoi --[sketch0](https://editor.p5js.org/sl7882/sketches/lZoygEIDw) , [sketch1](https://editor.p5js.org/sl7882/sketches/jaxgSJHD6), [sketch2](https://editor.p5js.org/sl7882/sketches/dZqbi1Dr7), [sketch3](https://editor.p5js.org/sl7882/sketches/kHab6Rx29)
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/10/04/icm-week-04/)
-- Matthew -- [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekFour)
+- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week4)
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/IcL1fWzVX)
 
 ## Week 3: Conditionals
@@ -223,7 +223,7 @@ Focus on videos 11.1 and 11.3
 - baiyuanbyx -- [Sketch](https://editor.p5js.org/baiyuanbyx/sketches/OQCpX-6gE)
 - AstroBoi -- [Sketch](https://editor.p5js.org/sl7882/sketches/vm45ExOzI), [Blog](https://www.astroleeart.com/post/3-0-icm)
 - Long [Sketch(with error)](https://editor.p5js.org/zy2907/sketches/Bb4QsdZm-)
-- Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/7xI4bsbqI), [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekThree)
+- Matthew -- [Sketch](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/7xI4bsbqI), [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week3)
 - Fatima -- [Sketch](https://editor.p5js.org/fatimaakhai-nyu/sketches/muLLLDsjX)
 
 ---
@@ -283,7 +283,7 @@ Focus on videos 11.1 and 11.3
 - Long -- [Blog](https://longworks.art/icm1-1), [Self Portrait](https://editor.p5js.org/zy2907/sketches/9BzZNbfoy), [Bounce Ball 2](https://editor.p5js.org/zy2907/sketches/sR4fqB5Dp), [Chase Ball](https://editor.p5js.org/zy2907/sketches/hsQrU2JhB), [Clock!](https://editor.p5js.org/zy2907/sketches/-GOUBIMxs)
 - Astro Boi -- [sketch](https://editor.p5js.org/sl7882/sketches/eLCtqW3qH)
 - LovelyA72 -- [blog and sketch](https://icm.kmoene.com/p/384526-1919)
-- Matthew -- [blog and sketches](https://purple-sky-01fa3410f.3.azurestaticapps.net/fall-2023/itpg-gt-2233-intro-to-comp-media/WeekTwo)
+- Matthew -- [blog and sketches](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week2)
 - baiyuanbyx -- [sketch](https://editor.p5js.org/baiyuanbyx/sketches/X_VieDgVS), [blog](https://baiyuanxingblog.wordpress.com/2023/09/20/intro-to-comp-media-week-02/)
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/09/20/icm-week-02/), [Field Condition](https://editor.p5js.org/hnc247/full/neAgcV_ms)
 - Arya -- sketch - https://editor.p5js.org/aryabansal/full/8Iuy_T_b1
@@ -340,6 +340,6 @@ Focus on videos 11.1 and 11.3
 - LovelyA72 - [Anticipations of This Term](https://icm.kmoene.com/p/134712-1219)
 - https://www.longworks.art/icm1
 - Damon -- [Blog](https://wp.nyu.edu/shanghai-dc/2023/09/13/week-1/), [Portrait](https://editor.p5js.org/hnc247/sketches/7DIv92x4P)
-- Matthew -- [Blog](https://purple-sky-01fa3410f.3.azurestaticapps.net/), [Portrait](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/ATS6nizXe)
+- Matthew -- [Blog](https://itpnyu-blog.matthewlaujh.com/Fall2023/ItpgGt2233IntroToComputationalMedia/Week1), [Portrait](https://editor.p5js.org/matthewlaujh-itpnyu/sketches/ATS6nizXe)
 - Henrique -- [Blog](https://henriquestockler.notion.site/Intro-to-Comp-Media-46cee76345e34ccebd4dfff5ca1f204c?pvs=4), [Portrait](https://editor.p5js.org/hb2772/sketches/RNT6tPuqv)
 - Fatima -- [Blog](https://www.notion.so/Week-1-ea2e2e35358f4b4facdf4db7a2c11639?pvs=4), [Portrait ](https://editor.p5js.org/fatimaakhai-nyu/sketches/v_fYNxr57)
