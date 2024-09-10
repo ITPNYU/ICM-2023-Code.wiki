@@ -138,8 +138,6 @@ A big part of learning at ITP is learning from each other. Share your work and i
   - Programming Design Systems [curve animations](https://programmingdesignsystems.com/shape/custom-shapes/index.html#custom-shapes-pANLh0l) (scroll down)
 - Rotating and drawing custom shapes (and using the `translate()` function)
   - [Coding Train Videos 9.1-9.3](https://www.youtube.com/watch?v=o9sgjuh-CBM) and [9.22](https://www.youtube.com/watch?v=76fiD5DvzeQ)
-- Polar coordinates (don't worry about vectors)
-  - [Coding Train Video 3.4](https://thecodingtrain.com/tracks/the-nature-of-code-2/noc/3-angles/4-polar-coordinates)
 - [Garbage Selfie by Jenny Odell](https://www.jennyodell.com/garbage.html) | [Data Selfie by Hang Do Thi Duc and Regina Flores](https://dataselfie.it/#/about) | [Stranger Visions by Heather Dewey-Hagborg](https://deweyhagborg.com/projects/stranger-visions) | [Weird Faces by Matthias Dörfelt](https://www.mokafolio.de/works/Weird-Faces) | [parametric expression by Mike Pelletier](https://mikepelletier.net/Parametric-Expression) | [Emoji Script by Travess Smalley](https://www.folia.app/works/2/) | [Más Que la Cara by Zach Lieberman](https://zachlieberman.medium.com/m%C3%A1s-que-la-cara-overview-48331a0202c0) | [Aspire Mirror by Joy Buolamwini](https://medium.com/mit-media-lab/incoding-in-the-beginning-4e2a5c51a45d)
 
 ### Assignment due the night before our next class
